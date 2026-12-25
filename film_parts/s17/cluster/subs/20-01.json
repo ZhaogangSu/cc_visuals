@@ -1,0 +1,20 @@
+{
+ "take": "20-01",
+ "seconds": 11.5,
+ "cues": [
+  {
+   "k": "narr",
+   "zh": "Richie 打了11个电话，天亮以前买不到一口棺材。",
+   "t0": 0.8,
+   "t1": 4.9
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我好不容易把他找回来了，难道要用运鱼的推车把他推进教堂？",
+   "en": "I found him, and now I'm gonna bring him to church on a fish cart?",
+   "t0": 5.4,
+   "t1": 10.6
+  }
+ ]
+}

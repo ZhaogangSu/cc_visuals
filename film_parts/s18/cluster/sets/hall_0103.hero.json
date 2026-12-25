@@ -1,0 +1,12 @@
+{
+ "casket": {
+  "hero": "casket",
+  "sha": "2892b7e6bcc468ea3c48e2d1575bafc885a571cb",
+  "lod": false
+ },
+ "roses": {
+  "hero": "roses",
+  "sha": "f7c5c52941dc50da1f2b4fe8907d47a623829374",
+  "lod": false
+ }
+}

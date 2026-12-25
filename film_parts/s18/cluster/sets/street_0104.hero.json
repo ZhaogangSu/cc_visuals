@@ -1,0 +1,12 @@
+{
+ "cabin": {
+  "hero": "cabin",
+  "sha": "3d9188c60f1cae81b78914a75910043bbf625379",
+  "lod": false
+ },
+ "hearse": {
+  "hero": "hearse",
+  "sha": "23164964783d717ae109202de3b6424250548d01",
+  "lod": false
+ }
+}
