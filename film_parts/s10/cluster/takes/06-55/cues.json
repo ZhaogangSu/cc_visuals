@@ -1,0 +1,296 @@
+[
+{
+"t": 0,
+"t2": 4.5,
+"what": "yard wind, low gusts over open ground, exterior, full",
+"db": -22,
+"dist": 20
+},
+{
+"t": 0,
+"t2": 4.5,
+"what": "tarps snapping and rippling on parked cars",
+"db": -26,
+"pan": -0.4,
+"dist": 20
+},
+{
+"t": 0,
+"t2": 4.5,
+"what": "snow grains ticking on car hood and windshield",
+"db": -30,
+"pan": 0,
+"dist": 1.5
+},
+{
+"t": 0,
+"t2": 4.5,
+"what": "floodlight ballast hum",
+"db": -34,
+"pan": 0.5,
+"dist": 20
+},
+{
+"t": 0,
+"t2": 4.5,
+"what": "distant port: engines, reversing beeper, metal on metal, very far",
+"db": -32,
+"pan": -0.1,
+"dist": 440
+},
+{
+"t": 0,
+"t2": 4.5,
+"what": "turnpike hiss, continuous far traffic",
+"db": -34,
+"pan": -0.5,
+"dist": 800
+},
+{
+"t": 0,
+"t2": 4.0,
+"what": "old luxury car door-ajar chime, soft, repeating, stops as the first door shuts",
+"db": -28,
+"pan": 0.1,
+"dist": 3
+},
+{
+"t": 1.75,
+"what": "heavy man drops onto a leather bench seat, long leather groan",
+"db": -20,
+"pan": 0.25,
+"dist": 1.8
+},
+{
+"t": 1.8,
+"what": "old suspension springs compress and creak, front left",
+"db": -22,
+"pan": 0.3,
+"dist": 2.6
+},
+{
+"t": 1.95,
+"what": "rosary beads knock together once",
+"db": -32,
+"dist": 2.2
+},
+{
+"t": 2.05,
+"what": "coffee trembles in the full paper cup, a tiny lap (the heavy man has just sat down)",
+"db": -32,
+"pan": -0.3,
+"dist": 1.2
+},
+{
+"t": 2.4,
+"what": "lighter man sits down right beside us, small leather creak, wool coat",
+"db": -24,
+"pan": 0,
+"dist": 0.8
+},
+{
+"t": 2.7,
+"what": "coffee trembles again, less",
+"db": -36,
+"pan": -0.3,
+"dist": 1
+},
+{
+"t": 2.75,
+"what": "suspension settles, one short squeak",
+"db": -28,
+"pan": -0.3,
+"dist": 2
+},
+{
+"t": 3.3,
+"what": "door hinge of the driver door starts to move, dry steel",
+"db": -26,
+"pan": 0,
+"dist": 1.4
+},
+{
+"t": 3.45,
+"t2": 4.0,
+"what": "we slip in past the door frame: outside loses its top end on the right side first, the cabin is close and dead",
+"db": -26,
+"pan": 0.2,
+"dist": 0.5
+},
+{
+"t": 3.8,
+"what": "hinge of the passenger door swinging in behind us",
+"db": -28,
+"pan": 0,
+"dist": 1.2
+},
+{
+"t": 4.0,
+"what": "driver door slams straight ahead of us, big 1990s American sedan, heavy",
+"db": -5,
+"pan": 0,
+"dist": 1.1
+},
+{
+"t": 4.03,
+"what": "window glass rattles in the door frame",
+"db": -20,
+"pan": 0,
+"dist": 1
+},
+{
+"t": 4.5,
+"what": "passenger door slams right behind the lens, sealed thump, the loudest thing in the shot; ALL exterior layers cut here to near nothing",
+"db": -7,
+"pan": 0.6,
+"dist": 1
+},
+{
+"t": 4.52,
+"what": "ear-pressure thump of a sealed cabin, sub 50 Hz",
+"db": -14
+},
+{
+"t": 4.55,
+"t2": 7.2,
+"what": "rosary beads swinging and clicking against each other, slowing down",
+"db": -28,
+"pan": 0.2,
+"dist": 0.6
+},
+{
+"t": 4.6,
+"t2": 15,
+"what": "sealed cabin room tone, almost nothing",
+"db": -46
+},
+{
+"t": 4.6,
+"t2": 15,
+"what": "wind outside as heard through closed glass, muffled",
+"db": -44,
+"dist": 4
+},
+{
+"t": 5.0,
+"what": "headlight switch clicks off",
+"db": -24,
+"pan": -0.3,
+"dist": 0.7
+},
+{
+"t": 5.2,
+"t2": 6.9,
+"what": "dome lamp filament ticking as it cools",
+"db": -38,
+"dist": 0.5
+},
+{
+"t": 5.6,
+"t2": 12.5,
+"what": "two men breathing through the nose, slow, no voices",
+"db": -38,
+"pan": -0.2,
+"dist": 0.7
+},
+{
+"t": 6.4,
+"what": "leather creak from the front seat",
+"db": -34,
+"pan": -0.4,
+"dist": 0.8
+},
+{
+"t": 7.6,
+"t2": 15,
+"what": "dashboard clock ticking, quartz, faint",
+"db": -42,
+"pan": 0.1,
+"dist": 1.5
+},
+{
+"t": 8.0,
+"t2": 8.25,
+"what": "phone on the dash wakes: one short muted buzz against vinyl, no chime",
+"db": -30,
+"pan": -0.1,
+"dist": 0.8
+},
+{
+"t": 8.4,
+"what": "hood metal contracting in the cold, single tick",
+"db": -36,
+"pan": -0.1,
+"dist": 2.5
+},
+{
+"t": 9.2,
+"t2": 12.0,
+"what": "one heavy truck passes on the avenue behind us, muffled through closed glass, left to right; its rumble must be completely gone before 12.4",
+"db": -30,
+"pan": -0.6,
+"pan2": 0.6,
+"dist": 9
+},
+{
+"t": 12.4,
+"t2": 13.9,
+"what": "everything drops 6 dB more: the box has landed at 12.60 and there is NO sound. do not add one"
+},
+{
+"t": 12.99,
+"what": "phone screen sleeps, nothing audible, keep the hole",
+"db": -60,
+"pan": -0.1,
+"dist": 0.8
+},
+{
+"t": 13.9,
+"what": "container landing on a trailer 440 m away: deep, dull, one hit, through glass and through the ground",
+"db": -9,
+"pan": 0.1,
+"dist": 440
+},
+{
+"t": 13.9,
+"what": "ground wave: 35 Hz pulse felt in the car body",
+"db": -14
+},
+{
+"t": 13.93,
+"what": "coffee ripples against paper, one tiny lap",
+"db": -30,
+"pan": 0.1,
+"dist": 0.8
+},
+{
+"t": 13.94,
+"t2": 15,
+"what": "rosary shivers, fine metal tick",
+"db": -30,
+"pan": -0.05,
+"dist": 1.3
+},
+{
+"t": 13.97,
+"what": "loose coins and mint tin wrapper buzz in the console",
+"db": -34,
+"pan": 0,
+"dist": 1
+},
+{
+"t": 14.0,
+"t2": 14.9,
+"what": "snow grains let go and slide down the windshield",
+"db": -36,
+"pan": 0.1,
+"dist": 1.7
+},
+{
+"t": 14.35,
+"what": "second faint rattle from the port, chains of the spreader",
+"db": -32,
+"pan": 0.1,
+"dist": 440
+}
+]

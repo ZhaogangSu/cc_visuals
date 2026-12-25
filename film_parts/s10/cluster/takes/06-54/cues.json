@@ -1,0 +1,260 @@
+[
+{
+"t": 0,
+"t2": 9.5,
+"what": "fine dry snow landing on snow, very close to the ground, soft hiss",
+"pan": 0,
+"dist": 0.4,
+"db": -26
+},
+{
+"t": 0,
+"t2": 10.5,
+"what": "snowflakes on bare dry asphalt inside the rectangle: tiny crisp ticks, clearly different from the snow side",
+"pan": 0.5,
+"dist": 0.9,
+"db": -26
+},
+{
+"t": 0,
+"t2": 24,
+"what": "low wind along the yard fence, slow swell",
+"pan": -0.2,
+"dist": 25,
+"db": -28
+},
+{
+"t": 0,
+"t2": 9,
+"what": "Lincoln engine idling low, felt through the ground, ahead of the lens",
+"pan": -0.2,
+"dist": 7,
+"db": -20
+},
+{
+"t": 0,
+"t2": 12,
+"what": "Lincoln exhaust burble against the gate wall",
+"pan": -0.3,
+"dist": 9.5,
+"db": -28
+},
+{
+"t": 0,
+"t2": 10,
+"what": "office fluorescent ballast hum, behind left",
+"pan": -0.6,
+"dist": 8,
+"db": -32
+},
+{
+"t": 0,
+"t2": 24,
+"what": "floodlight ballast buzz, 120 Hz, from the shed side",
+"pan": 0.3,
+"dist": 12,
+"db": -34
+},
+{
+"t": 0,
+"t2": 24,
+"what": "Port Newark: very low broadband rumble far off",
+"pan": 0.2,
+"dist": 430,
+"db": -32
+},
+{
+"t": 0.2,
+"t2": 6,
+"what": "tin lamp shade creaking on its chain, 0.8 Hz, dying away, behind left",
+"pan": -0.6,
+"dist": 8,
+"db": -30
+},
+{
+"t": 0.8,
+"what": "headlight glass ticking as it warms, snow melting on it",
+"pan": -0.2,
+"dist": 6.5,
+"db": -32
+},
+{
+"t": 1.1,
+"what": "fluorescent tube tinks and catches",
+"pan": -0.6,
+"dist": 8,
+"db": -32
+},
+{
+"t": 1.5,
+"t2": 11,
+"what": "thaw water creeping in the wheel ruts, a thin trickle",
+"pan": 0.1,
+"dist": 1.8,
+"db": -28
+},
+{
+"t": 2.2,
+"t2": 4.0,
+"what": "gust pushes the corrugated fence, one panel booms softly",
+"pan": 0.6,
+"dist": 14,
+"db": -26
+},
+{
+"t": 2.6,
+"what": "one drop off the Lincoln bumper into its rut",
+"pan": -0.15,
+"dist": 6,
+"db": -28
+},
+{
+"t": 3.1,
+"what": "drip off the broken snow edge onto asphalt",
+"pan": 0.35,
+"dist": 1.0,
+"db": -24
+},
+{
+"t": 4.4,
+"what": "edge of the snow crust lets go and crumbles, a dozen grains roll on dry asphalt",
+"pan": 0.3,
+"dist": 1.1,
+"db": -20
+},
+{
+"t": 5.0,
+"what": "chain on the gate leaf taps twice",
+"pan": -0.3,
+"dist": 11,
+"db": -26
+},
+{
+"t": 5.4,
+"what": "old dog sighs and lies down in the office, behind left",
+"pan": -0.55,
+"dist": 8,
+"db": -34
+},
+{
+"t": 6.2,
+"what": "drip into the rut, a little deeper",
+"pan": 0.05,
+"dist": 1.3,
+"db": -25
+},
+{
+"t": 7.6,
+"what": "thin ice in a footprint cracks once",
+"pan": -0.1,
+"dist": 0.8,
+"db": -22
+},
+{
+"t": 8.3,
+"what": "drip off the snow edge, farther along",
+"pan": 0.4,
+"dist": 1.8,
+"db": -28
+},
+{
+"t": 8.6,
+"t2": 11,
+"what": "port crane travel alarm, faint, four beeps",
+"pan": 0.3,
+"dist": 450,
+"db": -34
+},
+{
+"t": 9,
+"t2": 24,
+"what": "Lincoln idle, now below and to the left as the lens climbs, thinner and wider",
+"pan": -0.6,
+"dist": 12,
+"db": -26
+},
+{
+"t": 10.2,
+"t2": 14,
+"what": "the air opens as the lens leaves the ground: close snow hiss falls away, wind gets higher",
+"pan": 0,
+"dist": 3,
+"db": -22
+},
+{
+"t": 12.0,
+"what": "tarpaulin edge flaps twice on a covered car",
+"pan": 0.7,
+"dist": 13,
+"db": -26
+},
+{
+"t": 13.4,
+"what": "rope on the tarpaulin creaks tight",
+"pan": 0.7,
+"dist": 13,
+"db": -30
+},
+{
+"t": 15.0,
+"t2": 18.0,
+"what": "floodlight pole hums in the wind, passing the lens on the way up",
+"pan": 0.1,
+"dist": 9,
+"db": -28
+},
+{
+"t": 16.0,
+"t2": 20.5,
+"what": "one car passes on wet Doremus Avenue beyond the gate",
+"pan": -0.9,
+"dist": 22,
+"db": -26
+},
+{
+"t": 17.6,
+"what": "container chassis bangs over a plate on the avenue",
+"pan": -0.9,
+"dist": 60,
+"db": -28
+},
+{
+"t": 19.4,
+"t2": 20.6,
+"what": "gate leaf shifts on its hinge, one long rusty creak",
+"pan": -0.8,
+"dist": 20,
+"db": -26
+},
+{
+"t": 20.4,
+"t2": 22.6,
+"what": "freight train horn, very far",
+"pan": -0.3,
+"dist": 3000,
+"db": -34
+},
+{
+"t": 21.4,
+"t2": 23,
+"what": "wind drops out, everything thins",
+"pan": 0,
+"dist": 18,
+"db": -28
+},
+{
+"t": 22.6,
+"t2": 24,
+"what": "only the hush of thick snowfall heard from high up",
+"pan": 0,
+"dist": 18,
+"db": -28
+},
+{
+"t": 23.5,
+"what": "heavy car door handle clicks below left (Lincoln, lead into 06-55)",
+"pan": -0.7,
+"dist": 18,
+"db": -26
+}
+]

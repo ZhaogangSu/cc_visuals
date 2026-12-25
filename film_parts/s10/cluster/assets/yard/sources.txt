@@ -1,0 +1,4 @@
+snow_02  https://polyhaven.com/a/snow_02  CC0 1.0  (Poly Haven)
+snow_03  https://polyhaven.com/a/snow_03  CC0 1.0  (Poly Haven)
+snow_05  https://polyhaven.com/a/snow_05  CC0 1.0  (Poly Haven)
+tread_diffuse.jpg, tread_displacement.jpg: left wheel band cut out of snow_05; names ending _nor_gl are OpenGL normal maps

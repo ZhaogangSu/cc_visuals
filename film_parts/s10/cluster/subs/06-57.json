@@ -1,0 +1,62 @@
+{
+ "take": "06-57",
+ "seconds": 27.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我们这一行有个老故事。",
+   "en": "There's an old story in this business.",
+   "t0": 0.8,
+   "t1": 2.767
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "假如你杀了一个人，警察正在找这具尸体。",
+   "en": "Say you killed somebody, and the police are looking for the body.",
+   "t0": 4.7,
+   "t1": 8.667
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你把它放进棺材里。别人的棺材。",
+   "en": "You put it in a coffin. Somebody else's coffin.",
+   "t0": 9.3,
+   "t1": 12.367
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "上面躺着一位老奶奶，下面还躺着一个死人。",
+   "en": "There's a grandmother on top, and there's another dead guy underneath.",
+   "t0": 12.9,
+   "t1": 16.667
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "这世上没有人会挖开坟墓，",
+   "en": "Nobody in the world digs up a grave",
+   "t0": 17.3,
+   "t1": 19.467
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "去看老奶奶身子底下压着什么。",
+   "en": "to see what's under Grandma.",
+   "t0": 19.6,
+   "t1": 22.167
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "他们叫它双层棺材。",
+   "en": "They called it a double-decker.",
+   "t0": 23.5,
+   "t1": 25.6
+  }
+ ]
+}

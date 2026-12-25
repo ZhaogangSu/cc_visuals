@@ -1,0 +1,271 @@
+[
+ {
+  "t": 0,
+  "t2": 13.5,
+  "what": "closed Lincoln cabin at night, engine off, dead muffled air",
+  "pan": 0,
+  "dist": 0,
+  "db": -36
+ },
+ {
+  "t": 0,
+  "t2": 13.5,
+  "what": "wind pressing on the body, heard through glass, very thin",
+  "pan": 0,
+  "dist": 2,
+  "db": -34
+ },
+ {
+  "t": 0,
+  "t2": 13.5,
+  "what": "dry snow grains ticking on the windshield",
+  "pan": 0,
+  "dist": 1.2,
+  "db": -34
+ },
+ {
+  "t": 0,
+  "t2": 9.2,
+  "what": "far container port hum and one distant diesel idling",
+  "pan": 0.3,
+  "dist": 400,
+  "db": -42
+ },
+ {
+  "t": 0,
+  "t2": 9.3,
+  "what": "old reading-lamp bulb, faintest electrical hum, close",
+  "pan": -0.3,
+  "dist": 0.9,
+  "db": -44
+ },
+ {
+  "t": 0.9,
+  "what": "rosary beads swing once and touch the windshield",
+  "pan": 0,
+  "dist": 0.6,
+  "db": -32
+ },
+ {
+  "t": 2.0,
+  "t2": 3.8,
+  "what": "fog drying off cold glass, barely audible",
+  "pan": 0,
+  "dist": 0.4,
+  "db": -44
+ },
+ {
+  "t": 2.1,
+  "what": "cooling engine metal, single tick",
+  "pan": 0,
+  "dist": 2,
+  "db": -34
+ },
+ {
+  "t": 3.4,
+  "what": "cooling engine metal, second tick, further apart",
+  "pan": 0,
+  "dist": 2,
+  "db": -36
+ },
+ {
+  "t": 4.8,
+  "what": "driver seat leather, a heavy man shifts his weight, one creak",
+  "pan": -0.4,
+  "dist": 0.6,
+  "db": -24
+ },
+ {
+  "t": 5.2,
+  "t2": 6.3,
+  "what": "soft pressure drop as the camera passes the mirror glass, cabin air narrows",
+  "pan": 0,
+  "dist": 0.1,
+  "db": -30
+ },
+ {
+  "t": 7.6,
+  "what": "rear springs settle, one low creak under the seat",
+  "pan": 0.1,
+  "dist": 1,
+  "db": -32
+ },
+ {
+  "t": 8.9,
+  "what": "key slides into the steering column, small metal scrape",
+  "pan": -0.4,
+  "dist": 1.3,
+  "db": -24
+ },
+ {
+  "t": 9.17,
+  "what": "ignition switch clicks to ON, warning chime begins one note and is cut",
+  "pan": -0.4,
+  "dist": 1.3,
+  "db": -22
+ },
+ {
+  "t": 9.2,
+  "what": "fuel pump whirr primes under the back seat, very close",
+  "pan": 0,
+  "dist": 0.4,
+  "db": -28
+ },
+ {
+  "t": 9.3,
+  "t2": 9.95,
+  "what": "starter motor labours in the cold, V8 4.6 litre, heard from the back seat",
+  "pan": 0,
+  "dist": 2,
+  "db": -12
+ },
+ {
+  "t": 9.3,
+  "t2": 9.95,
+  "what": "dash relays chatter as the voltage sags",
+  "pan": -0.3,
+  "dist": 1.4,
+  "db": -28
+ },
+ {
+  "t": 9.3,
+  "t2": 9.95,
+  "what": "foil and paper roll of mints rattles upright in the hard plastic cup holder, in time with the starter",
+  "pan": 0.05,
+  "dist": 0.4,
+  "db": -26
+ },
+ {
+  "t": 9.3,
+  "t2": 9.95,
+  "what": "reading lamp hum sags and flutters with the battery",
+  "pan": -0.3,
+  "dist": 0.9,
+  "db": -38
+ },
+ {
+  "t": 9.95,
+  "what": "V8 catches, body lurches",
+  "pan": 0,
+  "dist": 2,
+  "db": -9
+ },
+ {
+  "t": 9.95,
+  "what": "roll is thrown up out of the cup holder, foil flicks the plastic rim",
+  "pan": 0.05,
+  "dist": 0.4,
+  "db": -18
+ },
+ {
+  "t": 9.97,
+  "t2": 13.5,
+  "what": "V8 fast cold idle settling, felt through the seat frame, low; from 12.3 muffled as we go under the cushion",
+  "pan": 0,
+  "dist": 2,
+  "db": -20
+ },
+ {
+  "t": 10.0,
+  "what": "exhaust burbles outside behind the trunk",
+  "pan": 0,
+  "dist": 3,
+  "db": -22
+ },
+ {
+  "t": 10.02,
+  "what": "instrument needles sweep, faint electric tick",
+  "pan": -0.4,
+  "dist": 1.4,
+  "db": -34
+ },
+ {
+  "t": 10.05,
+  "t2": 13.5,
+  "what": "heater blower comes up slowly behind the dash",
+  "pan": 0,
+  "dist": 1.5,
+  "db": -32
+ },
+ {
+  "t": 10.05,
+  "what": "rosary beads rattle against the glass, die away",
+  "pan": 0,
+  "dist": 1.2,
+  "db": -30
+ },
+ {
+  "t": 10.28,
+  "what": "roll lands on old leather, soft slap, one small bounce at 10.39",
+  "pan": 0.05,
+  "dist": 0.4,
+  "db": -16
+ },
+ {
+  "t": 10.3,
+  "t2": 11.05,
+  "what": "roll of mints rolling on old leather, wax paper and foil, slow then faster",
+  "pan": 0.05,
+  "dist": 0.35,
+  "db": -18
+ },
+ {
+  "t": 10.75,
+  "what": "armrest hinge rattles once with the body",
+  "pan": 0,
+  "dist": 0.5,
+  "db": -28
+ },
+ {
+  "t": 11.05,
+  "what": "roll taps the lip of the cushion and stops, foil tail ticks",
+  "pan": 0.05,
+  "dist": 0.25,
+  "db": -18
+ },
+ {
+  "t": 11.05,
+  "t2": 11.45,
+  "what": "foil trembling with the idle",
+  "pan": 0.05,
+  "dist": 0.2,
+  "db": -26
+ },
+ {
+  "t": 11.45,
+  "what": "roll tips over the edge, foil scrapes the seat back",
+  "pan": 0.05,
+  "dist": 0.2,
+  "db": -16
+ },
+ {
+  "t": 11.75,
+  "t2": 12.0,
+  "what": "roll slides down between cushion and back, scraping cloth and springs",
+  "pan": 0.05,
+  "dist": 0.25,
+  "db": -18
+ },
+ {
+  "t": 12.02,
+  "what": "roll lands on sheet metal below the seat, hollow, deeper than expected",
+  "pan": 0,
+  "dist": 0.5,
+  "db": -14
+ },
+ {
+  "t": 12.2,
+  "what": "one loose mint clicks, rolls a hand's width, stops",
+  "pan": 0,
+  "dist": 0.6,
+  "db": -22
+ },
+ {
+  "t": 13.0,
+  "t2": 13.5,
+  "what": "everything closes to a low hollow resonance, like the inside of a box; cuts dead on the last frame",
+  "pan": 0,
+  "dist": 0.2,
+  "db": -26
+ }
+]

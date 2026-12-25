@@ -1,0 +1,228 @@
+[
+{
+"t": 0,
+"what": "Lincoln V8 idle, warm, slightly rough, recorded from the front",
+"pan": 0.1,
+"dist": 6.5,
+"t2": 16,
+"note": "10 m from 3.5 on, moves off to the right, stays under everything"
+},
+{
+"t": 0,
+"what": "winter wind over an open scrapyard, slow gusts",
+"pan": 0,
+"dist": 20,
+"t2": 16
+},
+{
+"t": 0,
+"what": "container port: low hum, far reach-stacker beeper once",
+"pan": -0.3,
+"dist": 400,
+"t2": 16
+},
+{
+"t": 0,
+"what": "wet snow ticking and hissing on a hot bonnet",
+"pan": 0.1,
+"dist": 6.5,
+"t2": 2.8
+},
+{
+"t": 0.25,
+"what": "driver door latch, heavy worn sedan",
+"pan": 0.2,
+"dist": 8
+},
+{
+"t": 0.33,
+"what": "driver door hinge creak, opening",
+"pan": 0.2,
+"dist": 8,
+"t2": 0.95
+},
+{
+"t": 0.42,
+"what": "passenger door latch",
+"pan": -0.05,
+"dist": 8
+},
+{
+"t": 0.45,
+"what": "door-ajar chime, three soft dings, muffled",
+"pan": 0.1,
+"dist": 8,
+"t2": 1.8
+},
+{
+"t": 0.5,
+"what": "passenger door hinge",
+"pan": -0.05,
+"dist": 8,
+"t2": 1.1
+},
+{
+"t": 0.98,
+"what": "rear springs creak, body rises",
+"pan": 0.15,
+"dist": 8
+},
+{
+"t": 1.02,
+"what": "shoes into slush, left side of the car",
+"pan": 0.25,
+"dist": 8
+},
+{
+"t": 1.4,
+"what": "shoes into slush, right side",
+"pan": -0.1,
+"dist": 8
+},
+{
+"t": 1.62,
+"what": "heavy sedan door slam, driver side, slap off sheet metal",
+"pan": 0.2,
+"dist": 8
+},
+{
+"t": 1.84,
+"what": "heavy sedan door slam, passenger side, slap",
+"pan": -0.05,
+"dist": 8
+},
+{
+"t": 2.0,
+"what": "high-beam relay clunk",
+"pan": 0,
+"dist": 8
+},
+{
+"t": 2.03,
+"what": "halogen filament sing, faint",
+"pan": 0,
+"dist": 8,
+"t2": 3.0
+},
+{
+"t": 2.4,
+"what": "two men walking away over frozen gravel and slush, uneven",
+"pan": 0.4,
+"dist": 9,
+"t2": 7.5
+},
+{
+"t": 3.0,
+"what": "loose corrugated sheet rattling on the shed",
+"pan": -0.6,
+"dist": 8,
+"t2": 4.6
+},
+{
+"t": 3.4,
+"what": "wet poly tarp, close: hem dragging on ice",
+"pan": -0.2,
+"dist": 1.4,
+"t2": 4.4
+},
+{
+"t": 4.0,
+"what": "wind over the cloth, low flap in the folds",
+"pan": -0.2,
+"dist": 1.2,
+"t2": 9.4
+},
+{
+"t": 5.5,
+"what": "meltwater dripping off the hem on to slush, irregular",
+"pan": 0.2,
+"dist": 1.4,
+"t2": 16
+},
+{
+"t": 6.6,
+"what": "first gust: wet poly tarp crackle",
+"pan": -0.1,
+"dist": 1.1,
+"t2": 7.4
+},
+{
+"t": 8.2,
+"what": "tarp swells, plastic creak, rope strains",
+"pan": -0.1,
+"dist": 1.1,
+"t2": 9.0
+},
+{
+"t": 8.7,
+"what": "rope ticks against the wing",
+"pan": -0.4,
+"dist": 0.9,
+"t2": 9.4
+},
+{
+"t": 9.1,
+"what": "gust building in the wires",
+"pan": 0,
+"dist": 10,
+"t2": 10.0
+},
+{
+"t": 9.5,
+"what": "ice seal along the hem cracks and lets go",
+"pan": 0.2,
+"dist": 1.1
+},
+{
+"t": 9.65,
+"what": "big wet canvas whip, corner thrown back over the bonnet",
+"pan": 0.1,
+"dist": 1.0
+},
+{
+"t": 9.8,
+"what": "snow slides off in one soft sheet",
+"pan": 0.1,
+"dist": 1.0,
+"t2": 10.5
+},
+{
+"t": 10.0,
+"what": "crumbs of ice skitter over painted steel",
+"pan": -0.05,
+"dist": 0.9,
+"t2": 10.7
+},
+{
+"t": 10.4,
+"what": "tarp edge flutter, fast, heavy plastic",
+"pan": 0.2,
+"dist": 1.1,
+"t2": 16
+},
+{
+"t": 11.2,
+"what": "tarp crack, full stretch",
+"pan": 0.2,
+"dist": 1.1
+},
+{
+"t": 11.8,
+"what": "snowflakes ticking on bare paint, very close",
+"pan": -0.1,
+"dist": 0.9,
+"t2": 16
+},
+{
+"t": 13.0,
+"what": "second crack, softer",
+"pan": 0.2,
+"dist": 1.1
+},
+{
+"t": 14.2,
+"what": "old dog, one low huff from the office",
+"pan": 0.4,
+"dist": 10
+}
+]

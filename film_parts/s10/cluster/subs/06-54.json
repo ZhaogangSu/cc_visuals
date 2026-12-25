@@ -1,0 +1,62 @@
+{
+ "take": "06-54",
+ "seconds": 24.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "叫 Wilson，家住布朗克斯。是个好孩子。",
+   "en": "Wilson. From the Bronx. Good kid.",
+   "t0": 1.0,
+   "t1": 4.4
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "他说过要去哪儿吗？",
+   "en": "Did he say where he would go?",
+   "t0": 4.9,
+   "t1": 6.9
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "他说他要回去问他外婆。",
+   "en": "He said he was gonna ask his grandmother.",
+   "t0": 7.3,
+   "t1": 9.9
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "今天晚上还有别的人来问过这辆灵车吗？",
+   "en": "Has anyone else come here tonight, asking about the car?",
+   "t0": 10.5,
+   "t1": 14.067
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "Anthony 手下的 Dom 和 Joey，",
+   "en": "Two of Anthony's guys, Dom Fusco and the little one, Joey.",
+   "t0": 14.5,
+   "t1": 17.0
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "比你们早到10分钟。",
+   "en": "Ten minutes before you.",
+   "t0": 17.2,
+   "t1": 19.2
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "他们连 Mel 的遗体怎么样了，都没有问一句。",
+   "en": "They didn't even ask how Mel was.",
+   "t0": 19.6,
+   "t1": 23.167
+  }
+ ]
+}

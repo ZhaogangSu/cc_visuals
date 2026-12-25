@@ -1,0 +1,244 @@
+[
+{
+"t": 0.0,
+"t2": 3.9,
+"what": "night cemetery, light wind in bare branches",
+"pan": 0,
+"dist": 15
+},
+{
+"t": 0.0,
+"t2": 3.9,
+"what": "dry snow ticking on granite and dead leaves",
+"pan": 0,
+"dist": 2
+},
+{
+"t": 0.0,
+"t2": 3.9,
+"what": "distant highway hiss",
+"pan": -0.4,
+"dist": 900
+},
+{
+"t": 0.9,
+"t2": 1.6,
+"what": "iron gate chain taps once in the wind",
+"pan": 0.5,
+"dist": 20
+},
+{
+"t": 1.2,
+"what": "candle flame flutters inside red glass",
+"pan": -0.4,
+"dist": 2
+},
+{
+"t": 2.4,
+"t2": 3.9,
+"what": "wind drops as the lens sinks to the snow",
+"pan": 0,
+"dist": 1
+},
+{
+"t": 3.87,
+"what": "breaking through frozen snow crust, short dull crunch",
+"pan": 0,
+"dist": 0.1
+},
+{
+"t": 3.93,
+"t2": 4.3,
+"what": "dead grass and roots tearing past",
+"pan": 0,
+"dist": 0.1
+},
+{
+"t": 4.0,
+"t2": 25.0,
+"what": "underground: air gone, very low earth tone",
+"pan": 0,
+"dist": 1
+},
+{
+"t": 4.1,
+"t2": 9.4,
+"what": "loose crumbs of soil trickle down the cut",
+"pan": 0.1,
+"dist": 0.8
+},
+{
+"t": 5.6,
+"what": "small stone lets go and rolls",
+"pan": 0.3,
+"dist": 0.7
+},
+{
+"t": 7.9,
+"t2": 9.2,
+"what": "gravel shifting, a few pebbles tick on each other",
+"pan": -0.2,
+"dist": 0.7
+},
+{
+"t": 9.4,
+"what": "bronze lid ticks and groans under the weight of earth",
+"pan": 0,
+"dist": 0.8
+},
+{
+"t": 9.6,
+"t2": 10.4,
+"what": "grains of soil patter on thin hollow metal",
+"pan": 0.1,
+"dist": 0.8
+},
+{
+"t": 10.2,
+"t2": 20.97,
+"what": "muffled close cloth-lined silence",
+"pan": 0,
+"dist": 0.5
+},
+{
+"t": 11.5,
+"what": "petal lands on satin",
+"pan": 0.3,
+"dist": 0.7
+},
+{
+"t": 11.9,
+"what": "petal lands on satin",
+"pan": 0.1,
+"dist": 0.7
+},
+{
+"t": 12.4,
+"what": "petal lands on the pillow",
+"pan": -0.2,
+"dist": 0.7
+},
+{
+"t": 12.6,
+"t2": 14.6,
+"what": "rosary beads start to slide over satin, soft rattle",
+"pan": -0.1,
+"dist": 0.7
+},
+{
+"t": 13.4,
+"what": "petal lands on satin",
+"pan": 0,
+"dist": 0.7
+},
+{
+"t": 14.0,
+"what": "petal lands on satin",
+"pan": 0.2,
+"dist": 0.7
+},
+{
+"t": 14.1,
+"what": "metal cross drops over the edge, tiny ring",
+"pan": -0.05,
+"dist": 0.7
+},
+{
+"t": 14.2,
+"t2": 16.5,
+"what": "cross taps the board, slower each time",
+"pan": 0,
+"dist": 0.7
+},
+{
+"t": 15.4,
+"what": "board edge passes the ear, dull wood pressure change",
+"pan": 0,
+"dist": 0.3
+},
+{
+"t": 15.4,
+"what": "two leather soles in the dark, leather creaks once, almost nothing",
+"pan": 0.1,
+"dist": 0.7
+},
+{
+"t": 16.2,
+"t2": 21.5,
+"what": "hollow low metal box under raw pine, cold, no cloth any more",
+"pan": 0,
+"dist": 0.3
+},
+{
+"t": 17.4,
+"t2": 23.18,
+"what": "thread of dry earth running through a gap in the board onto the metal floor",
+"pan": 0.0,
+"dist": 0.9
+},
+{
+"t": 20.09,
+"what": "board above bends, slow creak",
+"pan": 0.1,
+"dist": 0.4
+},
+{
+"t": 20.76,
+"what": "nail squeaks in old wood overhead",
+"pan": 0.2,
+"dist": 0.3
+},
+{
+"t": 21.5,
+"t2": 22.8,
+"what": "leaving the box, space opens, earth tone returns",
+"pan": 0,
+"dist": 1.5
+},
+{
+"t": 22.4,
+"t2": 24.8,
+"what": "earth pours in, heavier and heavier",
+"pan": 0,
+"dist": 1.5
+},
+{
+"t": 23.2,
+"t2": 24.2,
+"what": "clods thud on the hollow bronze lid",
+"pan": 0,
+"dist": 2
+},
+{
+"t": 23.5,
+"what": "the earth shuts over the lid: one deep dull thud, hollowness gone",
+"pan": 0,
+"dist": 2
+},
+{
+"t": 24.95,
+"what": "up through the crust, soft crunch",
+"pan": 0,
+"dist": 0.1
+},
+{
+"t": 25.0,
+"t2": 27.0,
+"what": "night wind returns, thin and quiet",
+"pan": 0,
+"dist": 10
+},
+{
+"t": 25.09,
+"t2": 27.0,
+"what": "snow settling, almost nothing",
+"pan": 0,
+"dist": 2
+},
+{
+"t": 25.47,
+"what": "candle flame flutters inside red glass",
+"pan": -0.4,
+"dist": 2
+}
+]

@@ -1,0 +1,30 @@
+{
+ "take": "07-03",
+ "seconds": 11.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "这件事怪你。",
+   "en": "This is your fault.",
+   "t0": 0.7,
+   "t1": 2.2
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "是你跟我说的，不会再有人打开那口棺材。",
+   "en": "You told me nobody would ever open that box again.",
+   "t0": 2.5,
+   "t1": 5.95
+  },
+  {
+   "k": "line",
+   "who": "Sal",
+   "zh": "我怎么会知道他们半路上要停下来喝酒？",
+   "en": "How was I supposed to know they'd stop for a drink?",
+   "t0": 6.4,
+   "t1": 10.0
+  }
+ ]
+}

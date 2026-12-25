@@ -1,0 +1,11 @@
+All CC0 1.0 (public domain). Converted here: normals integrated to 16-bit height maps, colour maps reduced to neutral detail maps.
+leather_h.png leather_c.jpg leather_r.jpg   Leather032              https://ambientcg.com/view?id=Leather032
+crease_h.png crease_c.jpg                   Fabric Leather 02       https://polyhaven.com/a/fabric_leather_02
+wool_c.jpg                                  Poly Wool Herringbone   https://polyhaven.com/a/poly_wool_herringbone
+carpet_c.jpg carpet_h.jpg                   Dirty Carpet            https://polyhaven.com/a/dirty_carpet
+hand.jpg                                    Fingerprints004         https://ambientcg.com/view?id=Fingerprints004
+grime.jpg                                   SurfaceImperfections013 https://ambientcg.com/view?id=SurfaceImperfections013
+smear.jpg                                   Smear007                https://ambientcg.com/view?id=Smear007
+scratch.jpg                                 Scratches004            https://ambientcg.com/view?id=Scratches004
+gloves.npz (mesh only)                      Garden Gloves 01        https://polyhaven.com/a/garden_gloves_01
+takes/_06b/car_tex/*                        drawn for this film (invented map cover, invented garage ticket, sleeve swipe)

@@ -1,0 +1,196 @@
+{
+ "06-01": [
+  {
+   "k": "narr",
+   "who": null,
+   "zh": "两个人开着 Mel 的旧车，去追 Mel 的灵车。",
+   "en": "",
+   "start": 150,
+   "dur": 119
+  },
+  {
+   "k": "narr",
+   "who": null,
+   "zh": "后座的杯架里，还放着他没吃完的半卷薄荷糖。",
+   "en": "",
+   "start": 400,
+   "dur": 123
+  }
+ ],
+ "06-02": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你知道办一场婚礼要花多少钱吗？",
+   "en": "You know what a wedding costs?",
+   "start": 30,
+   "dur": 93
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "312个人，每个人285美元。",
+   "en": "Three hundred and twelve people. Two eighty-five a plate.",
+   "start": 140,
+   "dur": 79
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我女儿又想要弦乐四重奏，又想要乐队。",
+   "en": "My daughter wants a string quartet and a band.",
+   "start": 240,
+   "dur": 106
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我说宝贝，选一个吧。她就哭了。",
+   "en": "I said, sweetheart, pick one. She cried.",
+   "start": 352,
+   "dur": 111
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我要是死了，谁挽着她走红毯？",
+   "en": "And if I'm dead, who walks her down the aisle?",
+   "start": 476,
+   "dur": 84
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我弟弟？他在坐牢，要蹲到2031年。",
+   "en": "My brother? He's in Allenwood till 2031.",
+   "start": 566,
+   "dur": 98
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "会是你挽着她走。",
+   "en": "You'll walk her down the aisle.",
+   "start": 675,
+   "dur": 54
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你不了解 Paul。",
+   "en": "You don't know Paul.",
+   "start": 735,
+   "dur": 56
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "婚宴的菜单上有什么？",
+   "en": "What's on the menu?",
+   "start": 795,
+   "dur": 68
+  }
+ ],
+ "06-03": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "生蚝。烤蛤蜊。",
+   "en": "Oysters. Baked clams.",
+   "start": 40,
+   "dur": 71
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "一整条20磅的火腿，当面切，薄得能透光。",
+   "en": "A twenty-pound prosciutto. They slice it right in front of you.",
+   "start": 125,
+   "dur": 113
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "龙虾方饺。",
+   "en": "Lobster ravioli.",
+   "start": 255,
+   "dur": 43
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "菲力牛排，或者海鲈鱼。",
+   "en": "Then the filet, or the sea bass.",
+   "start": 330,
+   "dur": 73
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "还有奶油卷。我试吃了9个。",
+   "en": "And cannoli. I tried nine.",
+   "start": 430,
+   "dur": 99
+  }
+ ],
+ "06-04": [
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "灵车停下来了。新泽西州纽瓦克市，多里默斯大道。",
+   "en": "",
+   "start": 30,
+   "dur": 124
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "旁边全是仓库和油罐。已经停了13分钟。",
+   "en": "",
+   "start": 160,
+   "dur": 115
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你是不是有间办公室，有人盯着地图？",
+   "en": "You got people in an office somewhere? Watching a map?",
+   "start": 281,
+   "dur": 91
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "是我的女朋友们。",
+   "en": "My girlfriends.",
+   "start": 378,
+   "dur": 58
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "女朋友“们”。你说的是“们”。",
+   "en": "Girlfriends. With an S.",
+   "start": 521,
+   "dur": 101
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "请看路。",
+   "en": "Watch the road, please.",
+   "start": 626,
+   "dur": 38
+  }
+ ],
+ "06-05": [
+  {
+   "k": "narr",
+   "who": null,
+   "zh": "离监狱不到1公里，有一家废车场。",
+   "en": "",
+   "start": 390,
+   "dur": 93
+  }
+ ]
+}

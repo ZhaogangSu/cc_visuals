@@ -1,0 +1,38 @@
+{
+ "take": "06-58",
+ "seconds": 13.5,
+ "cues": [
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "Mel 给我打电话的时候说，",
+   "en": "When he telephoned me, he said:",
+   "t0": 0.2,
+   "t1": 2.5
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "我的棺材里不能有别人。",
+   "en": "nobody else in the box.",
+   "t0": 2.5,
+   "t1": 4.75
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "他早就料到了。这个老混蛋。",
+   "en": "He knew. That old son of a bitch.",
+   "t0": 4.85,
+   "t1": 7.25
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "因为他自己以前就这么干过。",
+   "en": "Because he used to do it.",
+   "t0": 7.3,
+   "t1": 9.9
+  }
+ ]
+}

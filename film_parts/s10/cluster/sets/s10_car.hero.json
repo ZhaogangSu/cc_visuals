@@ -1,0 +1,12 @@
+{
+ "cupphone": {
+  "hero": "cupphone",
+  "sha": "e25b03d88b9cbd9610691d867c3a58b4ac6d8171",
+  "lod": false
+ },
+ "mints": {
+  "hero": "mints",
+  "sha": "c201d31efdef5499f0180fdb0f05da7edcedf202",
+  "lod": false
+ }
+}

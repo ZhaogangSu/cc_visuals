@@ -1,0 +1,3 @@
+tarp.npz, grid.npz  cloth solved offline for this take (own work, CC0)
+paint.npz           bonnet and wing re-meshed and smoothed from the covered car already in s10_yard.blend (licence as listed there)
+paint.npz: bonnet surface remeshed from "( FREE ) Lamborghini Urus - SDC Carbone Edition" by 3Duae, https://sketchfab.com/3d-models/647849f2b10e42a39365a0f572968f5e, CC-BY 4.0
