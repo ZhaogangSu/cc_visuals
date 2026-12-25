@@ -1,0 +1,14 @@
+{
+ "take": "lib",
+ "seconds": 11.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "警察！我在这儿！",
+   "en": "Police! Over here!",
+   "t0": 5.9,
+   "t1": 8.2
+  }
+ ]
+}

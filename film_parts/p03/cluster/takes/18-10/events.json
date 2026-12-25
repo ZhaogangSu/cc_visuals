@@ -1,0 +1,512 @@
+[
+{
+"t": 0.1,
+"what": "running leather sole slaps water",
+"where": [
+-1.57,
+11.28,
+0
+],
+"force": 0.55
+},
+{
+"t": 0.335,
+"what": "running leather sole slaps water",
+"where": [
+-1.65,
+12.16,
+0
+],
+"force": 0.55
+},
+{
+"t": 0.57,
+"what": "running leather sole slaps water",
+"where": [
+-1.42,
+13.03,
+0
+],
+"force": 0.55
+},
+{
+"t": 0.805,
+"what": "running leather sole slaps water",
+"where": [
+-1.5,
+13.89,
+0
+],
+"force": 0.55
+},
+{
+"t": 1.04,
+"what": "running leather sole slaps water",
+"where": [
+-1.29,
+14.75,
+0
+],
+"force": 0.55
+},
+{
+"t": 1.275,
+"what": "running leather sole slaps water",
+"where": [
+-1.39,
+15.62,
+0
+],
+"force": 0.55
+},
+{
+"t": 1.51,
+"what": "running leather sole slaps water",
+"where": [
+-1.19,
+16.49,
+0
+],
+"force": 0.55
+},
+{
+"t": 1.68,
+"what": "leather sole loses its grip, long squeal",
+"where": [
+-1.16,
+17.1,
+0
+],
+"force": 0.7
+},
+{
+"t": 2.1,
+"what": "a heavy man falls flat in ice water",
+"where": [
+-1.16,
+18.9,
+0
+],
+"force": 1.0
+},
+{
+"t": 2.4,
+"what": "crate hits the wet floor",
+"where": [
+-2.06,
+19.8,
+0
+],
+"force": 0.6
+},
+{
+"t": 2.444,
+"what": "crate hits the wet floor",
+"where": [
+-2.09,
+19.93,
+0
+],
+"force": 0.6
+},
+{
+"t": 2.47,
+"what": "crate hits the wet floor",
+"where": [
+-2.08,
+20.24,
+0
+],
+"force": 0.6
+},
+{
+"t": 2.6,
+"what": "wet fish slap on concrete",
+"where": [
+-2.08,
+20.5,
+0
+],
+"force": 0.5
+},
+{
+"t": 2.639,
+"what": "crate hits the wet floor",
+"where": [
+-2.06,
+20.97,
+0
+],
+"force": 0.6
+},
+{
+"t": 2.645,
+"what": "crate hits the wet floor",
+"where": [
+-2.07,
+20.77,
+0
+],
+"force": 0.6
+},
+{
+"t": 2.65,
+"what": "scrambles up on hands and knees",
+"where": [
+-1.16,
+20.4,
+0
+],
+"force": 0.6
+},
+{
+"t": 2.67,
+"what": "heavy steel thing crashes over",
+"where": [
+-2.11,
+18.55,
+0
+],
+"force": 0.9
+},
+{
+"t": 2.791,
+"what": "crate hits the wet floor",
+"where": [
+-2.08,
+21.06,
+0
+],
+"force": 0.6
+},
+{
+"t": 3.12,
+"what": "running leather sole slaps water",
+"where": [
+-1.3,
+21.12,
+0
+],
+"force": 0.55
+},
+{
+"t": 3.38,
+"what": "running leather sole slaps water",
+"where": [
+-1.24,
+21.96,
+0
+],
+"force": 0.55
+},
+{
+"t": 3.62,
+"what": "running leather sole slaps water",
+"where": [
+-1.51,
+22.86,
+0
+],
+"force": 0.55
+},
+{
+"t": 3.86,
+"what": "running leather sole slaps water",
+"where": [
+-1.48,
+23.82,
+0
+],
+"force": 0.55
+},
+{
+"t": 4.1,
+"what": "running leather sole slaps water",
+"where": [
+-1.75,
+24.82,
+0
+],
+"force": 0.55
+},
+{
+"t": 4.34,
+"what": "running leather sole slaps water",
+"where": [
+-1.67,
+25.88,
+0
+],
+"force": 0.55
+},
+{
+"t": 4.58,
+"what": "running leather sole slaps water",
+"where": [
+-1.81,
+26.98,
+0
+],
+"force": 0.55
+},
+{
+"t": 4.67,
+"what": "heavy steel thing crashes over",
+"where": [
+-0.81,
+25.6,
+0
+],
+"force": 0.9
+},
+{
+"t": 4.8,
+"what": "running leather sole slaps water",
+"where": [
+-1.62,
+28.0,
+0
+],
+"force": 0.55
+},
+{
+"t": 4.92,
+"what": "leather sole loses its grip, long squeal",
+"where": [
+-1.57,
+28.8,
+0
+],
+"force": 0.7
+},
+{
+"t": 5.35,
+"what": "a heavy man falls flat in ice water",
+"where": [
+-1.57,
+30.5,
+0
+],
+"force": 1.0
+},
+{
+"t": 5.65,
+"what": "crate hits the wet floor",
+"where": [
+-0.54,
+31.32,
+0
+],
+"force": 0.6
+},
+{
+"t": 5.72,
+"what": "crate hits the wet floor",
+"where": [
+-0.51,
+31.8,
+0
+],
+"force": 0.6
+},
+{
+"t": 5.756,
+"what": "crate hits the wet floor",
+"where": [
+-0.55,
+31.43,
+0
+],
+"force": 0.6
+},
+{
+"t": 5.805,
+"what": "crate hits the wet floor",
+"where": [
+-0.54,
+32.14,
+0
+],
+"force": 0.6
+},
+{
+"t": 5.83,
+"what": "lost loafer lands and spins on wet concrete",
+"where": [
+-1.4,
+31.55,
+0
+],
+"force": 0.5
+},
+{
+"t": 5.85,
+"what": "wet fish slap on concrete",
+"where": [
+-0.52,
+32.0,
+0
+],
+"force": 0.5
+},
+{
+"t": 5.885,
+"what": "crate hits the wet floor",
+"where": [
+-0.49,
+32.11,
+0
+],
+"force": 0.6
+},
+{
+"t": 5.9,
+"what": "scrambles up on hands and knees",
+"where": [
+-1.57,
+32.0,
+0
+],
+"force": 0.6
+},
+{
+"t": 6.062,
+"what": "crate hits the wet floor",
+"where": [
+-0.53,
+33.45,
+0
+],
+"force": 0.6
+},
+{
+"t": 6.3,
+"what": "running leather sole slaps water",
+"where": [
+-1.49,
+32.47,
+0
+],
+"force": 0.55
+},
+{
+"t": 6.58,
+"what": "wet sock slaps water",
+"where": [
+-1.68,
+33.35,
+0
+],
+"force": 0.55
+},
+{
+"t": 6.84,
+"what": "running leather sole slaps water",
+"where": [
+-1.59,
+34.31,
+0
+],
+"force": 0.55
+},
+{
+"t": 7.08,
+"what": "wet sock slaps water",
+"where": [
+-1.82,
+35.29,
+0
+],
+"force": 0.55
+},
+{
+"t": 7.32,
+"what": "running leather sole slaps water",
+"where": [
+-1.76,
+36.33,
+0
+],
+"force": 0.55
+},
+{
+"t": 7.56,
+"what": "wet sock slaps water",
+"where": [
+-2.01,
+37.43,
+0
+],
+"force": 0.55
+},
+{
+"t": 7.8,
+"what": "running leather sole slaps water",
+"where": [
+-1.95,
+38.59,
+0
+],
+"force": 0.55
+},
+{
+"t": 8.04,
+"what": "wet sock slaps water",
+"where": [
+-2.18,
+39.79,
+0
+],
+"force": 0.55
+},
+{
+"t": 8.28,
+"what": "running leather sole slaps water",
+"where": [
+-2.1,
+41.01,
+0
+],
+"force": 0.55
+},
+{
+"t": 8.52,
+"what": "wet sock slaps water",
+"where": [
+-2.32,
+42.28,
+0
+],
+"force": 0.55
+},
+{
+"t": 8.76,
+"what": "running leather sole slaps water",
+"where": [
+-2.24,
+43.59,
+0
+],
+"force": 0.55
+},
+{
+"t": 8.98,
+"what": "wet sock slaps water",
+"where": [
+-2.45,
+44.81,
+0
+],
+"force": 0.55
+},
+{
+"t": 9.08,
+"what": "bursts through the plastic strip curtain",
+"where": [
+-2.4,
+47.8,
+1.2
+],
+"force": 0.9
+}
+]

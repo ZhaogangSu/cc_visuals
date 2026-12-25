@@ -1,0 +1,372 @@
+[
+{
+"t": 0.222,
+"what": "drip",
+"where": [
+-2.2,
+-4.9,
+0
+],
+"force": 0.2
+},
+{
+"t": 0.7,
+"what": "knee hits ice water",
+"where": [
+-1.9,
+-4.36,
+0
+],
+"force": 1.0
+},
+{
+"t": 0.85,
+"what": "knee hits ice water",
+"where": [
+-1.62,
+-4.24,
+0
+],
+"force": 0.8
+},
+{
+"t": 1.0,
+"what": "the wave hits the plywood board, it rocks, nails scrape",
+"where": [
+-1.42,
+-5.32,
+0
+],
+"force": 0.45
+},
+{
+"t": 2.55,
+"what": "leather sole steps in slush",
+"where": [
+-3.42,
+-2.16,
+0
+],
+"force": 0.3
+},
+{
+"t": 2.752,
+"what": "drip",
+"where": [
+-1.35,
+-4.9,
+0
+],
+"force": 0.2
+},
+{
+"t": 3.05,
+"what": "leather sole steps in slush",
+"where": [
+-3.1,
+-2.62,
+0
+],
+"force": 0.31
+},
+{
+"t": 3.55,
+"what": "leather sole steps in slush",
+"where": [
+-2.6,
+-2.72,
+0
+],
+"force": 0.33
+},
+{
+"t": 4.05,
+"what": "leather sole steps in slush",
+"where": [
+-2.28,
+-3.08,
+0
+],
+"force": 0.34
+},
+{
+"t": 4.302,
+"what": "drip",
+"where": [
+-1.0,
+-4.3,
+0
+],
+"force": 0.2
+},
+{
+"t": 4.55,
+"what": "leather sole steps in slush",
+"where": [
+-1.93,
+-3.22,
+0
+],
+"force": 0.35
+},
+{
+"t": 4.95,
+"what": "leather sole steps in slush",
+"where": [
+-1.72,
+-3.28,
+0
+],
+"force": 0.37
+},
+{
+"t": 5.55,
+"what": "leather sole steps in slush",
+"where": [
+-1.69,
+-3.0,
+0
+],
+"force": 0.38
+},
+{
+"t": 6.0,
+"what": "leather sole steps in slush",
+"where": [
+-1.85,
+-2.5,
+0
+],
+"force": 0.4
+},
+{
+"t": 6.55,
+"what": "leather sole steps in slush",
+"where": [
+-1.7,
+-2.02,
+0
+],
+"force": 0.41
+},
+{
+"t": 6.802,
+"what": "drip",
+"where": [
+-2.3,
+-2.2,
+0
+],
+"force": 0.2
+},
+{
+"t": 7.0,
+"what": "leather sole steps in slush",
+"where": [
+-1.84,
+-1.55,
+0
+],
+"force": 0.42
+},
+{
+"t": 7.42,
+"what": "leather sole steps in slush",
+"where": [
+-1.66,
+-1.07,
+0
+],
+"force": 0.44
+},
+{
+"t": 7.82,
+"what": "leather sole steps in slush",
+"where": [
+-1.83,
+-0.6,
+0
+],
+"force": 0.45
+},
+{
+"t": 8.2,
+"what": "leather sole steps in slush",
+"where": [
+-1.62,
+-0.13,
+0
+],
+"force": 0.46
+},
+{
+"t": 8.56,
+"what": "leather sole steps in slush",
+"where": [
+-1.8,
+0.34,
+0
+],
+"force": 0.48
+},
+{
+"t": 8.602,
+"what": "drip",
+"where": [
+-1.9,
+-0.4,
+0
+],
+"force": 0.2
+},
+{
+"t": 8.9,
+"what": "leather sole steps in slush",
+"where": [
+-1.6,
+0.8,
+0
+],
+"force": 0.49
+},
+{
+"t": 9.24,
+"what": "leather sole steps in slush",
+"where": [
+-1.73,
+1.27,
+0
+],
+"force": 0.5
+},
+{
+"t": 9.56,
+"what": "leather sole steps in slush",
+"where": [
+-1.53,
+1.73,
+0
+],
+"force": 0.52
+},
+{
+"t": 9.86,
+"what": "leather sole steps in slush",
+"where": [
+-1.59,
+2.2,
+0
+],
+"force": 0.53
+},
+{
+"t": 10.14,
+"what": "leather sole steps in slush",
+"where": [
+-1.29,
+2.66,
+0
+],
+"force": 0.55
+},
+{
+"t": 10.4,
+"what": "leather sole steps in slush",
+"where": [
+-1.43,
+3.12,
+0
+],
+"force": 0.56
+},
+{
+"t": 10.5,
+"what": "back slams into the hearse, body rocks on its springs",
+"where": [
+-1.05,
+3.1,
+1.1
+],
+"force": 1.0
+},
+{
+"t": 10.95,
+"what": "shaken water drops patter on the floor",
+"where": [
+-1.4,
+2,
+0
+],
+"force": 0.5
+},
+{
+"t": 11.0,
+"what": "tail door creaks on its hinge",
+"where": [
+0,
+3.9,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 11.302,
+"what": "drip",
+"where": [
+-1.9,
+1.4,
+0
+],
+"force": 0.2
+},
+{
+"t": 11.45,
+"what": "leather sole steps in slush",
+"where": [
+-1.6,
+3.3,
+0
+],
+"force": 0.57
+},
+{
+"t": 11.95,
+"what": "leather sole steps in slush",
+"where": [
+-1.98,
+3.62,
+0
+],
+"force": 0.59
+},
+{
+"t": 12.5,
+"what": "leather sole steps in slush",
+"where": [
+-2.02,
+4.1,
+0
+],
+"force": 0.6
+},
+{
+"t": 13.9,
+"what": "leather creak, nickel pistol slides up over wood",
+"where": [
+-1.56,
+4.24,
+1.36
+],
+"force": 0.35
+},
+{
+"t": 15.0,
+"what": "safety clicks off",
+"where": [
+-1.56,
+4.24,
+1.36
+],
+"force": 0.5
+}
+]

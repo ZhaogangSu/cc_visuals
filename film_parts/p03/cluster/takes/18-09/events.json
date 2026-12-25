@@ -1,0 +1,19 @@
+[
+{"t":0.0,"what":"full paper cup has just been set down on a paper napkin (soft tap, tail only)","where":[-3.0,2.62,0.5],"force":0.15},
+{"t":2.0,"end":2.9,"what":"sugar sachet slides over wet wood and paper, stops","where":[-3.0,2.59,0.5],"force":0.15},
+{"t":4.25,"end":5.3,"what":"empty paper cup slides across wood, up on the napkin, rocks once and stands","where":[-2.88,2.62,0.5],"force":0.25},
+{"t":7.6,"end":8.5,"what":"far big door opens: a draught, the steam leans over","where":[0,47,2],"force":0.3},
+{"t":8.95,"what":"crack of ice settling in the tub; first ring in the coffee","where":[-2.3,2.75,0.38],"force":0.35},
+{"t":9.65,"what":"distant siren begins; red light in the coffee","where":[0,60,2],"force":0.3},
+{"t":10.3,"what":"blue light joins; siren nearer from here on","where":[0,60,2],"force":0.4},
+{"t":9.75,"what":"low thud, ring in coffee","where":[0,47,0],"force":0.3},
+{"t":10.35,"what":"low thud, ring in coffee","where":[0,47,0],"force":0.35},
+{"t":10.9,"what":"low thud, ring in coffee","where":[0,47,0],"force":0.4},
+{"t":11.4,"what":"low thud, ring in coffee","where":[0,47,0],"force":0.45},
+{"t":12.1,"end":12.5,"what":"nickel slide drags back over the pallet's top edge (metal on wood)","where":[-1.43,4.07,1.35],"force":0.3},
+{"t":13.37,"end":13.8,"what":"pistol falls, turning (nothing but air)","where":[-2.2,2.85,0.9],"force":0.1},
+{"t":13.8,"what":"pistol stabs into crushed ice: crunch, steel ring, tub jumps","where":[-2.32,2.74,0.37],"force":1.0},
+{"t":13.9,"end":14.6,"what":"ice chips rattle on concrete and tub rim","where":[-2.3,2.75,0.1],"force":0.5},
+{"t":14.0,"what":"two heavy fish slap back onto the ice","where":[-2.3,2.75,0.4],"force":0.5},
+{"t":14.7,"end":18.0,"what":"melt water ticks from the steel; ice settles; siren full, near","where":[-2.3,2.75,0.4],"force":0.2}
+]

@@ -1,0 +1,372 @@
+[
+{
+"t": 0,
+"what": "ceiling ballasts hum, uneven, sags with the shouting",
+"where": [
+0,
+20,
+6
+],
+"force": 0.25
+},
+{
+"t": 0.55,
+"what": "pistol slide scrapes along the pallet edge as the wrist turns",
+"where": [
+-1.5,
+4.1,
+1.35
+],
+"force": 0.35
+},
+{
+"t": 1.0,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 1.0,
+"what": "tubes dip and buzz",
+"where": [
+0,
+10,
+6
+],
+"force": 0.4
+},
+{
+"t": 1.34,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 1.68,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 1.95,
+"what": "cloth and leather creak, the arm swings round",
+"where": [
+-1.4,
+4.2,
+1.35
+],
+"force": 0.4
+},
+{
+"t": 2.02,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 2.9,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 2.9,
+"what": "tubes dip and buzz",
+"where": [
+0,
+10,
+6
+],
+"force": 0.4
+},
+{
+"t": 3.24,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 3.58,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 3.92,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 4.26,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 4.45,
+"what": "tubes dip and buzz",
+"where": [
+0,
+10,
+6
+],
+"force": 0.4
+},
+{
+"t": 4.6,
+"what": "breath forced out behind the pallet",
+"where": [
+-1.3,
+4.36,
+1.5
+],
+"force": 0.5
+},
+{
+"t": 4.8,
+"what": "tubes dip and buzz",
+"where": [
+0,
+10,
+6
+],
+"force": 0.4
+},
+{
+"t": 5.2,
+"what": "fluorescent tube bursts",
+"where": [
+-1.3,
+7.2,
+5.9
+],
+"force": 1.0
+},
+{
+"t": 5.2,
+"what": "glass falls on concrete and on the coffin lid",
+"where": [
+-1.3,
+7,
+0
+],
+"force": 0.6
+},
+{
+"t": 5.35,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+-2,
+6
+],
+"force": 0.9
+},
+{
+"t": 5.376,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+2,
+6
+],
+"force": 0.85
+},
+{
+"t": 5.433,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+6,
+6
+],
+"force": 0.81
+},
+{
+"t": 5.45,
+"what": "one fixture drops from its chain and swings, creaking",
+"where": [
+0,
+30,
+5.5
+],
+"force": 0.5
+},
+{
+"t": 5.513,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+10,
+6
+],
+"force": 0.76
+},
+{
+"t": 5.614,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+14,
+6
+],
+"force": 0.71
+},
+{
+"t": 5.732,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+18,
+6
+],
+"force": 0.67
+},
+{
+"t": 5.868,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+22,
+6
+],
+"force": 0.62
+},
+{
+"t": 6.02,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+26,
+6
+],
+"force": 0.57
+},
+{
+"t": 6.187,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+30,
+6
+],
+"force": 0.53
+},
+{
+"t": 6.369,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+34,
+6
+],
+"force": 0.48
+},
+{
+"t": 6.564,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+38,
+6
+],
+"force": 0.43
+},
+{
+"t": 6.773,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+42,
+6
+],
+"force": 0.39
+},
+{
+"t": 6.995,
+"what": "lamp row off: relay clack, ballast dies",
+"where": [
+0,
+46,
+6
+],
+"force": 0.34
+},
+{
+"t": 7.45,
+"what": "the last swinging tube goes out",
+"where": [
+0,
+30,
+5
+],
+"force": 0.3
+},
+{
+"t": 7.5,
+"what": "silence: only the hall, water, far street",
+"where": [
+0,
+20,
+1
+],
+"force": 0.05
+},
+{
+"t": 8.0,
+"what": "one drip into a puddle",
+"where": [
+-2.05,
+4.1,
+0
+],
+"force": 0.3
+},
+{
+"t": 9.05,
+"what": "old bulb over the coffin clicks and warms",
+"where": [
+-2.45,
+6.7,
+2.35
+],
+"force": 0.3
+}
+]

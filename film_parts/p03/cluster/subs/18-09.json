@@ -1,0 +1,28 @@
+{
+ "take": "18-09",
+ "seconds": 18.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "放了那个孩子，跟我们回家。",
+   "en": "Let the kid go. Come home with us.",
+   "t0": 0.8,
+   "t1": 3.8
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "我们坐下来，喝杯咖啡。",
+   "en": "We'll sit down, we'll have a coffee.",
+   "t0": 4.2,
+   "t1": 7.0
+  },
+  {
+   "k": "narr",
+   "zh": "黑手党里，这是天底下最可怕的一句话。",
+   "t0": 7.6,
+   "t1": 11.2
+  }
+ ]
+}

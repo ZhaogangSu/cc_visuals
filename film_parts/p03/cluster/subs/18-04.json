@@ -1,0 +1,36 @@
+{
+ "take": "18-04",
+ "seconds": 15.0,
+ "cues": [
+  {
+   "k": "narr",
+   "zh": "他抓住的人是 Wilson",
+   "t0": 0.8,
+   "t1": 3.4
+  },
+  {
+   "k": "card",
+   "who": "Rosalie",
+   "name": "Rosalie Bonfiglio",
+   "role": "Mel 的女儿，退休校长",
+   "t0": 4.0,
+   "t1": 6.6
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "Anthony Laviano.",
+   "en": "",
+   "t0": 4.0,
+   "t1": 5.8
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "马上把那个东西放下。",
+   "en": "Put that down this minute.",
+   "t0": 6.0,
+   "t1": 8.4
+  }
+ ]
+}

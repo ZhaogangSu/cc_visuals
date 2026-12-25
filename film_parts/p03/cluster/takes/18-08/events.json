@@ -1,0 +1,212 @@
+[
+{
+"t": 0,
+"what": "sedan idling outside the south gate (until end)",
+"where": [
+-18,
+-20,
+0.5
+],
+"force": 0.35
+},
+{
+"t": 0.55,
+"what": "two vans: headlamps click on",
+"where": [
+0,
+-98,
+0.8
+],
+"force": 0.6
+},
+{
+"t": 0.55,
+"what": "van engines idle, far (until end)",
+"where": [
+0,
+-100,
+0.5
+],
+"force": 0.3
+},
+{
+"t": 1.43,
+"what": "pistol slides forward between crates",
+"where": [
+-2.36,
+1.2,
+1.0
+],
+"force": 0.35
+},
+{
+"t": 1.71,
+"what": "pistol slides forward between crates",
+"where": [
+-2.54,
+0.41,
+1.06
+],
+"force": 0.35
+},
+{
+"t": 1.99,
+"what": "pistol slides forward between crates",
+"where": [
+-2.95,
+-0.19,
+0.99
+],
+"force": 0.35
+},
+{
+"t": 5.7,
+"what": "heavy car door latch, soft click; door swings",
+"where": [
+-17,
+-19.6,
+0.8
+],
+"force": 0.5
+},
+{
+"t": 8.0,
+"what": "door reaches its stop",
+"where": [
+-16.5,
+-19.6,
+0.8
+],
+"force": 0.25
+},
+{
+"t": 11.0,
+"what": "WEST GATE sign buzzes on",
+"where": [
+0,
+47.3,
+5
+],
+"force": 0.5
+},
+{
+"t": 11.8,
+"what": "silver pistol swings, small rattle",
+"where": [
+-1.43,
+4.03,
+1.36
+],
+"force": 0.3
+},
+{
+"t": 12.0,
+"what": "plastic strip curtain slaps in the wind",
+"where": [
+-1,
+47.8,
+2
+],
+"force": 0.5
+},
+{
+"t": 12.5,
+"what": "silver pistol swings, small rattle",
+"where": [
+-1.43,
+4.03,
+1.36
+],
+"force": 0.3
+},
+{
+"t": 13.8,
+"what": "breaker drops: all lamps out but the one over the coffin",
+"where": [
+0,
+40,
+5
+],
+"force": 0.8
+},
+{
+"t": 14.6,
+"what": "low swell: road of light opens from the east door",
+"where": [
+0,
+0,
+0
+],
+"force": 0.5
+},
+{
+"t": 15.3,
+"what": "low swell: road of light opens from the south door",
+"where": [
+0,
+0,
+0
+],
+"force": 0.5
+},
+{
+"t": 15.9,
+"what": "low swell: road of light opens from the west door",
+"where": [
+0,
+0,
+0
+],
+"force": 0.5
+},
+{
+"t": 17.97,
+"what": "drop from the roof hits the wet floor",
+"where": [
+-2.5,
+2.4,
+0
+],
+"force": 0.25
+},
+{
+"t": 18.67,
+"what": "drop from the roof hits the wet floor",
+"where": [
+-3.9,
+4.8,
+0
+],
+"force": 0.25
+},
+{
+"t": 19.37,
+"what": "drop from the roof hits the wet floor",
+"where": [
+-1.7,
+9.0,
+0
+],
+"force": 0.25
+},
+{
+"t": 22.7,
+"what": "silver pistol swings, small rattle",
+"where": [
+-1.43,
+4.03,
+1.36
+],
+"force": 0.3
+},
+{
+"t": 23.3,
+"what": "silver pistol swings, small rattle",
+"where": [
+-1.43,
+4.03,
+1.36
+],
+"force": 0.3
+}
+]

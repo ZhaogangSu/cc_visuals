@@ -1,0 +1,22 @@
+{
+ "take": "14-03",
+ "seconds": 14.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Dom",
+   "zh": "剩下的交给我们，下车吧。",
+   "en": "We'll take it from here. Get out of the car.",
+   "t0": 5.9,
+   "t1": 8.567
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "千万不要开门。",
+   "en": "Do not open that door.",
+   "t0": 10.1,
+   "t1": 11.767
+  }
+ ]
+}
