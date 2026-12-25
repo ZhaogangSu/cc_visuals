@@ -1,0 +1,36 @@
+{
+ "take": "01-03",
+ "seconds": 17.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "抬棺材的人",
+   "zh": "我的天，他生前都吃了什么？",
+   "en": "Jesus Christ. What did he eat?",
+   "t0": 0.967,
+   "t1": 3.5
+  },
+  {
+   "k": "line",
+   "who": "Sal",
+   "zh": "棺材是实心青铜的，本来就重。",
+   "en": "It's solid bronze. It's supposed to be heavy.",
+   "t0": 10.367,
+   "t1": 13.033
+  },
+  {
+   "k": "card",
+   "who": "Sal",
+   "name": "Sal Dellarosa",
+   "role": "殡仪馆老板",
+   "t0": 10.367,
+   "t1": 13.033
+  },
+  {
+   "k": "narr",
+   "zh": "Mel 去世前，瘦得只剩110磅，不到50公斤。",
+   "t0": 13.233,
+   "t1": 16.8
+  }
+ ]
+}

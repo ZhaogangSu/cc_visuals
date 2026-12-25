@@ -1,0 +1,22 @@
+{
+ "take": "26-07",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Yadira",
+   "zh": "你好，是来做指甲的吗？",
+   "en": "Hi. You here for a manicure?",
+   "t0": 3.5,
+   "t1": 6.167
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "对。",
+   "en": "Yeah.",
+   "t0": 13.433,
+   "t1": 14.9
+  }
+ ]
+}

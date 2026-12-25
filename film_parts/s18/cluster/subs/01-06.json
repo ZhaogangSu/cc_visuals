@@ -1,0 +1,68 @@
+{
+ "take": "01-06",
+ "seconds": 20.0,
+ "cues": [
+  {
+   "k": "narr",
+   "zh": "圣福尔图纳托互助会，一个黑手党家族的总部。",
+   "t0": 0.0,
+   "t1": 3.4
+  },
+  {
+   "k": "line",
+   "who": "有人",
+   "zh": "你没事吧？",
+   "en": "You okay?",
+   "t0": 3.6,
+   "t1": 4.8
+  },
+  {
+   "k": "card",
+   "who": "Anthony",
+   "name": "Anthony Laviano",
+   "role": "小队长",
+   "t0": 5.0,
+   "t1": 7.7
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "这是守灵，我还能好到哪里去？",
+   "en": "It's a wake. How okay am I supposed to be?",
+   "t0": 5.0,
+   "t1": 7.7
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "Mel 以前常说，做我们这一行的只有两种人……",
+   "en": "Mel used to say, there are only two kinds of guys in this business…",
+   "t0": 7.833,
+   "t1": 11.567
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "后面我忘了。",
+   "en": "I forget how it goes.",
+   "t0": 11.767,
+   "t1": 13.133
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "但是他说得真的特别好。",
+   "en": "But it was really good.",
+   "t0": 13.267,
+   "t1": 15.233
+  },
+  {
+   "k": "line",
+   "who": "众人",
+   "zh": "Salute！祝你健康！",
+   "en": "",
+   "t0": 15.367,
+   "t1": 16.967
+  }
+ ]
+}

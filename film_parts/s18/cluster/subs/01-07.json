@@ -1,0 +1,30 @@
+{
+ "take": "01-07",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "Richie。",
+   "en": "Richie,",
+   "t0": 4.5,
+   "t1": 5.8
+  },
+  {
+   "k": "card",
+   "who": "Paul",
+   "name": "Paul Abruzzo",
+   "role": "现任老大",
+   "t0": 4.5,
+   "t1": 8.367
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "Mel 在哪儿？",
+   "en": "where is Mel?",
+   "t0": 6.1,
+   "t1": 8.4
+  }
+ ]
+}
