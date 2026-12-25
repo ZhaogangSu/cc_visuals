@@ -1,0 +1,22 @@
+{
+ "take": "11-07",
+ "seconds": 17.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "你看看，多么和气的一位老先生。",
+   "en": "Mira qué señor tan simpático.",
+   "t0": 3.6,
+   "t1": 6.5
+  },
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "现在，还有我们临终的时候。",
+   "en": "ahora y en la hora de nuestra muerte",
+   "t0": 13.4,
+   "t1": 16.6
+  }
+ ]
+}

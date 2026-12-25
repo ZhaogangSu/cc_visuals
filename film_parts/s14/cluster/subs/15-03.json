@@ -1,0 +1,38 @@
+{
+ "take": "15-03",
+ "seconds": 18.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "前面300米，右转。",
+   "en": "Three hundred metres, turn right.",
+   "t0": 0.067,
+   "t1": 2.1
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "就是现在，右转！",
+   "en": "Now! Turn right!",
+   "t0": 2.167,
+   "t1": 4.1
+  },
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "天主圣母玛利亚，求你为我们罪人祈求。",
+   "en": "Santa María, Madre de Dios, ruega por nosotros los pecadores…",
+   "t0": 4.3,
+   "t1": 8.1
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "现在，还有我们临终的时候。",
+   "en": "…ahora y en la hora de nuestra muerte.",
+   "t0": 8.433,
+   "t1": 11.3
+  }
+ ]
+}

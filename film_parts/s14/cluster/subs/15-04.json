@@ -1,0 +1,22 @@
+{
+ "take": "15-04",
+ "seconds": 13.666666666666666,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Dom",
+   "zh": "别开枪！棺材上不许有洞！",
+   "en": "No shooting! No holes in the coffin!",
+   "t0": 6.5,
+   "t1": 8.967
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "中间有条缝，不知道过不过得去。",
+   "en": "There's a gap. I don't know if I fit.",
+   "t0": 10.7,
+   "t1": 13.433
+  }
+ ]
+}

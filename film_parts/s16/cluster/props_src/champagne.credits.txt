@@ -1,0 +1,2 @@
+自己做的：形状、贴图、布料全部由 champagne.py 生成，没有外来素材。
+酒标上的字用仓库里已有的 cluster/fonts/FilmSerif.ttf（许可见 cluster/fonts/README.md）画成贴图；麦穗圈是自己画的，不是谁家的商标。

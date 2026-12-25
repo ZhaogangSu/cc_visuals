@@ -1,0 +1,29 @@
+{"fps":30,"_note":"no voices. [id, who, '', start s, subtitle length s, zh, en]; Z.say / Z.narr register film subtitles",
+"takes":{
+"25-01":{"frames":390,"set":"closet25.blend","lines":[
+ ["25-03_nar","旁白","",0.8,4.0,"晚上8点，他睡醒了。三个女孩一致投票，哪儿也不去。",""],
+ ["25-04_xy","小雨","",5.4,4.3,"可是裙子怎么办？那条裙子6800美元！我还没穿过呢！",""],
+ ["25-04_him","他","",10.3,1.9,"那就在家里穿。",""]]},
+"25-02":{"frames":690,"set":"living_nye.blend","lines":[
+ ["25-15_vic","维多利亚","",18.0,2.1,"你也穿得太正式了。",""],
+ ["25-15_him","他","",20.6,1.9,"通知上写了要求。",""]]},
+"25-03":{"frames":780,"set":"living_nye.blend","lines":[
+ ["25-21_nar","旁白","",15.6,3.7,"《小星星》是两拍子的，华尔兹是三拍子的。",""],
+ ["25-21b_nar","旁白","",19.8,2.8,"两个人还是跳完了一整支华尔兹。",""]]},
+"25-04":{"frames":690,"set":"living_nye.blend","lines":[
+ ["25-28_ri","Richie","",5.6,3.6,"喂，我到家了，我在自己家里！我要说两件事。","Hey! I'm home! I'm in my own house! I got two things to say."],
+ ["25-29_ri","Richie","",9.75,1.45,"第一件，我女儿说，","One, my daughter says"],
+ ["25-29b_ri","Richie","",11.25,2.95,"6月份你们四个人都要来参加婚礼，","you're coming in June. All four of you."],
+ ["25-29c_ri","Richie","",14.3,1.4,"坐6号桌。","Table six."],
+ ["25-30_ri","Richie","",15.8,6.0,"我告诉她你有三个女朋友，她说上帝保佑他，那就是多加四份285美元的餐费。","I told her you got three girlfriends, she said, God bless him, that's four more plates at two eighty-five."]]},
+"25-05":{"frames":630,"set":"living_nye.blend","lines":[
+ ["25-31_ri","Richie","",0.5,3.3,"第二件，我想起来了！Mel 以前老说的那句话！","Two, I remembered it! What Mel used to say!"],
+ ["25-33_ri","Richie","",4.3,2.7,"做我们这一行的只有两种人。","There's only two kinds of guys in this business,"],
+ ["25-35_ri","Richie","",10.0,3.7,"一种是死了的，还有一种是给他开车的。","There's the guy who dies, and there's the guy who drives him."],
+ ["25-37_ri","Richie","",16.5,1.9,"他说的时候比较好笑。","It was funnier when he said it."],
+ ["25-38_him","他","",18.7,2.2,"说得很好，新年快乐，Richie。","It's very good. Happy New Year, Richie."]]},
+"25-06":{"frames":390,"set":"living_nye.blend","lines":[]},
+"25-07":{"frames":480,"set":"living_nye.blend","lines":[
+ ["25-46_xy","小雨","",2.8,1.6,"新年快乐！",""],
+ ["25-46_him","他","",5.0,1.6,"新年快乐。",""]]}
+}}

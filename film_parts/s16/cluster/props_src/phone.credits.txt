@@ -1,0 +1,2 @@
+自己做的：模型、材质、按键和纸片的印刷都由 cluster/props_src/phone.py 生成，没有外来模型或贴图。
+按键和纸片上的字用系统字体 Liberation Sans / Liberation Serif（SIL Open Font License 1.1，https://github.com/liberationfonts/liberation-fonts）画成贴图；字体文件没有放进来。

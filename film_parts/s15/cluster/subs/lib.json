@@ -1,0 +1,28 @@
+{
+ "take": "lib",
+ "seconds": 13.5,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Benny",
+   "zh": "圣母啊。",
+   "en": "Holy Mother of God.",
+   "t0": 3.6,
+   "t1": 5.2
+  },
+  {
+   "k": "line",
+   "who": "Benny",
+   "zh": "这是 Mel。",
+   "en": "That's Mel.",
+   "t0": 5.6,
+   "t1": 7.3
+  },
+  {
+   "k": "narr",
+   "zh": "1949年，他14岁，在鱼市场扛鱼，一天200箱。",
+   "t0": 9.3,
+   "t1": 13.2
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+pot_enamel_01 (model) — Poly Haven — https://polyhaven.com/a/pot_enamel_01 — CC0
+wooden_cutting_board (model) — Poly Haven — https://polyhaven.com/a/wooden_cutting_board — CC0
+wine_bottles_01 (model) — Poly Haven — https://polyhaven.com/a/wine_bottles_01 — CC0
+croissant (model) — Poly Haven — https://polyhaven.com/a/croissant — CC0
+lemon (model) — Poly Haven — https://polyhaven.com/a/lemon — CC0
+yellow_onion (model) — Poly Haven — https://polyhaven.com/a/yellow_onion — CC0
+carrot_cake (model) — Poly Haven — https://polyhaven.com/a/carrot_cake — CC0
+strawberry_chocolate_cake (model) — Poly Haven — https://polyhaven.com/a/strawberry_chocolate_cake — CC0
+brass_candleholders (model) — Poly Haven — https://polyhaven.com/a/brass_candleholders — CC0
+wooden_spoon (model) — Poly Haven — https://polyhaven.com/a/wooden_spoon — CC0
+standing_picture_frame_01 (model) — Poly Haven — https://polyhaven.com/a/standing_picture_frame_01 — CC0
+food_apple_01 (model) — Poly Haven — https://polyhaven.com/a/food_apple_01 — CC0
+food_pomegranate_01 (model) — Poly Haven — https://polyhaven.com/a/food_pomegranate_01 — CC0
+gingham_check (texture) — Poly Haven — https://polyhaven.com/a/gingham_check — CC0
+wood_table_worn (texture) — Poly Haven — https://polyhaven.com/a/wood_table_worn — CC0
+poly_wool_herringbone (texture) — Poly Haven — https://polyhaven.com/a/poly_wool_herringbone — CC0
+brown_leather (texture) — Poly Haven — https://polyhaven.com/a/brown_leather — CC0
+packed in cluster/sets/props_25-04.blend

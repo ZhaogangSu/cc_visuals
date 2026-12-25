@@ -1,0 +1,44 @@
+{
+ "take": "11-06",
+ "seconds": 20.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "外婆……",
+   "en": "Abuela…",
+   "t0": 6.2,
+   "t1": 7.4
+  },
+  {
+   "k": "card",
+   "who": "Wilson",
+   "name": "Wilson",
+   "role": "17岁",
+   "t0": 6.2,
+   "t1": 7.7
+  },
+  {
+   "k": "card",
+   "who": "外婆",
+   "name": "Altagracia Peralta",
+   "role": "Wilson 的外婆，71岁",
+   "t0": 7.9,
+   "t1": 10.6
+  },
+  {
+   "k": "narr",
+   "zh": "他的外婆做了24年居家护工，送走过31位老人。",
+   "t0": 8.6,
+   "t1": 12.6
+  },
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "你就把人家一个人扔在楼下？",
+   "en": "¿Y lo dejaste solo allá abajo?",
+   "t0": 15.6,
+   "t1": 18.2
+  }
+ ]
+}
