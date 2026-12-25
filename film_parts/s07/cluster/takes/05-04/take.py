@@ -1,272 +1,231 @@
 """render script"""
-import os,sys; R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')); sys.path.insert(0,os.path.join(R,'lib'))
+import os,sys; H_=os.path.dirname(os.path.abspath(__file__)); R_=os.path.abspath(os.path.join(H_,'..','..')); sys.path[:0]=[os.path.join(R_,'lib'),H_]
 import bpy,bmesh,math,random
 import numpy as np
-from mathutils import Vector as V, Matrix, Euler, noise
+from mathutils import Vector as V,Matrix,noise
 from mathutils.bvhtree import BVHTree
-import s05 as S, text3d as T
-N=S.begin('05-04');S.mood(壁灯=.10,画灯=.12)
-sc=bpy.context.scene;rnd=random.Random(504);D=bpy.data
-S.hide('钢琴','门厅','门厅地面','行李箱','购物袋','兰花')
-link=sc.collection.objects.link
+import s05 as S, room05 as R, s05_detail as DT, mel, mianmo as MM
+N=S.begin('05-04');sc=bpy.context.scene;D=bpy.data;rnd=random.Random(504);link=sc.collection.objects.link
+M0=V((.50,-1.36));AZ=math.radians(14);F=V((-math.cos(AZ),-math.sin(AZ)));U_=V((F.y,-F.x));Z0=.4560
+def W(u,v,z=0.):p=M0+U_*u+F*v;return V((p.x,p.y,Z0+z))
+ROT=math.atan2(U_.y,U_.x)
+near=tuple(W(0,.1,.03))
+R.setup(near=near,detail=False);DT.apply(near=near,phone=False,mini=False,bubbles=False,haze=False,drops=False,cloth=False,crumbs=False,tissue=False,dust=False,lips=False)
 def ob(n,d,p=None,loc=(0,0,0)):
     o=D.objects.new(n,d);link(o);o.parent=p;o.location=loc;return o
-def smooth(a,b,x):
-    u=min(1,max(0,(x-a)/(b-a)));return u*u*(3-2*u)
-def ground(x,y,z=1.6):
-    h,p,*_=sc.ray_cast(bpy.context.evaluated_depsgraph_get(),V((x,y,z)),V((0,0,-1)));return p.z if h else 0
-def bake(o,path,frames,fn):
-    """render script"""
-    for fr in frames:setattr(o,path,fn((fr-1)/30));o.keyframe_insert(path,frame=fr)
-    T._interp(o,'LINEAR',path=path)
+def ss(a,b,x):u=min(1,max(0,(x-a)/(b-a)));return u*u*(3-2*u)
+def lin(o):S.T._interp(o,'LINEAR')
 
-GL=V((-1.63,-2.60,.60))
+for n in('pr_club','pr_fork','pr_knife','pr_tray','pr_cloche','pr_napkin','pr_iphone','pr_latiao','pr_salt','pr_ketchup','pr_mask_pack','pr_mask_pack.001'):S.hide(n)
+for o in D.objects:
+    if o.name.startswith('dt_薯条') and o.location.z>.3:o.hide_render=o.hide_viewport=True
+def put(n,u,v,rz=None,z=None):
+    o=D.objects[n];p=W(u,v);o.location=(p.x,p.y,o.location.z if z is None else z)
+    if rz is not None:o.rotation_euler.z=rz
+put('FLUTE_0',-.195,.35);put('FLUTE_1',.235,.60);S.hide('FLUTE_2')
+put('BUCKET_root',.0,.60,.9);put('pr_fries',.118,.345,1.1);put('CORK_cork',-.075,.265,2.3);put('BOTTLE_root',.40,.42)
+
+cl=D.objects['亚麻桌布'];dg=bpy.context.evaluated_depsgraph_get();bpy.context.view_layer.update();CM=cl.matrix_world.copy();CI=CM.inverted()
+me=D.meshes.new_from_object(cl.evaluated_get(dg));cl.modifiers.clear();cl.data=me
+def swell(x,y):
+    h=.00030*(np.sin(x*61+y*23+.4)*np.sin(y*47-x*19+1.1)+.6*np.sin(x*113-y*87)*np.sin(y*71+2.))
+    for a,b,c,k,w in((.93,.36,.052,.00075,.0060),(.30,.95,-.968,.00060,.0050),(.80,-.60,1.352,.0006,.0055)):
+        d=a*x+b*y+c+.004*np.sin((b*x-a*y)*19);h=h+k*np.exp(-(d/w)**2)*(.5+.5*np.sin((b*x-a*y)*11+k*9e3))
+    return h
+n=len(me.vertices);co=np.empty(n*3,np.float32);me.vertices.foreach_get('co',co);co=co.reshape(-1,3).astype(float);Rm=np.array(CM.to_3x3());wo=co@Rm.T+np.array(CM.translation)
+flat=wo[:,2]>.4535;UVW=lambda w:((w[:,:2]-np.array(M0))@np.array(U_),(w[:,:2]-np.array(M0))@np.array(F))
+u,v=UVW(wo);uvl=me.uv_layers[0].data;uv=np.empty(len(uvl)*2,np.float32);uvl.foreach_get('uv',uv);uv=uv.reshape(-1,2);lv=np.empty(len(me.loops),np.int32);me.loops.foreach_get('vertex_index',lv)
+k=flat[lv]&(np.abs(u[lv])<.2)&(np.abs(v[lv])<.17);AF=np.linalg.lstsq(np.c_[wo[lv[k]][:,:2],np.ones(k.sum())],uv[k],rcond=None)[0]
+top=wo[(np.abs(u)<.15)&(np.abs(v)<.12)][:,2].max()
+wo[:,2]+=swell(wo[:,0],wo[:,1])*np.clip((wo[:,2]-.450)/.004,0,1);me.vertices.foreach_set('co',((wo-np.array(CM.translation))@Rm).astype(np.float32).ravel())
+HU,HV=.205,.170;inn=(np.abs(u)<HU-.006)&(np.abs(v)<HV-.006)&(wo[:,2]>.44)
+bm=bmesh.new();bm.from_mesh(me);bm.verts.ensure_lookup_table();bmesh.ops.delete(bm,geom=[f for f in bm.faces if all(inn[q.index] for q in f.verts)],context='FACES');bm.to_mesh(me);bm.free()
+st=.0006;gu=np.arange(-HU,HU+1e-9,st);gv=np.arange(-HV,HV+1e-9,st);GU,GV=np.meshgrid(gu,gv);nu,nv=len(gu),len(gv)
+seg,dist=mel.field(GU,GV);fol=mel.folds(GU,GV);edge=np.clip(np.minimum(HU-np.abs(GU),HV-np.abs(GV))/.012,0,1)
+X=M0.x+GU*U_.x+GV*F.x;Y=M0.y+GU*U_.y+GV*F.y;base=top+swell(X,Y)+.00006
+def loc(z):w=np.stack([X,Y,z],-1).reshape(-1,3);return ((w-np.array(CM.translation))@Rm).astype(np.float32).ravel()
+idx=np.arange(nu*nv,dtype=np.int32).reshape(nv,nu);q=np.stack([idx[:-1,:-1],idx[:-1,1:],idx[1:,1:],idx[1:,:-1]],-1).reshape(-1,4)
+pm=D.meshes.new('MEL_布');pm.vertices.add(nu*nv);pm.loops.add(q.size);pm.polygons.add(len(q));pm.loops.foreach_set('vertex_index',q.ravel());pm.polygons.foreach_set('loop_start',np.arange(0,q.size,4,dtype=np.int32))
+pm.vertices.foreach_set('co',loc(base));pm.update(calc_edges=True);pm.polygons.foreach_set('use_smooth',np.ones(len(q),bool))
+wq=np.stack([X,Y],-1).reshape(-1,2)[q.ravel()];pm.uv_layers.new(name='UVMap').data.foreach_set('uv',(np.c_[wq,np.ones(len(wq))]@AF).astype(np.float32).ravel())
+pat=ob('MEL_布',pm);pat.matrix_world=CM;pat.shape_key_add(name='Basis')
+
+T0,T1=5.85,6.72
+for i,h in enumerate(seg):
+    kb=pat.shape_key_add(name=f'压{i:02d}');kb.data.foreach_set('co',loc(base+h*edge));t=T0+(T1-T0)*i/(mel.NS-1)
+    for tt,v_ in((t-.03,0),(t+.05,.55),(t+.14,.90),(t+.50,.97),(t+1.5,1)):kb.value=v_;kb.keyframe_insert('value',frame=1+tt*30)
+kb=pat.shape_key_add(name='扯褶');kb.data.foreach_set('co',loc(base+fol*edge))
+for tt,v_ in((T0+.1,0),(T0+.55,.45),(T1+.12,.92),(T1+1.6,1)):kb.value=v_;kb.keyframe_insert('value',frame=1+tt*30)
+fr_=ob('MEL_框',D.meshes.new('MEL_框'));fr_.data.from_pydata([W(a*.125,b*.10,.001) for a in(-1,1) for b in(-1,1)],[(0,1),(1,3),(3,2),(2,0)],[]);fr_.hide_render=True
+
+mt=cl.data.materials[0].copy();mt.name='MEL亚麻_LOOK'
+for o in(cl,pat):o.data.materials.clear();o.data.materials.append(mt)
+G=DT.G(mt);nt=mt.node_tree;nd=nt.nodes;L=nt.links.new;b=next(x for x in nd if x.type=='BSDF_PRINCIPLED')
+geo=nd.new('ShaderNodeNewGeometry');sp=nd.new('ShaderNodeSeparateXYZ');tc=nd.new('ShaderNodeTexCoord');L(tc.outputs['Object'],sp.inputs[0])
+def m(op,*a):
+    x=nd.new('ShaderNodeMath');x.operation=op
+    for i,q_ in enumerate(a):
+        if hasattr(q_,'links'):L(q_,x.inputs[i])
+        else:x.inputs[i].default_value=q_
+    return x.outputs[0]
+def nz(scale,vec,det=2.):
+    mp=nd.new('ShaderNodeMapping');mp.inputs['Scale'].default_value=vec;L(tc.outputs['Object'],mp.inputs[0]);x=nd.new('ShaderNodeTexNoise');x.inputs['Scale'].default_value=scale;x.inputs['Detail'].default_value=det;L(mp.outputs[0],x.inputs['Vector']);return x.outputs[0]
+ox,oy=sp.outputs[0],sp.outputs[1];p_=math.pi/.00085
+wx=m('SINE',m('ADD',m('MULTIPLY',ox,p_),m('MULTIPLY',nz(1,(900,16,1)),2.2)));wy=m('SINE',m('ADD',m('MULTIPLY',oy,p_),m('MULTIPLY',nz(1,(16,900,1)),2.2)))
+weave=m('MULTIPLY',wx,wy);slub=m('ADD',nz(1,(1150,30,1),3),nz(1,(30,1150,1),3))
+hgt=m('ADD',m('MULTIPLY',weave,.5),m('MULTIPLY',slub,1.5))
+bp=nd.new('ShaderNodeBump');bp.inputs['Strength'].default_value=.55;bp.inputs['Distance'].default_value=.00016;L(hgt,bp.inputs['Height'])
+old=b.inputs['Normal'].links[0].from_socket if b.inputs['Normal'].is_linked else None
+if old:
+    L(old,bp.inputs['Normal'])
+L(bp.outputs[0],b.inputs['Normal'])
+
+f=None
+for (u0,v0),r0,w0,am in(((-.150,.105),.030,.0022,.55),((.150,.175),.031,.0018,.45),((-.165,-.065),.012,.0016,.50),((-.140,-.090),.0045,.0014,.6)):
+    p=W(u0,v0);x=G.ring((p.x,p.y),r0,w0,(G.noise(38,3)-.5)*.0060,G.noise(23,2).step(.36,.58))*am;f=x if f is None else f+x
+    x=(G.dist((p.x,p.y))+(G.noise(60,4)-.5)*.012).step(r0,r0*.8)*(.10 if r0>.02 else .24);f=f+x
+G.color(f.m('MINIMUM',.85),(.46,.28,.10),'MULTIPLY')
+
+bv=BVHTree.FromPolygons([V(x) for x in np.stack([X,Y,base],-1).reshape(-1,3)[::1].tolist()] if 0 else [W(-1,-1),W(1,-1),W(1,1),W(-1,1)],[(0,1,2,3)])
+vs0,fs0=DT.ico(2);VV=[];FF=[]
+def crumb(u,v,a):
+    iu,iv=int((u+HU)/st),int((v+HV)/st)
+    if 0<=iu<nu and 0<=iv<nv and dist[iv,iu]<.017:return
+    c0=W(u,v);z=float(swell(np.array(c0.x),np.array(c0.y)))+top;k=len(VV);s=V((rnd.uniform(.7,1.5),rnd.uniform(.6,1.1),rnd.uniform(.45,.8)))*a;rt=Matrix.Rotation(rnd.uniform(0,6.28),3,'Z');sd=rnd.random()*99
+    for q_ in vs0:c=q_*(1+.7*noise.noise(q_*1.9+V((sd,0,0)))+.25*noise.noise(q_*5+V((sd,3,0))));VV.append(V((c0.x,c0.y,z))+rt@V((c.x*s.x,c.y*s.y,max(-.35,c.z)*s.z+s.z*.32)))
+    FF.extend([[k+i for i in f_] for f_ in fs0])
+for cu,cv,su,sv,n_ in((.155,.085,.022,.030,26),(-.165,.030,.020,.045,18),(.02,.150,.060,.020,20),(.10,-.115,.05,.012,9),(.09,.24,.05,.02,16)):
+    for i in range(n_):crumb(rnd.gauss(cu,su),rnd.gauss(cv,sv),rnd.choice((.0005,.0006,.0008,.0011,.0017,.0023)))
+cm=DT.newmat('面包屑54',(.50,.29,.11),.85);g_=DT.G(cm);g_.color(g_.noise(700,2).step(.45,.6),(.74,.55,.31));ob('面包屑',DT.mesh('面包屑54',VV,FF,cm,False))
+
+pr=ob('铅笔',None);pr.rotation_mode='XYZ'
+for src,nm in(('pr_pencil.001','铅笔_杆'),('pr_ferrule','铅笔_箍')):o=D.objects[src];c=ob(nm,o.data,pr);c.matrix_basis=o.matrix_basis.copy();c.location.x-=.058
+aa=math.radians(52);dr=V((math.sin(aa),-math.cos(aa)));E_=V((.168,-.072));HR=.0037;TR=.31
+def roll(t):
+    t_=min(t,4.75);s=.0625*t_+.0042*math.sin(t_*2.3+.5)+.0020*math.sin(t_*5.1);s0=.0042*math.sin(.5)
+    if t>4.75:x=min(t-4.75,.42);s+=.058*(x-x*x/.84)
+    return s-s0
+SE=roll(9);k6=round(SE/HR);SC=k6*HR/SE
+for f_ in range(1,S.f(5.9)):
+    t=(f_-1)/30;s=roll(t)*SC;fa=s/HR;n6=math.floor(fa);y=fa-n6;y=y-.115*math.sin(2*math.pi*y)
+    if t>5.17:x=t-5.17;y+=.10*math.exp(-9*x)*math.sin(26*x);s+=.10*HR*math.exp(-9*x)*math.sin(26*x)
+    ph=(n6+y)*math.pi/3;q_=((ph+math.pi/6)%(math.pi/3))-math.pi/6;h=HR*math.cos(math.pi/6-abs(q_))
+    c=E_-dr*(k6*HR-s);w=W(c.x,c.y);pr.location=(w.x,w.y,top+float(swell(np.array(w.x),np.array(w.y)))+h+.0002)
+    M=Matrix.Rotation(ROT+aa+.05*math.sin(s*21)*(1-ss(4.4,5.2,t)),3,'Z')@Matrix.Rotation(-ph,3,'X');pr.rotation_euler=M.to_euler('XYZ',pr.rotation_euler);pr.keyframe_insert('location',frame=f_);pr.keyframe_insert('rotation_euler',frame=f_)
+lin(pr)
+
+def phase(t):
+    if t<5.05:return .8*t
+    x=min(t-5.05,.5);return .8*5.05+.8*(x-x*x)
+for i in(0,1):
+    r=R.FL[i][0]
+    for f_ in range(1,N+1):
+        t=(f_)/30;r['speed']=phase(t)/t;r.keyframe_insert('["speed"]',frame=f_)
+    lin(r)
+R.pulse(0,'ripple',[(0,.30),(1.2,.18),(2.5,.45),(3.4,.2),(4.6,.30),(5.4,0),(15.38,0),(15.45,.32),(15.7,-.12),(15.95,.05),(16.2,0)])
+
+ice=D.objects['BUCKET_ice'];bm=bmesh.new();bm.from_mesh(ice.data);bm.verts.ensure_lookup_table();isl=[];seen=set()
+for v0 in bm.verts:
+    if v0.index in seen:continue
+    st_=[v0];seen.add(v0.index);c=[]
+    while st_:
+        a=st_.pop();c.append(a)
+        for e in a.link_edges:
+            o_=e.other_vert(a)
+            if o_.index not in seen:seen.add(o_.index);st_.append(o_)
+    isl.append(c)
+def cube(i,name,sc_):
+    c=isl[i];ix={v_.index:j for j,v_ in enumerate(c)};ce=sum((v_.co for v_ in c),V())/len(c);fs=[[ix[v_.index] for v_ in f_.verts] for f_ in {f_ for v_ in c for f_ in v_.link_faces}];fs.sort()
+    me_=DT.mesh(name,[(v_.co-ce)*sc_ for v_ in c],fs,ice.data.materials[0]);return ob(name,me_,D.objects['BUCKET_root'])
+q0=D.objects['BUCKET_root'].rotation_euler.z;fw=V((-F.x,-F.y,0)).to_2d();fa_=math.atan2(fw.y,fw.x)-q0;fd=V((math.cos(fa_),math.sin(fa_)));sd_=V((-fd.y,fd.x))
+for i,(a,b_,z,s_) in enumerate(((.045,-.045,.196,1.35),(.050,.030,.194,1.3),(-.01,-.012,.205,1.45),(-.03,.055,.198,1.3),(-.045,-.06,.196,1.35),(.02,.072,.190,1.2),(.082,-.008,.186,1.15))):
+    o=cube((i*3+1)%len(isl),f'冰块{i}',s_);p=fd*a+sd_*b_;o.location=(p.x,p.y,z);o.rotation_euler=(rnd.uniform(0,3),rnd.uniform(0,3),rnd.uniform(0,3))
+sl=cube(2,'冰块_滑',1.5)
+for t,a,b_,z,ry in((0,.004,.012,.238,0),(2.20,.005,.012,.238,.03),(2.33,.030,.010,.228,.35),(2.45,.066,.004,.214,.95),(2.52,.074,.002,.217,1.05),(2.62,.077,.002,.212,1.02),(3.0,.079,.002,.2115,1.0)):
+    p=fd*a+sd_*b_;sl.location=(p.x,p.y,z);sl.rotation_euler=(.4,ry,.3+fa_);sl.keyframe_insert('location',frame=S.f(t));sl.keyframe_insert('rotation_euler',frame=S.f(t))
+bm.free()
+
+SU,SV,SH=.318,-.020,.062
+def stack(ids,z0,u,v,rz):
+    os_=[D.objects['杂志封面'+(f'.{i:03d}' if i else '')] for i in ids]+[D.objects['杂志页'+(f'.{i//2 if i<8 else 4+(i-8)//2:03d}' if i//2 else '')] for i in ids[::2]]
+    B=[o.matrix_world@V(c) for o in os_ for c in o.bound_box];c=V(((min(p.x for p in B)+max(p.x for p in B))/2,(min(p.y for p in B)+max(p.y for p in B))/2,min(p.z for p in B)));p=W(u,v);T_=Matrix.Translation((p.x,p.y,z0))@Matrix.Rotation(rz,4,'Z')@Matrix.Translation(-c);r=[]
+    for o in os_:
+        q=o.copy();link(q);q.matrix_world=T_@o.matrix_world;q.name='摞_'+o.name;r.append(q)
+    return r
+A_=stack(list(range(0,8)),Z0+.0004,SU+.006,SV+.152,AZ+math.pi/2*0+.03+ROT-math.pi/2+math.pi/2);bpy.context.view_layer.update()
+ztop=lambda L_:max((o.matrix_world@V(c)).z for o in L_ for c in o.bound_box)
+za=ztop(A_);B_=stack(list(range(8,14)),za+.0002,SU-.004,SV+.150,ROT-.05);bpy.context.view_layer.update();zb=ztop(B_);print('PV 摞高',round(za-Z0,4),round(zb-Z0,4))
+SH=zb-Z0+.0012
+LW,LH=.184,.267;nx,ny=46,90;vs=[];uvs=[]
+for j in range(ny+1):
+    for i in range(nx+1):
+        x=(i/nx-.5)*LW;s=j/ny*LH-.020;r_=.0065
+        if s<0:a=min(-s/r_,1.15);y=r_-r_*math.sin(a)-max(0,-s-r_*1.15)*.42;z=-r_+r_*math.cos(a)-max(0,-s-r_*1.15)*.9;y-=r_
+        else:y=s;z=.0012*math.sin(x*31+s*17)*ss(0,.05,s)*.6+.010*ss(.05,.09,abs(x))*ss(.17,.247,s)
+        q_=V((x*math.cos(-.10)-y*math.sin(-.10)*ss(0,.1,s),y));vs.append(W(SU+q_.x,SV+q_.y+.001,SH-.0008+z));uvs.append((i/nx,j/ny))
+fs=[(j*(nx+1)+i,j*(nx+1)+i+1,(j+1)*(nx+1)+i+1,(j+1)*(nx+1)+i) for j in range(ny) for i in range(nx)]
+lm=DT.mesh('信纸',vs,fs,D.materials['pr_paper_letter']);uvd=lm.uv_layers.new(name='UVMap').data
+for lp in lm.loops:uvd[lp.index].uv=uvs[lp.vertex_index]
+ob('信纸',lm)
+TS,TE=11.4,15.95
+P_=MM.run(TS,TE,MM.creep,15.27,H=SH)
+src=D.objects['pr_mask'].data;mk=src.copy();mk.name='面膜';c=np.empty(len(mk.vertices)*3,np.float32);mk.vertices.foreach_get('co',c);c=c.reshape(-1,3).astype(float);mx,my=c[:,0],c[:,1]
+def wpos(Q):
+    p=MM.bspl(Q,mx,my);z=p[:,2]+.0002;return np.stack([M0.x+U_.x*(SU+p[:,0])+F.x*(SV+p[:,1]),M0.y+U_.y*(SU+p[:,0])+F.y*(SV+p[:,1]),Z0+z],-1)
+FR=[wpos(Q) for Q in P_];mk.vertices.foreach_set('co',FR[0].astype(np.float32).ravel());mk.polygons.foreach_set('use_smooth',np.ones(len(mk.polygons),bool));mo=ob('面膜',mk);mo.shape_key_add(name='Basis')
+f0=S.f(TS)
+for i in range(1,len(FR)):
+    kb=mo.shape_key_add(name=f'm{i:03d}');kb.data.foreach_set('co',FR[i].astype(np.float32).ravel())
+    for a,v_ in((f0+i-1,0),(f0+i,1),(f0+i+1,0 if i<len(FR)-1 else 1)):kb.value=v_;kb.keyframe_insert('value',frame=a)
+lin(mk.shape_keys)
+
+mm=D.materials.new('面膜_LOOK');mm.use_nodes=True;nt=mm.node_tree;nd=nt.nodes;L=nt.links.new;b=next(x for x in nd if x.type=='BSDF_PRINCIPLED');out=next(x for x in nd if x.type=='OUTPUT_MATERIAL')
+tc=nd.new('ShaderNodeTexCoord');im=nd.new('ShaderNodeTexImage');im.image=next(x.image for x in D.materials['pr_mask'].node_tree.nodes if x.type=='TEX_IMAGE');L(tc.outputs['UV'],im.inputs[0])
+def nz2(s_,vec,det=3):
+    mp=nd.new('ShaderNodeMapping');mp.inputs['Scale'].default_value=vec;L(tc.outputs['UV'],mp.inputs[0]);x=nd.new('ShaderNodeTexNoise');x.inputs['Scale'].default_value=s_;x.inputs['Detail'].default_value=det;L(mp.outputs[0],x.inputs['Vector']);return x.outputs[0]
+fib=m('ADD',nz2(1,(420,38,1)),nz2(1,(44,420,1)));wetn=nz2(7,(1,1,1),2)
+b.inputs['Base Color'].default_value=(.86,.88,.86,1);b.inputs['Roughness'].default_value=.38;b.inputs['Coat Weight'].default_value=.9;b.inputs['Coat Roughness'].default_value=.06
+bp=nd.new('ShaderNodeBump');bp.inputs['Strength'].default_value=.45;bp.inputs['Distance'].default_value=.0003;L(fib,bp.inputs['Height']);L(bp.outputs[0],b.inputs['Normal'])
+tl=nd.new('ShaderNodeBsdfTranslucent');tl.inputs[0].default_value=(.90,.90,.84,1);L(bp.outputs[0],tl.inputs['Normal']);tr=nd.new('ShaderNodeBsdfTransparent')
+m1=nd.new('ShaderNodeMixShader');m1.inputs[0].default_value=.42;L(b.outputs[0],m1.inputs[1]);L(tl.outputs[0],m1.inputs[2])
+mr=nd.new('ShaderNodeMapRange');mr.inputs['From Min'].default_value=.35;mr.inputs['From Max'].default_value=.68;mr.inputs['To Min'].default_value=.10;mr.inputs['To Max'].default_value=.46;L(wetn,mr.inputs[0])
+m2=nd.new('ShaderNodeMixShader');L(mr.outputs[0],m2.inputs[0]);L(m1.outputs[0],m2.inputs[1]);L(tr.outputs[0],m2.inputs[2])
+al=im.outputs['Alpha'] if im.image.depth in(32,64,128) else im.outputs['Color'];m3=nd.new('ShaderNodeMixShader');L(al,m3.inputs[0]);L(tr.outputs[0],m3.inputs[1]);L(m2.outputs[0],m3.inputs[2]);L(m3.outputs[0],out.inputs[0])
+mk.materials.clear();mk.materials.append(mm);print('PV 面膜图',im.image.name,im.image.depth,tuple(im.image.size))
+
+low=[]
+kk=np.argsort(FR[20][:,2])[:40];kk=kk[np.argmin(np.abs(FR[20][kk][:,2]-FR[20][kk][:,2].min()))]
+dm=D.materials.new('精华_LOOK');dm.use_nodes=True;b=next(x for x in dm.node_tree.nodes if x.type=='BSDF_PRINCIPLED');b.inputs['Transmission Weight'].default_value=1;b.inputs['Roughness'].default_value=.02;b.inputs['IOR'].default_value=1.36;b.inputs['Base Color'].default_value=(.97,.97,.93,1)
+vs1,fs1=DT.ico(3);dp=ob('精华',DT.mesh('精华',[V((q_.x*(1-.35*max(0,q_.z)),q_.y*(1-.35*max(0,q_.z)),q_.z*(1.25 if q_.z>0 else .95))) for q_ in vs1],fs1,dm));TD=14.35
+for f_ in range(1,N+1,1):
+    t=(f_-1)/30
+    if t<11.35:
+        if f_>1:continue
+    i=min(len(FR)-1,max(0,f_-f0));p=FR[i][kk];r_=.0006+.0022*ss(11.5,14.2,t)
+    if t<TD:z=p[2]-r_*.75;s=(r_,r_,r_*(1+.35*ss(13.8,TD,t)));w_=p
+    else:
+        if t==TD or 'pd' not in globals():pd=FR[f_-1-f0][kk].copy()
+        x=t-TD;z=max(pd[2]-r_*.8-4.9*x*x,Z0+.0006);w_=pd;gd=z<=Z0+.0007;s=(r_*1.7,r_*1.7,r_*.35) if gd else (r_*.95,r_*.95,r_*1.15)
+    dp.location=(w_[0],w_[1],z);dp.scale=s;dp.keyframe_insert('location',frame=f_);dp.keyframe_insert('scale',frame=f_)
+lin(dp)
+
+KEY=R.key(at=W(-.80,.46,.150),to=W(.02,.02,.0),e=7.,size=(.07,.07))
+R.glow(at=W(-.255,.62,.10),to=W(-.195,.35,.13),e=.30)
+R.glow(at=W(.30,.80,.12),to=W(.235,.60,.13),e=.14)
+bl=[];t=0
+while t<4.55:bl+=[(t,1),(t+.20,1),(t+.24,0),(t+.42,0),(t+.46,1)];t+=.46
+R.led(bl+[(4.62,1),(16.9,1)])
+kb=D.objects['窗帘_南窗_北幅'].data.shape_keys.key_blocks['拉开'];kb.value=1
+
+def C(t,al,r,el,tu,tv,tz,mm_,fo):
+    al,el=math.radians(al),math.radians(el);return (t,tuple(W(r*math.cos(el)*math.sin(al),-r*math.cos(el)*math.cos(al),r*math.sin(el))),tuple(W(tu,tv,tz)),mm_,tuple(W(*fo)))
 cam=S.camera([
- (0,   (1.35,.32,1.22),(.35,-2.2,1.02),30),
- (2.3, (.72,.38,1.20),(-.02,-2.2,1.0),29),
- (4.4, (-.35,.36,1.17),(-.85,-2.1,.85),28),
- (6.2, (-1.50,.27,1.14),(-1.95,-1.6,.30),28,(-1.9,-1.45,.05)),
- (7.7, (-1.64,.14,1.09),(-1.98,-1.55,.36),27,(-2.0,-1.45,.05)),
- (9.2, (-1.98,-.22,1.02),(-2.80,-1.50,.42),35,(-3.05,-1.4,.35)),
- (11.1,(-2.10,-.42,.98),(-2.15,-1.65,.36),30,(-1.8,-1.4,.05)),
- (12.8,(-2.06,-.80,.96),(-2.02,-2.30,.62),30,(-2.05,-2.35,.75)),
- (14.7,(-1.98,-1.12,.93),(-1.92,-2.40,.68),31,(-2.02,-2.35,.75)),
- (15.9,(-1.71,-1.88,.88),(-1.565,-2.60,.735),36,GL+V((0,0,.18))),
- (17.7,(-1.60,-2.08,.86),(-1.553,-2.60,.752),41,GL+V((0,0,.18))),
- (19.6,(-1.615,-2.29,.835),(-1.632,-2.60,.763),46,GL+V((0,0,.18)))],shake=.7,fstop=3.2)
-S.led([(0,1)])
-
-Q=[]
-for txt,end,frm,sz in(('什么车啊？',(.58,-1.95,1.33),(1.3,-2.45,1.0),.17),('是你租的车吗？',(-.02,-2.02,1.12),(.8,-2.45,.95),.165),('丢了什么贵重东西？',(-.74,-2.08,.88),(.45,-2.45,.8),.15)):
-    a=S.at(0,txt);L=S.say(0,txt,loc=end,face=cam,size=sz,aim_frame=S.f(a+.7));Q.append(L)
-    e,b=V(end),V(frm);L.root.rotation_euler.x=math.radians(90)
-    def go(t,a=a,e=e,b=b):
-        u=(t-a+.08)/.42
-        if u<=0:return b
-        if u<1:return b.lerp(e+(e-b)*.10,1-(1-u)**3)
-        k=t-a-.34;return e+(e-b)*.10*math.exp(-7*k)*math.cos(17*k)
-    bake(L.root,'location',range(max(1,S.f(a)-4),S.f(a)+34),go)
-c=T.name_card('玛姬',S.f(.8),S.f(3.6),above=Q[0],title='玛姬',size=.085)
-
-def go_away(L,t,how,d,keep=0,drop=.7):
-    cs=L.chars;L.chars=cs[:len(cs)-keep];L.drop=drop;L.leave(S.f(t),how,d);L.chars=cs
-go_away(Q[0],2.55,'drop',20);go_away(Q[1],4.75,'drop',24);go_away(Q[2],5.05,'dust',26,keep=1)
-
-q=Q[2].chars[-1];qr=Q[2].root.rotation_euler.copy();h=Q[2].size
-t0,t1=7.45,8.42;j=q['jit'];M=(Matrix.Translation(V((-.74,-2.08,.88)))@qr.to_matrix().to_4x4()@Matrix.Translation(V(q['base'])));floor=(M.inverted()@V((M.translation.x-.10,M.translation.y+.16,.045)))
-for t,l,r in((t0,(0,0,0),(0,0,0)),(t0+.30,(.01,0,0),(0,0,-.30)),(t0+.52,(.012,-.004,0),(0,0,-.24)),(t0+.72,(.03,-.02,.01),(-.25,0,-.75)),(t1,floor,(-1.52,0,-1.35)),(t1+.10,floor+V((0,.022,0)),(-1.38,0,-1.42)),(t1+.20,floor,(-1.55,0,-1.40)),(t1+.27,floor+V((0,.005,0)),(-1.50,0,-1.41)),(t1+.34,floor,(-1.55,0,-1.41))):
-    j.location=l;j.rotation_euler=r
-    for p in('location','rotation_euler'):j.keyframe_insert(p,frame=S.f(t))
-for fc in T._fc(j):
-    for k in fc.keyframe_points:
-        if abs(k.co.x-S.f(t0+.72))<.5:k.interpolation='QUAD';k.easing='EASE_IN'
-
-SPK=D.objects['pr_spk'].matrix_world@V((0,0,0));SPK=sum((D.objects['pr_spk'].matrix_world@V(c) for c in D.objects['pr_spk'].bound_box),V())/8
-def from_phone(L,d=.36,lift=.22):
-    bpy.context.view_layer.update();W=L.root.matrix_world.inverted()
-    for ch in L.chars:
-        p,o=ch['pos'],ch['o'];p.animation_data_clear();o.animation_data_clear();A=W@SPK;B=V(ch['base']);f0=ch['f']
-        for k in range(0,20):
-            u=min(1,k/(d*30));w=1-(1-u)**2.6;s=.10+.90*w;q=A.lerp(B,w)+V((0,math.sin(math.pi*w)*lift,0));x=max(0,k/30-d)
-            q=q+V((0,-.05*L.size*math.exp(-14*x)*math.sin(30*x),0))
-            p.location=q;p.keyframe_insert('location',frame=f0-3+k);p.rotation_euler=(0,0,.5*(1-w));p.keyframe_insert('rotation_euler',frame=f0-3+k)
-            o.scale=(s,s,s);o.keyframe_insert('scale',frame=f0-3+k)
-        for fr,g,a in((f0-4,0,0),(f0-3,2.4,1),(f0+8,1.5,1),(f0+24,1,1)):o.color=(g,1,1,a);o.keyframe_insert('color',frame=fr)
-IM=V((-1.80,-1.36,0));cp=V((-1.55,.2,0));up=(IM-cp).normalized();rt=V((up.y,-up.x,0));ang=math.atan2(rt.y,rt.x)
-L1=S.say(1,'是一辆灵车，',loc=(-1.98,-2.12,.125),rot=(math.radians(84),0,ang),size=.20,glow=.75);from_phone(L1)
-e=IM+rt*.70-up*.02;L2=S.say(1,'在后面。',loc=(e.x,e.y,.095),rot=(math.radians(80),0,ang),size=.175,glow=.75);from_phone(L2,lift=.10)
-
-go_away(L1,8.6,'fade',20);go_away(L2,9.0,'fade',20)
-
-tc=D.curves.new('MEL','FONT');tc.font=T.font('NotoSerifSC-Bold.otf');tc.size=.50
-def raster(body,curve,res,pad,blurs):
-    curve.body=body;o=D.objects.new('_r',curve);link(o);bpy.context.view_layer.update();me=o.evaluated_get(bpy.context.evaluated_depsgraph_get()).to_mesh()
-    vs=[v.co.copy() for v in me.vertices];bv=BVHTree.FromPolygons(vs,[p.vertices[:] for p in me.polygons]);x0=min(v.x for v in vs)-pad;x1=max(v.x for v in vs)+pad;y0=min(v.y for v in vs)-pad;y1=max(v.y for v in vs)+pad
-    nx,ny=int((x1-x0)/res),int((y1-y0)/res);G=np.zeros((ny,nx))
-    for iy in range(ny):
-        for ix in range(nx):G[iy,ix]=bv.ray_cast(V((x0+ix*res,y0+iy*res,1)),V((0,0,-1)))[0] is not None
-    D.objects.remove(o);out=[G]
-    for b in blurs:
-        k=np.exp(-.5*(np.arange(-3*b,3*b+1)/b)**2);k/=k.sum();g=np.apply_along_axis(lambda r:np.convolve(r,k,'same'),0,G);out.append(np.apply_along_axis(lambda r:np.convolve(r,k,'same'),1,g))
-    return x0,y0,res,out
-def sample(G,x0,y0,res,X,Y):
-    fx=(X-x0)/res;fy=(Y-y0)/res;ix=np.floor(fx).astype(int);iy=np.floor(fy).astype(int);ok=(ix>=0)&(iy>=0)&(ix<G.shape[1]-1)&(iy<G.shape[0]-1);r=np.zeros(len(X));a,b,u,v=ix[ok],iy[ok],(fx-ix)[ok],(fy-iy)[ok]
-    r[ok]=G[b,a]*(1-u)*(1-v)+G[b,a+1]*u*(1-v)+G[b+1,a]*(1-u)*v+G[b+1,a+1]*u*v;return r
-ca=D.objects['羊毛地毯'];ca.data=ca.data.copy();MW=ca.matrix_world;bm=bmesh.new();bm.from_mesh(ca.data)
-sel=[f for f in bm.faces if f.normal.z>.5 and abs((MW@f.calc_center_median()-IM).dot(rt))<.52 and abs((MW@f.calc_center_median()-IM).dot(up))<.30]
-eds={e for f in sel for e in f.edges if all(g in sel_s for g in e.link_faces)} if (sel_s:=set(sel)) else set()
-bmesh.ops.subdivide_edges(bm,edges=list(eds),cuts=3,use_grid_fill=True);bm.to_mesh(ca.data);bm.free()
-co=np.empty(len(ca.data.vertices)*3);ca.data.vertices.foreach_get('co',co);co=co.reshape(-1,3);wx=co+np.array(MW.translation)-np.array(IM);X=wx@np.array(rt);Y=wx@np.array(up);top=co[:,2]>.012
-ca.shape_key_add(name='Basis');adv=[];x=0
-for ch in 'Mel':w=T._advance(ch,'NotoSerifSC-Bold.otf')*.50;adv.append((ch,x));x+=w+.012
-tot=x;press=np.zeros(len(co));MT=[6.20,6.31,6.40]
-for (ch,x),t in zip(adv,MT):
-    x0,y0,res,(G,b1,b2)=raster(ch,tc,.0025,.09,(2,14));xx=X+tot/2-x;yy=Y+.17
-    a=sample(b1,x0,y0,res,xx,yy);b=sample(b2,x0,y0,res,xx,yy);m=np.clip((a-.12)/.70,0,1);m=m*m*(3-2*m);press=np.maximum(press,m)
-    dz=np.where(top,-.0165*m+(1-m)*.020*b*(1-b)*(1-m)-.0015*b,0);c2=co.copy();c2[:,2]=np.maximum(c2[:,2]+dz,np.where(top,.0025,-1));k=ca.shape_key_add(name='压_'+ch);k.data.foreach_set('co',c2.ravel())
-    for tt,v in((t,0),(t+.10,.30),(t+.24,.86),(t+.6,.94),(t+1.8,1)):k.value=v;k.keyframe_insert('value',frame=S.f(tt))
-at=ca.data.attributes.new('press','FLOAT','POINT');at.data.foreach_set('value',press.astype(np.float32))
-g=ca.modifiers[0].node_group=ca.modifiers[0].node_group.copy();n=g.nodes;inst=next(x for x in n if x.type=='INSTANCE_ON_POINTS')
-na=n.new('GeometryNodeInputNamedAttribute');na.data_type='FLOAT';na.inputs[0].default_value='press';va=n.new('ShaderNodeValue');va.name='压'
-mu=n.new('ShaderNodeMath');mu.operation='MULTIPLY';g.links.new(next(o for o in na.outputs if o.enabled and o.type=='VALUE'),mu.inputs[0]);g.links.new(va.outputs[0],mu.inputs[1]);sb=n.new('ShaderNodeMath');sb.operation='MULTIPLY_ADD';sb.inputs[1].default_value=-.82;sb.inputs[2].default_value=1;g.links.new(mu.outputs[0],sb.inputs[0]);g.links.new(sb.outputs[0],inst.inputs['Scale'])
-for tt,v in((6.2,0),(6.7,1)):va.outputs[0].default_value=v;va.outputs[0].keyframe_insert('default_value',frame=S.f(tt))
-
-ld=D.lights.new('RAKE','SPOT');ld.color=(1,.72,.42);ld.shadow_soft_size=.02;ld.spot_size=math.radians(50);ld.spot_blend=.9;rk=ob('RAKE',ld);rk.visible_camera=False
-def rake(t):
-    a=.0+.30*smooth(6.2,8.5,t)-.55*smooth(10.8,12.0,t);d=(-rt*math.cos(a)+up*math.sin(a+.45)).normalized();return IM+d*1.15+V((0,0,.215))
-fr=list(range(170,400,3));bake(rk,'location',fr,rake);bake(rk,'rotation_euler',fr,lambda t:(IM-rake(t)).to_track_quat('-Z','Y').to_euler())
-S.key(ld,'energy',[(5.6,0),(6.5,9),(8.4,7),(10.75,5),(11.15,15),(11.9,8),(14.5,3)])
-S.dim('灯_台灯',[(4.6,1),(6.3,.62),(10.8,.55),(14,.8),(15.6,.9)])
-
-bpy.context.view_layer.update();ly=-1.42;xs=[-3.6+.005*i for i in range(120)];zs=[ground(x,ly) for x in xs];ez=max(zs[:20]);EX=next(x for x,z in zip(xs,zs) if z<ez-.05)
-for o in S.children('pr_paper.002')+S.children('pr_pen'):o.hide_render=o.hide_viewport=True
-face=V((-1.98,-.22,0));lc=V((EX-.165,ly,0));lu=(lc-face).normalized();la=math.atan2(-lu.x,lu.y)
-P=ob('LETTER',None,loc=(lc.x,lc.y,ez+.006));P.rotation_euler=(0,0,la)
-W0,H0=.20,.26;nx,ny=100,130;vs=[];fs=[]
-ink=D.curves.new('INK','FONT');ink.font=T.font('LiuJianMaoCao-Regular.ttf');ink.size=.050
-rx,ry,rs,(I0,I1,I2)=raster('Dear Papa,',ink,.001,.03,(2,8))
-TX,TY=-W0/2+.018,.052
-for iy in range(ny+1):
-    for ix in range(nx+1):
-        x=-W0/2+W0*ix/nx;y=-H0/2+H0*iy/ny;vs.append((x,y,.0015*noise.noise(V((x*14,y*14,3)))+.004*smooth(.07,.10,abs(x))*smooth(-.05,-.13,y)))
-fs=[(a:=iy*(nx+1)+ix,a+1,a+nx+2,a+nx+1) for iy in range(ny) for ix in range(nx)]
-me=D.meshes.new('LETTER');me.from_pydata(vs,[],fs);A=np.array(vs)
-for nm,G in(('i1',I1),('i2',I2)):me.attributes.new(nm,'FLOAT','POINT').data.foreach_set('value',sample(G,rx,ry,rs,A[:,0]-TX,A[:,1]-TY).astype(np.float32))
-for p in me.polygons:p.use_smooth=True
-sh=ob('LETTER_纸',me,P)
-def inkmat():
-    m=D.materials.new('LETTERPAPER');m.use_nodes=True;t=m.node_tree;n=t.nodes;K=t.links.new;b=n['Principled BSDF'] if 'Principled BSDF' in n else next(x for x in n if x.type=='BSDF_PRINCIPLED')
-    b.inputs['Roughness'].default_value=.7;a1=n.new('ShaderNodeAttribute');a1.attribute_name='i1';a2=n.new('ShaderNodeAttribute');a2.attribute_name='i2';co=n.new('ShaderNodeTexCoord');nz=n.new('ShaderNodeTexNoise');nz.inputs['Scale'].default_value=70;nz.inputs['Detail'].default_value=6;K(co.outputs['Object'],nz.inputs['Vector'])
-    v=n.new('ShaderNodeValue');v.name='洇';mm=lambda op,*a:(lambda q:([K(x,q.inputs[i]) if hasattr(x,'node') else setattr(q.inputs[i],'default_value',x) for i,x in enumerate(a)],q.outputs[0])[1])((lambda q:(setattr(q,'operation',op),q)[1])(n.new('ShaderNodeMath')))
-    s=mm('ADD',a2.outputs['Fac'],mm('MULTIPLY',mm('SUBTRACT',nz.outputs[0],.5),.30));th=mm('SUBTRACT',.75,mm('MULTIPLY',v.outputs[0],.66));bl=mm('MULTIPLY',mm('MINIMUM',mm('MAXIMUM',mm('DIVIDE',mm('SUBTRACT',s,th),.16),0),1),mm('MULTIPLY',mm('MINIMUM',v.outputs[0],1),.80))
-    mx=n.new('ShaderNodeMix');mx.data_type='RGBA';c=[i for i in mx.inputs if i.type=='RGBA'];c[0].default_value=(.80,.76,.68,1);c[1].default_value=(.012,.02,.09,1);K(bl,mx.inputs[0]);K(next(o for o in mx.outputs if o.type=='RGBA'),b.inputs['Base Color'])
-    for tt,x in((8.6,0),(9.0,.25),(9.8,.75),(12,1)):v.outputs[0].default_value=x;v.outputs[0].keyframe_insert('default_value',frame=S.f(tt))
-    return m
-me.materials.append(inkmat())
-im=D.materials.new('INK');im.use_nodes=True;b=next(x for x in im.node_tree.nodes if x.type=='BSDF_PRINCIPLED');b.inputs['Base Color'].default_value=(.008,.012,.05,1);b.inputs['Roughness'].default_value=.35
-ink.materials.append(im);ink.body='Dear Papa,';ob('INK_Dear',ink,P,(TX,TY,.0022))
-for k,(s,l) in enumerate((('Happy New Year from New York.',.021),('It is snowing tonight and',.021),('we are waiting for',.021))):
-    c2=D.curves.new('INK2','FONT');c2.font=ink.font;c2.size=l;c2.body=s;c2.materials.append(im);ob('INK_行',c2,P,(TX,.012-.034*k,.0024))
-pn=D.objects['pr_pen.001'].copy();link(pn);pn.parent=None;pn.hide_render=pn.hide_viewport=False;pw=D.objects['pr_pen.001'].matrix_world;pn.matrix_world=Matrix.Translation(V((EX-.30,ly+.14,ez+.012))-V((-3.62,-1.42,.488)))@pw
-
-src=D.objects['pr_mask'].data;mm=D.objects.new('MASK',src.copy());link(mm);mc=np.empty(len(src.vertices)*3);src.vertices.foreach_get('co',mc);mc=mc.reshape(-1,3);mc=mc-(mc.min(0)+mc.max(0))/2
-hx,hy=mc[:,0].ptp() if hasattr(mc[:,0],'ptp') else np.ptp(mc[:,0]),np.ptp(mc[:,1])
-top_z=ez+.0125;ed=EX+.012;r=.035;q1=ed-r;arc=r*math.pi/2;drop=top_z-r-.006-.02;fl=.020
-def prof(s):
-    s=np.asarray(s,float);x=np.where(s<0,q1+s,0.);z=np.where(s<0,top_z,0.);n1=np.zeros_like(s);n2=np.ones_like(s)
-    a=np.clip(s/r,0,math.pi/2);k=(s>=0)&(s<arc);x=np.where(k,q1+r*np.sin(a),x);z=np.where(k,top_z-r+r*np.cos(a),z)
-    k=(s>=arc)&(s<arc+drop);x=np.where(k,ed+(s-arc)*.10,x);z=np.where(k,top_z-r-(s-arc),z);x1=ed+drop*.10
-    b=np.clip((s-arc-drop)/fl,0,math.pi/2);k=(s>=arc+drop);x=np.where(k,x1+fl*(1-np.cos(b))+np.maximum(0,s-arc-drop-fl*math.pi/2),x);z=np.where(k,top_z-r-drop-fl*np.sin(b),z)
-    return x,z,np.where(s<arc,np.where(s<0,0,np.sin(a)),np.where(s<arc+drop,1,np.cos(b))),np.where(s<arc,np.where(s<0,1,np.cos(a)),np.where(s<arc+drop,0,np.sin(b)))
-END=arc+drop+fl*math.pi/2+hy/2+.035;S0=-.105
-def path(t):
-    if t<7.9:return S0
-    if t<8.75:return S0+.055*((t-7.9)/.85)**2.2
-    u=t-8.75;return min(END,S0+.055+.14*u+3.1*u*u)
-tl=next(t/300 for t in range(2600,3300) if path(t/300)>=END)
-rng=np.random.RandomState(4);ph=rng.rand(6)*6.28
-def shape(t):
-    s=path(t)-mc[:,1];x,z,nx_,nz_=prof(s);y=ly+mc[:,0]*(1+.03*np.sin(mc[:,1]*30));air=np.clip((s-arc)/.10,0,1)*np.clip((arc+drop+.03-s)/.08,0,1)
-    w=(.0022*np.sin(mc[:,0]*70+ph[0]+mc[:,1]*30)+.0018*np.sin(mc[:,1]*95+ph[1]))*(.35+air)+air*.013*np.sin(s*22-t*17+ph[2])+np.abs(mc[:,0]/hx)**2*.03*air
-    if t>tl:k=t-tl;w=w+.007*np.exp(-9*k)*np.maximum(0,np.cos(np.hypot(mc[:,0],mc[:,1])*60-46*k))
-    w=np.maximum(w+.002,.0008)+mc[:,2]*.5;return np.stack([x+nx_*w,y,z+nz_*w],1)
-F0,F1=S.f(7.9),S.f(tl+.45);mm.data.vertices.foreach_set('co',shape(7)[:].ravel());mm.shape_key_add(name='Basis')
-for fr in range(F0,F1+1):
-    k=mm.shape_key_add(name=f'm{fr}');k.data.foreach_set('co',shape((fr-1)/30).ravel())
-    for a,v in((fr-1,0),(fr,1),(fr+1,0 if fr<F1 else 1)):k.value=v;k.keyframe_insert('value',frame=a)
-T._interp(mm.data.shape_keys,'LINEAR')
-if not mm.data.materials:mm.data.materials.append(D.materials['pr_mask'])
-
-def area(n,loc,to,e,col,sz):
-    d=D.lights.new(n,'AREA');d.size=sz;d.color=col;d.energy=e;o=ob(n,d,None,loc);o.rotation_euler=(V(to)-V(loc)).to_track_quat('-Z','Y').to_euler();o.visible_camera=False;return d
-cl=area('窗冷光',(-4.1,-1.9,1.6),(-3.2,-1.4,.4),1,(.45,.62,1),.6);S.key(cl,'energy',[(5.5,2),(8,7),(12,5),(15,2)])
-wl=area('信暖光',(-2.4,-2.3,1.3),(-3.2,-1.4,.3),1,(1,.75,.45),.25);S.key(wl,'energy',[(6.8,0),(8.2,3.2),(10.3,3),(12,.8)])
-for n_ in('窗帘_南窗_北幅',):
-    kb=D.objects[n_].data.shape_keys
-    if kb and '拉开' in kb.key_blocks:kb.key_blocks['拉开'].value=max(kb.key_blocks['拉开'].value,.75)
-
-L3=S.say(2,'就是你今天晚上去\n吊唁的那位老先生？',loc=(-2.04,-2.36,.80),face=cam,size=.118,aim_frame=S.f(13.6),glow=.42)
-L3.root.rotation_euler.x=math.radians(88)
-b0=V((-2.04,-2.36,.80));bake(L3.root,'location',range(S.f(11.8),S.f(15.8),2),lambda t:b0+V((-.16*(1-smooth(11.8,14.6,t)),.05*(1-smooth(11.8,14.6,t)),0)))
-L3.leave(S.f(15.02),'drop',20)
-L4=S.say(4,'已经过世\n的那位？',loc=(-1.475,-2.56,.80),face=cam,size=.036,aim_frame=S.f(17.4),glow=.5);go_away(L4,18.2,'fade',14)
-
-for o in S.children('pr_flute.002'):o.hide_render=o.hide_viewport=True
-KX,KZ=1.42,1.15;G0=ob('GLASS',None,loc=GL);G0.scale=(KX,KX,KZ);gl=ob('GLASS_杯',D.objects['pr_flute.005'].data,G0)
-PR=[(.0826,.0030),(.084,.0056),(.086,.0076),(.089,.0098),(.094,.0123),(.100,.0149),(.106,.0173),(.114,.0196),(.122,.0216),(.131,.0230),(.140,.0241),(.150,.0247),(.158,.0250),(.165,.0250),(.172,.0249)]
-SU=.172;SEG=64;vs=[];zf=[]
-for z,r_ in PR:
-    for i in range(SEG):a=2*math.pi*i/SEG;vs.append((r_*math.cos(a),r_*math.sin(a),z))
-RI=14
-for k in range(1,RI):
-    r_=.0249*(1-k/RI)
-    for i in range(SEG):a=2*math.pi*i/SEG;vs.append((r_*math.cos(a),r_*math.sin(a),SU))
-ct=len(vs);vs.append((0,0,SU));bt=len(vs);vs.append((0,0,PR[0][0]-.0008));nr=len(PR)+RI-1
-fs=[(k*SEG+i,k*SEG+(i+1)%SEG,(k+1)*SEG+(i+1)%SEG,(k+1)*SEG+i) for k in range(nr-1) for i in range(SEG)]+[((nr-1)*SEG+i,(nr-1)*SEG+(i+1)%SEG,ct) for i in range(SEG)]+[((i+1)%SEG,i,bt) for i in range(SEG)]
-me=D.meshes.new('WINE');me.from_pydata(vs,[],fs);me.materials.append(D.materials['pr_champagne']);[setattr(p,'use_smooth',True) for p in me.polygons];wn=ob('WINE',me,G0);wn.shape_key_add(name='Basis')
-A=np.array(vs);rr=np.hypot(A[:,0],A[:,1])/.0249;th=np.arctan2(A[:,1],A[:,0]);sf=np.clip((A[:,2]-.158)/(SU-.158),0,1)
-modes={'晃x':(rr*np.cos(th),7.5,1.3),'晃y':(rr*np.sin(th),8.3,1.2),'圈1':(np.cos(rr*3.83)*.9,21,2.6),'圈2':(np.cos(rr*10.2)*np.exp(-rr),39,4.0),'凹':(np.exp(-(rr/.33)**2),30,7)}
-HIT=[16.03,18.70];AMP={'晃x':.0022,'晃y':.0016,'圈1':.0022,'圈2':.0022,'凹':-.009}
-for i,(nm,(shp,w,dc)) in enumerate(modes.items()):
-    k=wn.shape_key_add(name=nm);k.slider_min=-10;k.slider_max=10;c2=A.copy();c2[:,2]+=shp*sf*.001;k.data.foreach_set('co',c2.ravel())
-    for fr in range(S.f(14),N+2):
-        t=(fr-1)/30;v=.12*math.sin(t*5+i)
-        for h_ in HIT:
-            if t>=h_:x=t-h_;v+=AMP[nm]*1000*math.exp(-dc*x)*math.cos(w*x+(0 if nm=='凹' else -1.2))*min(1,x*20+.3)
-        k.value=v;k.keyframe_insert('value',frame=fr)
-T._interp(me.shape_keys,'LINEAR')
-
-def ball(n,mat,r=1):
-    m=D.meshes.new(n);b=bmesh.new();bmesh.ops.create_icosphere(b,subdivisions=2,radius=r);b.to_mesh(m);b.free();[setattr(p,'use_smooth',True) for p in m.polygons];m.materials.append(mat);return m
-bmtl=D.materials.new('BUBBLE');bmtl.use_nodes=True;b=next(x for x in bmtl.node_tree.nodes if x.type=='BSDF_PRINCIPLED');b.inputs['Base Color'].default_value=(1,.93,.75,1);b.inputs['Roughness'].default_value=.05;b.inputs['Alpha'].default_value=.55;b.inputs['Emission Color'].default_value=(1,.85,.55,1);b.inputs['Emission Strength'].default_value=.10
-bub,drp=ball('BUB',bmtl),ball('DROP',D.materials['pr_champagne']);sz=SU*KZ
-def rad(z):return float(np.interp(z/KZ,[p[0] for p in PR],[p[1] for p in PR]))*KX*.93
-def bubble(t0,x,y,z0,r_,v,hold=None):
-    o=ob('b',bub,None);T0=(sz-.001-z0)/v
-    for k in range(9):
-        u=k/8;t=t0+T0*u;w=.0012*math.sin(u*9+x*900);z=z0+(sz-.001-z0)*(u*.75+.25*u*u);R=rad(z);q=V((x+w,y+w*.6));q=q if q.length<R else q.normalized()*R
-        o.location=GL+V((q.x,q.y,z));o.keyframe_insert('location',frame=1+t*30);s=r_*(.7+.5*u);o.scale=(s,s,s);o.keyframe_insert('scale',frame=1+t*30)
-    for t,s in((t0-.04,0),(t0,r_*.7),(t0+T0,r_*1.2),(t0+T0+.06,0)):o.scale=(s,)*3;o.keyframe_insert('scale',frame=1+t*30)
-    T._interp(o,'LINEAR')
-cols=[(rnd.uniform(-.014,.014),rnd.uniform(-.014,.014)) for _ in range(5)]
-for x,y in cols:
-    for i in range(16):bubble(14.4+i*.34+rnd.random()*.1,x*.5,y*.5,.100+rnd.random()*.004,rnd.uniform(.0004,.0007),.055)
-for h_ in HIT:
-    for i in range(70):
-        a=rnd.uniform(0,6.28);r_=.030*math.sqrt(rnd.random());bubble(h_+.05+rnd.random()**1.6*(1.5 if h_<17 else .8),r_*math.cos(a),r_*math.sin(a),rnd.uniform(.125,.18),rnd.uniform(.0004,.0011),rnd.uniform(.05,.10))
-    for i in range(26):
-        a=6.283*i/26+rnd.uniform(-.1,.1);v=rnd.uniform(.05,.13);vz=rnd.uniform(.55,1.0);r_=rnd.uniform(.0007,.0017);o=ob('d',drp)
-        T1=2*vz/9.8
-        for k in range(9):
-            t=T1*k/8;p=.012+v*t;p=min(p,.0305);o.location=GL+V((p*math.cos(a),p*math.sin(a),sz+vz*t-4.9*t*t));o.keyframe_insert('location',frame=1+(h_+.01+t)*30)
-        for t,s in((h_-.02,0),(h_+.01,r_),(h_+T1,r_),(h_+T1+.03,0)):o.scale=(s,s,s*1.2);o.keyframe_insert('scale',frame=1+t*30)
-        T._interp(o,'LINEAR')
-
-def pebble(i,hit,dx,tilt):
-    H=.0305;L=S.say(i,loc=GL,rot=(math.radians(90),0,math.radians(180-3)),size=H,glow=1.0,shadow=False,light=False);bpy.context.view_layer.update();WI=L.root.matrix_world.inverted()
-    t0=hit-.30;peak=.42
-    for n_,ch in enumerate(L.chars):
-        p,o,j=ch['pos'],ch['o'],ch['jit']
-        for z_ in(p,o):z_.animation_data_clear()
-        lag=.05*n_;big=n_==0;rest=V((dx,0,.146*KZ-.0)) if big else V((dx*.45+.004*(1 if dx>0 else -1),-.006,.1085*KZ))
-        cx=.36*H if big else .18*H;cy=.38*H if big else .10*H
-        c0=V((.5*H if False else 0,0,0))
-        for fr in range(S.f(t0+lag)-1,N+2):
-            t=(fr-1)/30-lag;u=(t-t0)/.30
-            if u<1:
-                u=max(0,u);a=SPK;e=GL+V((dx*.5,0,sz));w=a.lerp(e,u);w.z=a.z+(e.z-a.z)*u+.115*4*u*(1-u);s=.25+.75*min(1,u*1.6);rz=tilt*3.2*(1-u)
-            else:
-                x=t-hit;k=1-math.exp(-3.4*x);w=GL+V((dx*(.5+.5*k)+.003*math.exp(-1.6*x)*math.sin(7*x),0,sz+(rest.z-sz)*k+.0022*math.exp(-1.0*x)*math.sin(6.5*x)));s=1;rz=tilt*math.exp(-1.7*x)*math.cos(5.5*x)
-                if not big:w.x=GL.x+dx*.5+(rest.x-dx*.5)*k;w.y=GL.y+rest.y*k
-                g_=smooth(18.95,19.35,t);w+=V((.00055*g_*math.sin(t*2*math.pi*7.3+dx*90),0,.00045*g_*math.sin(t*2*math.pi*9.1+dx*50)));rz+=.035*g_*math.sin(t*2*math.pi*8.2+dx*70)
-                for h2 in HIT:
-                    if hit<h2<t:y=t-h2;w.x+=(.0025 if dx>0 else -.0025)*math.exp(-3*y)*math.sin(11*y);rz+=.22*math.exp(-3*y)*math.sin(9*y)
-            q=WI@w;p.location=q-V((0,.38*H*s,0));p.keyframe_insert('location',frame=fr);p.rotation_euler=(0,0,rz);p.keyframe_insert('rotation_euler',frame=fr);o.scale=(s,s,s);o.keyframe_insert('scale',frame=fr)
-        a=S.f(t0+lag)
-        for fr,g_,al in((a-1,0,0),(a,2,1),(S.f(hit),1.8,1),(S.f(hit+.7),1,1)):o.color=(g_,1,1,al);o.keyframe_insert('color',frame=fr)
-    return L
-
-pebble(3,HIT[0],.0162,.5);pebble(5,HIT[1],-.0162,-.45)
-bk=area('酒后光',(-1.52,-2.95,.98),GL+V((0,0,.17)),1,(1,.70,.34),.12);S.key(bk,'energy',[(13.5,0),(15.4,.8),(19.6,1.0)])
-S.dim('灯_壁灯',[(14,1),(15.6,.5)])
-sc.frame_set(1)
+ C(0,   -9,.74,15.0,-.075,.18,.055,44,(-.195,.33,.12)),
+ C(3.2, -6,.70,15.5,-.045,.16,.050,44,(-.195,.33,.12)),
+ C(4.9, -4,.67,16.0,-.020,.14,.045,43,(.13,-.03,.004)),
+ C(6.4, -2,.64,16.5,.000,.12,.040,43,(.0,-.01,.0)),
+ C(10.8, 3,.62,16.5,.010,.12,.038,43,(.0,-.01,.0)),
+ C(12.6, 8,.62,17.0,.16,.07,.035,44,(.30,-.03,.045)),
+ C(14.6,12,.61,17.5,.265,.03,.028,45,(.30,-.03,.040)),
+ C(17.0,14,.60,18.0,.275,.02,.022,46,(.30,-.08,.010))],shake=.12,fstop=7.)
+R.done(cam,wear=.5)
