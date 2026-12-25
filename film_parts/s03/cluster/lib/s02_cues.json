@@ -1,0 +1,157 @@
+{
+ "02-01": {
+  "frames": 360,
+  "sec": 12,
+  "lines": [
+   {
+    "who": "旁白",
+    "start": 0.4,
+    "end": 4.3,
+    "zh": "停在马路斜对面的，是一辆疏通下水道的车。",
+    "en": ""
+   },
+   {
+    "who": "旁白",
+    "start": 4.4,
+    "end": 7.9,
+    "zh": "车里坐的是联邦调查局（FBI）的探员。",
+    "en": ""
+   }
+  ]
+ },
+ "02-02": {
+  "frames": 420,
+  "sec": 14,
+  "lines": [
+   {
+    "who": "Priya",
+    "start": 3.0,
+    "end": 5.4,
+    "zh": "那边有个小孩。",
+    "en": "Tom, there's a kid."
+   },
+   {
+    "who": "Haggerty",
+    "start": 8.6,
+    "end": 11.0,
+    "zh": "他肯定不是本地人。",
+    "en": "He's not from around here."
+   }
+  ]
+ },
+ "02-03": {
+  "frames": 480,
+  "sec": 16,
+  "lines": [
+   {
+    "who": "Haggerty",
+    "start": 1.0,
+    "end": 2.8,
+    "zh": "别，别，别。",
+    "en": "No, no, no."
+   },
+   {
+    "who": "Haggerty",
+    "start": 4.0,
+    "end": 7.4,
+    "zh": "孩子，你往后面看一眼。",
+    "en": "Kid, look in the back."
+   },
+   {
+    "who": "Priya",
+    "start": 13.4,
+    "end": 15.4,
+    "zh": "他往哪边拐的？",
+    "en": "Which way did he turn?"
+   }
+  ]
+ },
+ "02-05": {
+  "frames": 540,
+  "sec": 18,
+  "lines": [
+   {
+    "who": "Priya",
+    "start": 0.8,
+    "end": 3.0,
+    "zh": "我们得向分局上报。",
+    "en": "We have to call it in."
+   },
+   {
+    "who": "Haggerty",
+    "start": 5.6,
+    "end": 6.8,
+    "zh": "怎么上报？",
+    "en": "How?"
+   },
+   {
+    "who": "Haggerty",
+    "start": 6.9,
+    "end": 11.4,
+    "zh": "我们从来没跟任何人说过，我们在监视这家互助会。",
+    "en": "We've never told anyone we're watching this club."
+   },
+   {
+    "who": "Haggerty",
+    "start": 12.2,
+    "end": 15.6,
+    "zh": "19年的监视，全在这辆车上。",
+    "en": "Nineteen years of surveillance. It's all in this van."
+   }
+  ]
+ },
+ "02-06": {
+  "frames": 540,
+  "sec": 18,
+  "lines": [
+   {
+    "who": "Haggerty",
+    "start": 0.8,
+    "end": 5.8,
+    "zh": "那家互助会里有15个男人，马上就要出来了。",
+    "en": "There are fifteen men in that club, and they're about to walk out."
+   },
+   {
+    "who": "Haggerty",
+    "start": 6.0,
+    "end": 11.2,
+    "zh": "上一次，有人在黑手党的葬礼上羞辱另一个家族，两边打了2年。",
+    "en": "The last time somebody insulted somebody at a mob funeral, it went on for two years."
+   },
+   {
+    "who": "Haggerty",
+    "start": 12.0,
+    "end": 14.2,
+    "zh": "死了9个人。",
+    "en": "Nine people died."
+   }
+  ]
+ },
+ "02-09": {
+  "frames": 660,
+  "sec": 22,
+  "lines": [
+   {
+    "who": "Haggerty",
+    "start": 9.6,
+    "end": 11.4,
+    "zh": "那个人是谁？",
+    "en": "Who's that?"
+   },
+   {
+    "who": "Priya",
+    "start": 12.0,
+    "end": 15.6,
+    "zh": "他是坐灵车来的。没有人说得清楚他是谁。",
+    "en": "He was riding in the hearse. Nobody can tell us who he is."
+   },
+   {
+    "who": "Haggerty",
+    "start": 17.4,
+    "end": 21.0,
+    "zh": "行，那就先记成卖棺材的。",
+    "en": "Fine. Put him down as the casket salesman."
+   }
+  ]
+ }
+}

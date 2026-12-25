@@ -1,0 +1,44 @@
+{
+ "take": "04-04",
+ "seconds": 25.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "你给他开了26年车。弥撒以前，把他找回来。",
+   "en": "You drove him twenty-six years, so I'm giving you until the Mass.",
+   "t0": 0.8,
+   "t1": 5.2
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "找不回来，教堂不用来了，家也不用回了。",
+   "en": "If you don't, then don't come to the church. Don't go home, either.",
+   "t0": 6.0,
+   "t1": 10.1
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "你女儿6月结婚。",
+   "en": "Your daughter's getting married in June.",
+   "t0": 11.2,
+   "t1": 13.2
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "我希望她的婚礼，能好好办。",
+   "en": "I'd like her to have a nice wedding.",
+   "t0": 13.8,
+   "t1": 16.8
+  },
+  {
+   "k": "narr",
+   "zh": "在这间屋子里，没有人会当面说“我要杀了你”。",
+   "t0": 20.7,
+   "t1": 24.7
+  }
+ ]
+}

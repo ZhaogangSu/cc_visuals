@@ -1,0 +1,46 @@
+{
+ "take": "19-06",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "巡警",
+   "zh": "灵车是谁开过来的？",
+   "en": "Who drove the hearse here?",
+   "t0": 1.0,
+   "t1": 3.0
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "那个年轻人。他陪了我父亲一整夜。",
+   "en": "That young man. He's been driving my father all night.",
+   "t0": 5.7,
+   "t1": 8.4
+  },
+  {
+   "k": "line",
+   "who": "巡警",
+   "zh": "女士，他才17岁。",
+   "en": "Ma'am, he's seventeen.",
+   "t0": 8.533,
+   "t1": 10.1
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "他把人平平安安送到了。",
+   "en": "He got him here in one piece.",
+   "t0": 10.2,
+   "t1": 12.2
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "今天晚上这些大人，没有一个做得到。",
+   "en": "Which is more than I can say for the adults.",
+   "t0": 12.3,
+   "t1": 15.2
+  }
+ ]
+}

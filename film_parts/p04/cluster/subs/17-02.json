@@ -1,0 +1,30 @@
+{
+ "take": "17-02",
+ "seconds": 13.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "打开吧。",
+   "en": "Open it.",
+   "t0": 0.4,
+   "t1": 1.0
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "Rosalie，不行，你别这样，这是罪过！",
+   "en": "Rosalie, no. Come on. It's a sin!",
+   "t0": 2.0,
+   "t1": 3.92
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "Anthony，你怎么出了这么多汗？这里只有4摄氏度。",
+   "en": "Anthony, why are you sweating? It's forty degrees in here.",
+   "t0": 6.3,
+   "t1": 9.42
+  }
+ ]
+}

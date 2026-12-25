@@ -1,0 +1,14 @@
+{
+ "take": "10-06",
+ "seconds": 8.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "那个人，以前肯定被人绑架过。",
+   "en": "That man has been kidnapped before.",
+   "t0": 2.5,
+   "t1": 5.567
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "take": "04-02",
+ "seconds": 22.0,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Paul",
+   "name": "Paul Abruzzo",
+   "role": "现任老大",
+   "t0": 3.2,
+   "t1": 7.2
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "明天早上9点30分，另外四个家族的老大，都会坐在那座教堂里。",
+   "en": "Tomorrow at nine-thirty, the bosses of four families will be sitting in that church.",
+   "t0": 3.6,
+   "t1": 9.3
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "400个人。我站到他们面前，身边没有棺材，也没有遗体。",
+   "en": "Four hundred people. And there's going to be no body.",
+   "t0": 9.6,
+   "t1": 14.6
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "要是让一个吸毒的小偷开走了，那更糟。",
+   "en": "If some junkie took him, that's worse.",
+   "t0": 15.0,
+   "t1": 18.4
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "我就成了把 Mel 弄丢的人。",
+   "en": "Then I'm the guy who lost Mel Bonfiglio.",
+   "t0": 18.8,
+   "t1": 21.4
+  }
+ ]
+}

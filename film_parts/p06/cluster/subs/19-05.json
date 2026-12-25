@@ -1,0 +1,34 @@
+{
+ "take": "19-05",
+ "seconds": 14.5,
+ "cues": [
+  {
+   "k": "narr",
+   "zh": "他在长焦镜头里看了她19年。",
+   "t0": 1.0,
+   "t1": 4.2
+  },
+  {
+   "k": "narr",
+   "zh": "今天，是第一次面对面。",
+   "t0": 5.3,
+   "t1": 7.8
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "Haggerty 探员，",
+   "en": "Agent Haggerty,",
+   "t0": 8.0,
+   "t1": 10.633
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "我父亲一直说，你中午吃得太差了。",
+   "en": "my father always said you had terrible lunches.",
+   "t0": 10.8,
+   "t1": 14.167
+  }
+ ]
+}

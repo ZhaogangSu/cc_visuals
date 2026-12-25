@@ -1,0 +1,36 @@
+{
+ "take": "19-08",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "这么说，你不是卖棺材的。",
+   "en": "So you're not a casket salesman.",
+   "t0": 0.8,
+   "t1": 3.1
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "不是。对不起。",
+   "en": "No. I'm sorry.",
+   "t0": 3.5,
+   "t1": 4.9
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "有人需要棺材吗？",
+   "en": "Did someone need one?",
+   "t0": 5.0,
+   "t1": 6.733
+  },
+  {
+   "k": "narr",
+   "zh": "青铜棺材成了凶杀案的证物，必须扣下。",
+   "t0": 8.1,
+   "t1": 11.6
+  }
+ ]
+}
