@@ -1,0 +1,22 @@
+{
+ "take": "02-02",
+ "seconds": 14.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Priya",
+   "zh": "那边有个小孩。",
+   "en": "Tom, there's a kid.",
+   "t0": 3.0,
+   "t1": 5.4
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "他肯定不是本地人。",
+   "en": "He's not from around here.",
+   "t0": 8.6,
+   "t1": 11.0
+  }
+ ]
+}

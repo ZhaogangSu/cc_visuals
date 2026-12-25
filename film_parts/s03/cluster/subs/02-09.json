@@ -1,0 +1,30 @@
+{
+ "take": "02-09",
+ "seconds": 22.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "那个人是谁？",
+   "en": "Who's that?",
+   "t0": 9.6,
+   "t1": 11.4
+  },
+  {
+   "k": "line",
+   "who": "Priya",
+   "zh": "他是坐灵车来的。没有人说得清楚他是谁。",
+   "en": "He was riding in the hearse. Nobody can tell us who he is.",
+   "t0": 12.0,
+   "t1": 15.6
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "行，那就先记成卖棺材的。",
+   "en": "Fine. Put him down as the casket salesman.",
+   "t0": 17.4,
+   "t1": 21.0
+  }
+ ]
+}

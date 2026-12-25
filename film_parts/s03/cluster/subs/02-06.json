@@ -1,0 +1,30 @@
+{
+ "take": "02-06",
+ "seconds": 18.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "那家互助会里有15个男人，马上就要出来了。",
+   "en": "There are fifteen men in that club, and they're about to walk out.",
+   "t0": 0.8,
+   "t1": 5.8
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "上一次，有人在黑手党的葬礼上羞辱另一个家族，两边打了2年。",
+   "en": "The last time somebody insulted somebody at a mob funeral, it went on for two years.",
+   "t0": 6.0,
+   "t1": 11.2
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "死了9个人。",
+   "en": "Nine people died.",
+   "t0": 12.0,
+   "t1": 14.2
+  }
+ ]
+}

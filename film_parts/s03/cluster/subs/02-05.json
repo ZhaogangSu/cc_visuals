@@ -1,0 +1,38 @@
+{
+ "take": "02-05",
+ "seconds": 18.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Priya",
+   "zh": "我们得向分局上报。",
+   "en": "We have to call it in.",
+   "t0": 0.8,
+   "t1": 3.0
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "怎么上报？",
+   "en": "How?",
+   "t0": 5.6,
+   "t1": 6.8
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "我们从来没跟任何人说过，我们在监视这家互助会。",
+   "en": "We've never told anyone we're watching this club.",
+   "t0": 6.9,
+   "t1": 11.4
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "19年的监视，全在这辆车上。",
+   "en": "Nineteen years of surveillance. It's all in this van.",
+   "t0": 12.2,
+   "t1": 15.6
+  }
+ ]
+}

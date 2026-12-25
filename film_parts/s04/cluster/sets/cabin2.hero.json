@@ -1,0 +1,12 @@
+{
+ "cabin": {
+  "hero": "cabin",
+  "sha": "63eade9ba1092e76ff490c69a94ae1767c2bed3c",
+  "lod": false
+ },
+ "cupphone": {
+  "hero": "cupphone",
+  "sha": "e25b03d88b9cbd9610691d867c3a58b4ac6d8171",
+  "lod": false
+ }
+}
