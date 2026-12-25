@@ -18,7 +18,7 @@ BR=BVHTree.FromPolygons(V,Fc);DIAG=Vector((0,1,1)).normalized()
 def top(x,y):
     h=BR.ray_cast(Vector((x,y,2)),Vector((0,0,-1)));n=h[1];return h[0],(n if n.z>0 else -n)
 def onv(x,v):
-    p=Vector((x,5+v/2,5-v/2));h=BR.ray_cast(p,-DIAG);n=h[1];return h[0],(n if n.dot(DIAG)>0 else -n)
+    p=Vector((x,5+v/2,5-v/2));h=BR.ray_cast(p,-DIAG);h=h if h[0] is not None else BR.find_nearest(p);n=h[1];return h[0],(n if n.dot(DIAG)>0 else -n)
 
 KEY=ob('KEYHOLE_POS').matrix_world.translation.copy()
 DROPS=[dict(t=14.10,x=-1.398,y=7.125,run=14.75,sp=.150,r=.0050,x1=-1.373,seed=1),

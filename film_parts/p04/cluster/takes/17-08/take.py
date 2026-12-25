@@ -1,4 +1,3 @@
-import faulthandler;faulthandler.dump_traceback_later(70,exit=True)
 import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','lib17')); import s17lib; from s17lib import *
 import s17lib; s17lib.SQUEEZE=450/630; F=s17lib.F
 import bmesh

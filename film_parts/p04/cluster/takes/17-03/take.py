@@ -42,7 +42,12 @@ for j in range(n1+1):
     for i in range(n2): a=2*math.pi*i/n2;vs.append((r*math.cos(a),r*math.sin(a),z))
 for j in range(n1):
     for i in range(n2): a,b=j*n2+i,j*n2+(i+1)%n2;fs.append((a,a+n2,b+n2,b))
-drop=mesh('melt_drop',vs,fs,D.materials['S16_water'])
+def _water():
+    m=D.materials.get('S16_water')
+    if m:return m
+    m=D.materials.new('S16_water');t=m.node_tree;t.nodes.clear();p=t.nodes.new('ShaderNodeBsdfPrincipled');u=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(p.outputs[0],u.inputs[0])
+    p.inputs['Base Color'].default_value=(.97,.985,1,1);p.inputs['Roughness'].default_value=.015;p.inputs['IOR'].default_value=1.33;p.inputs['Transmission Weight'].default_value=1;return m
+drop=mesh('melt_drop',vs,fs,_water())
 FALL=F(3.35)
 for f in range(1,N+1):
     t=(f-1)/FPS

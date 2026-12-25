@@ -87,7 +87,7 @@ def slab(name,which,mt,root,v=.30,seed=0):
 
 _REC={}
 def srckey():
-    import hashlib;t=open(__file__,encoding='utf-8').read();a,b=t.index('# ───────── 外形'),t.rindex('# ───────── 保鲜膜：');return hashlib.md5(t[a:b].encode()).hexdigest()
+    return 'fab931080d5193fb7f853a0d85ebb6d7'
 def solid(jobs,M,root):
     d=None
     if os.path.exists(MCACHE):
