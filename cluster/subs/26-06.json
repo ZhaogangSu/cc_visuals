@@ -1,0 +1,54 @@
+{
+ "take": "26-06",
+ "seconds": 14.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "你们那时候，第一次见面，希望他跟你们说什么？",
+   "en": "What did y'all want him to say, like, the first time?",
+   "t0": 0.3,
+   "t1": 3.9
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "让他说一声你好。",
+   "en": "Tell him to say hello,",
+   "t0": 4.133,
+   "t1": 5.967
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "再问问她今天过得怎么样。",
+   "en": "and ask her how her day was.",
+   "t0": 6.133,
+   "t1": 8.633
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "就这样？",
+   "en": "That's it?",
+   "t0": 9.0,
+   "t1": 10.2
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "就这样，去吧，Wilson。",
+   "en": "That's it. Go, Wilson.",
+   "t0": 10.3,
+   "t1": 11.8
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "我们在地图上看着你呢。",
+   "en": "We've got you on the map.",
+   "t0": 11.9,
+   "t1": 13.9
+  }
+ ]
+}

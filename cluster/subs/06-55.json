@@ -1,0 +1,30 @@
+{
+ "take": "06-55",
+ "seconds": 15.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "他们怎么会知道灵车在这里？",
+   "en": "How'd they know it was here?",
+   "t0": 0.5,
+   "t1": 3.4
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "殡仪馆的 Dellarosa 先生说过，",
+   "en": "Mr. Dellarosa at the funeral home told us:",
+   "t0": 7.2,
+   "t1": 10.2
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "今天晚上六个男人几乎抬不动那口棺材。",
+   "en": "tonight, six men could hardly lift the casket.",
+   "t0": 10.4,
+   "t1": 13.5
+  }
+ ]
+}

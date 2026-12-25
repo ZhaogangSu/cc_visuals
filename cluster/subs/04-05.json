@@ -1,0 +1,46 @@
+{
+ "take": "04-05",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Anthony",
+   "name": "Anthony Laviano",
+   "role": "小队长",
+   "t0": 0.8,
+   "t1": 5.0
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "谁对我们一肚子火？第八大道的翁老板。",
+   "en": "We all know who's mad at us. Old man Weng, on Eighth Avenue.",
+   "t0": 0.8,
+   "t1": 4.5
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "他到处说，我们抢了他的钱。",
+   "en": "He's been telling people we robbed him.",
+   "t0": 4.9,
+   "t1": 7.8
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "那我们抢了吗？",
+   "en": "Did we?",
+   "t0": 9.4,
+   "t1": 11.1
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "当然没有！是他外甥卷了钱跑的！",
+   "en": "No! His nephew took off with it.",
+   "t0": 12.0,
+   "t1": 15.4
+  }
+ ]
+}

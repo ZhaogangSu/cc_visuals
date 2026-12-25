@@ -1,0 +1,30 @@
+{
+ "take": "08-06",
+ "seconds": 24.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "喂？",
+   "en": "Hello?",
+   "t0": 1.4,
+   "t1": 2.4
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "你好呀。我男朋友的手机在你那里。",
+   "en": "Hi. You have my boyfriend's phone.",
+   "t0": 3.6,
+   "t1": 6.9
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "还有，别人的爸爸好像也在你那里。",
+   "en": "And I think you also have somebody's dad.",
+   "t0": 7.4,
+   "t1": 10.8
+  }
+ ]
+}

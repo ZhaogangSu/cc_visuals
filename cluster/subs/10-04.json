@@ -1,0 +1,30 @@
+{
+ "take": "10-04",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Priya",
+   "zh": "Tom，这是绑架，就在我们眼前。",
+   "en": "Tom. That's a kidnapping, right in front of us.",
+   "t0": 1.2,
+   "t1": 4.333
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "我看见了。",
+   "en": "I can see that.",
+   "t0": 5.0,
+   "t1": 6.8
+  },
+  {
+   "k": "line",
+   "who": "Priya",
+   "zh": "这一次必须得上报！",
+   "en": "This one we have to call in!",
+   "t0": 7.6,
+   "t1": 9.8
+  }
+ ]
+}

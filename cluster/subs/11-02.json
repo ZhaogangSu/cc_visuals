@@ -1,0 +1,30 @@
+{
+ "take": "11-02",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Bebo",
+   "name": "Bebo",
+   "role": "2C室守门的",
+   "t0": 4.967,
+   "t1": 7.1
+  },
+  {
+   "k": "line",
+   "who": "Bebo",
+   "zh": "谁叫了灵车？",
+   "en": "Yo, who called a hearse?",
+   "t0": 4.967,
+   "t1": 6.967
+  },
+  {
+   "k": "line",
+   "who": "Yesenia",
+   "zh": "我要回家了。",
+   "en": "I'm going home.",
+   "t0": 10.167,
+   "t1": 11.967
+  }
+ ]
+}

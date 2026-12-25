@@ -1,0 +1,22 @@
+{
+ "take": "03-06",
+ "seconds": 20.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "对不起，真的对不起，先生。",
+   "en": "I'm so sorry, sir.",
+   "t0": 9.0,
+   "t1": 12.5
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "我以为你是一辆凯雷德。",
+   "en": "I thought you was an Escalade.",
+   "t0": 13.5,
+   "t1": 17.0
+  }
+ ]
+}

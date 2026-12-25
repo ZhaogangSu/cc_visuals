@@ -1,0 +1,46 @@
+{
+ "take": "01-02",
+ "seconds": 13.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Mel",
+   "zh": "你来一趟。",
+   "en": "You come.",
+   "t0": 0.9,
+   "t1": 2.433
+  },
+  {
+   "k": "card",
+   "who": "Mel",
+   "name": "Mel Bonfiglio",
+   "role": "黑手党家族的老教父，91岁",
+   "t0": 0.9,
+   "t1": 4.967
+  },
+  {
+   "k": "line",
+   "who": "Mel",
+   "zh": "看着他们把我埋在 Concetta 旁边。",
+   "en": "You see me into the ground next to Concetta.",
+   "t0": 2.567,
+   "t1": 6.1
+  },
+  {
+   "k": "line",
+   "who": "Mel",
+   "zh": "就我跟她两个人。",
+   "en": "Just me and her.",
+   "t0": 6.233,
+   "t1": 8.1
+  },
+  {
+   "k": "line",
+   "who": "Mel",
+   "zh": "我的棺材里不能有别人。",
+   "en": "Nobody else in the box.",
+   "t0": 8.233,
+   "t1": 10.567
+  }
+ ]
+}

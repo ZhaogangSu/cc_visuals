@@ -1,0 +1,46 @@
+{
+ "take": "07-02",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Anthony",
+   "name": "Anthony Laviano",
+   "role": "小队长",
+   "t0": 2.0,
+   "t1": 4.7
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "灵车在哪儿？",
+   "en": "Where is it?",
+   "t0": 5.0,
+   "t1": 6.4
+  },
+  {
+   "k": "card",
+   "who": "Sal",
+   "name": "Sal Dellarosa",
+   "role": "殡仪馆老板",
+   "t0": 7.0,
+   "t1": 9.8
+  },
+  {
+   "k": "line",
+   "who": "Sal",
+   "zh": "最新一次定位，灵车正往荷兰隧道开，又回曼哈顿来了。",
+   "en": "The last ping has it heading for the Holland Tunnel. It's coming back to Manhattan.",
+   "t0": 7.2,
+   "t1": 11.8
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "Dom 和 Joey 在后面追，差15分钟。",
+   "en": "Dom and Joey are fifteen minutes behind it.",
+   "t0": 12.4,
+   "t1": 15.4
+  }
+ ]
+}

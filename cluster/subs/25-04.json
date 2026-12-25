@@ -1,0 +1,46 @@
+{
+ "take": "25-04",
+ "seconds": 23.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "喂，我到家了，我在自己家里！我要说两件事。",
+   "en": "Hey! I'm home! I'm in my own house! I got two things to say.",
+   "t0": 5.6,
+   "t1": 9.2
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "第一件，我女儿说，",
+   "en": "One, my daughter says",
+   "t0": 9.75,
+   "t1": 11.2
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "6月份你们四个人都要来参加婚礼，",
+   "en": "you're coming in June. All four of you.",
+   "t0": 11.25,
+   "t1": 14.2
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "坐6号桌。",
+   "en": "Table six.",
+   "t0": 14.3,
+   "t1": 15.7
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我告诉她你有三个女朋友，她说上帝保佑他，那就是多加四份285美元的餐费。",
+   "en": "I told her you got three girlfriends, she said, God bless him, that's four more plates at two eighty-five.",
+   "t0": 15.8,
+   "t1": 21.8
+  }
+ ]
+}

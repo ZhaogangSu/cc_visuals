@@ -1,0 +1,62 @@
+{
+ "take": "06-52",
+ "seconds": 20.0,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Kessler",
+   "name": "Dougie Kessler",
+   "role": "废车场的老板",
+   "t0": 0.5,
+   "t1": 3.6
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "Richie，这辆灵车我没有收！",
+   "en": "Richie, I didn't take it!",
+   "t0": 0.5,
+   "t1": 3.0
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "我打开后门，里面有口棺材，标签写着 Mel Bonfiglio。",
+   "en": "I open the back, there's a casket, and the tag says Mel Bonfiglio.",
+   "t0": 3.95,
+   "t1": 8.2
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "我认识 Mel 啊！我还给他送了花！",
+   "en": "I know Mel! I sent flowers!",
+   "t0": 8.45,
+   "t1": 11.15
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你就这么让他走了？",
+   "en": "You sent him away?",
+   "t0": 11.3,
+   "t1": 13.3
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "那是一具尸体，Richie！装在一辆偷来的车里！",
+   "en": "It's a body, Richie! In a stolen car!",
+   "t0": 13.6,
+   "t1": 16.95
+  },
+  {
+   "k": "line",
+   "who": "Kessler",
+   "zh": "我这条街上到处都是摄像头！",
+   "en": "I got cameras up and down this street!",
+   "t0": 17.0,
+   "t1": 19.6
+  }
+ ]
+}

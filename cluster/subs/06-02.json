@@ -1,0 +1,78 @@
+{
+ "take": "06-02",
+ "seconds": 29.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你知道办一场婚礼要花多少钱吗？",
+   "en": "You know what a wedding costs?",
+   "t0": 0.967,
+   "t1": 4.067
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "312个人，每个人285美元。",
+   "en": "Three hundred and twelve people. Two eighty-five a plate.",
+   "t0": 4.633,
+   "t1": 7.267
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我女儿又想要弦乐四重奏，又想要乐队。",
+   "en": "My daughter wants a string quartet and a band.",
+   "t0": 7.967,
+   "t1": 11.5
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我说宝贝，选一个吧。她就哭了。",
+   "en": "I said, sweetheart, pick one. She cried.",
+   "t0": 11.7,
+   "t1": 15.4
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我要是死了，谁挽着她走红毯？",
+   "en": "And if I'm dead, who walks her down the aisle?",
+   "t0": 15.833,
+   "t1": 18.633
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "我弟弟？他在坐牢，要蹲到2031年。",
+   "en": "My brother? He's in Allenwood till 2031.",
+   "t0": 18.833,
+   "t1": 22.1
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "会是你挽着她走。",
+   "en": "You'll walk her down the aisle.",
+   "t0": 22.467,
+   "t1": 24.267
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你不了解 Paul。",
+   "en": "You don't know Paul.",
+   "t0": 24.467,
+   "t1": 26.333
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "婚宴的菜单上有什么？",
+   "en": "What's on the menu?",
+   "t0": 26.467,
+   "t1": 28.733
+  }
+ ]
+}

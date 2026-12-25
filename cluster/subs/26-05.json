@@ -1,0 +1,20 @@
+{
+ "take": "26-05",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "narr",
+   "zh": "Wilson Peralta 站在一家美甲店门口，已经站了20分钟。",
+   "t0": 0.567,
+   "t1": 4.833
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "小雨小姐，她就在里面，我该说什么？",
+   "en": "Miss Xiaoyu? She's in there. What do I say?",
+   "t0": 5.9,
+   "t1": 9.433
+  }
+ ]
+}

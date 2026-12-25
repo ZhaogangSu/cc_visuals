@@ -1,0 +1,14 @@
+{
+ "take": "11-08",
+ "seconds": 20.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "Wilson，这里面是两个人。",
+   "en": "Wilson, aquí hay dos.",
+   "t0": 17.0,
+   "t1": 19.7
+  }
+ ]
+}

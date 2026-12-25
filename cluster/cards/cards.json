@@ -1,0 +1,5 @@
+{
+ "_help": "enabled: false leaves a card out.  place: first | last | before:01-01 | after:01-01.  sound: a file under cluster/, silent if it is not there; start, fade_in, fade_out in seconds, db.  片头默认关：01 场自己在落雪里留出片名。要用就把 enabled 改成 true",
+ "title":   {"enabled": false, "file": "cards/title.mp4", "place": "first", "sound": null},
+ "credits": {"enabled": true, "file": "cards/credits.mp4", "place": "last", "sound": "music/credits.music.flac", "sound_optional": true, "start": 0, "fade_in": 0, "fade_out": 2.5, "db": 0}
+}

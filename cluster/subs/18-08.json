@@ -1,0 +1,30 @@
+{
+ "take": "18-08",
+ "seconds": 24.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "东门是翁老板的人，要你偿命。",
+   "en": "The east door is Mr. Weng's people. They want your life for his.",
+   "t0": 1.4,
+   "t1": 4.4
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "南门是 Paul Abruzzo 先生的车。",
+   "en": "The south door is Mr. Paul Abruzzo's car.",
+   "t0": 5.5,
+   "t1": 9.8
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "从西门出去，坐25年牢，还能活着出来。",
+   "en": "Go out the west door: twenty-five years in prison, and you still come out alive.",
+   "t0": 11.1,
+   "t1": 15.2
+  }
+ ]
+}

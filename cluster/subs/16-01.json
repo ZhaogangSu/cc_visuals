@@ -1,0 +1,14 @@
+{
+ "take": "16-01",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Benny",
+   "name": "Benny Tedesco",
+   "role": "66岁，家里卖了四代鱼",
+   "t0": 8.567,
+   "t1": 11.967
+  }
+ ]
+}

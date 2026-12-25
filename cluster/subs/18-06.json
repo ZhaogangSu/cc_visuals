@@ -1,0 +1,30 @@
+{
+ "take": "18-06",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "你到底是谁？",
+   "en": "Who the hell are you?",
+   "t0": 1.0,
+   "t1": 2.7
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "我打听了你两天！",
+   "en": "Two days I been asking!",
+   "t0": 2.9,
+   "t1": 5.0
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "Mel 的朋友。",
+   "en": "A friend of Mel's.",
+   "t0": 9.1,
+   "t1": 11.4
+  }
+ ]
+}

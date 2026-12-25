@@ -1,0 +1,14 @@
+{
+ "take": "03-03",
+ "seconds": 17.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "原来是加长版的凯雷德。",
+   "en": "They got the extended one.",
+   "t0": 2.467,
+   "t1": 5.467
+  }
+ ]
+}

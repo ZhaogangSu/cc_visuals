@@ -1,0 +1,36 @@
+{
+ "take": "01-04",
+ "seconds": 14.0,
+ "cues": [
+  {
+   "k": "narr",
+   "zh": "12月30日　晚上10点15分，Mel 躺在车里，回家。",
+   "t0": 0.233,
+   "t1": 4.5
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "26年了，每天晚上10点他都到这里来。",
+   "en": "Twenty-six years, every night at ten o'clock he comes here.",
+   "t0": 4.767,
+   "t1": 8.433
+  },
+  {
+   "k": "card",
+   "who": "Richie",
+   "name": "给 Mel 开了26年车",
+   "role": "",
+   "t0": 4.767,
+   "t1": 9.033
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "现在让我从门口直接开过去？",
+   "en": "And now I'm supposed to drive him right past the door?",
+   "t0": 9.433,
+   "t1": 13.1
+  }
+ ]
+}

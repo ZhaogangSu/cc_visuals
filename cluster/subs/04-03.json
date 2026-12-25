@@ -1,0 +1,30 @@
+{
+ "take": "04-03",
+ "seconds": 7.5,
+ "cues": [
+  {
+   "k": "card",
+   "who": "Richie",
+   "name": "Richie Palmeri",
+   "role": "给 Mel 开了多年车的司机",
+   "t0": 0.9,
+   "t1": 4.9
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "你没有熄火。",
+   "en": "You left it running.",
+   "t0": 0.9,
+   "t1": 2.6
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "他会冷的，Paul。",
+   "en": "He was cold, Paul.",
+   "t0": 3.4,
+   "t1": 5.2
+  }
+ ]
+}

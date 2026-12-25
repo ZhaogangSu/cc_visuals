@@ -1,0 +1,70 @@
+{
+ "take": "16-06",
+ "seconds": 25.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "Benny！谢天谢地。",
+   "en": "Benny! Thank God,",
+   "t0": 0.5,
+   "t1": 2.3
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "你们找到他了，太好了。",
+   "en": "You found him. Beautiful.",
+   "t0": 2.633,
+   "t1": 4.767
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "剩下的交给我们，大家都回去干活吧。",
+   "en": "We'll take it from here. Everybody go back to work.",
+   "t0": 5.033,
+   "t1": 7.833
+  },
+  {
+   "k": "line",
+   "who": "Benny",
+   "zh": "先别急。",
+   "en": "Not so fast,",
+   "t0": 8.167,
+   "t1": 9.8
+  },
+  {
+   "k": "line",
+   "who": "Benny",
+   "zh": "这位太太说，他女儿来之前，谁也不许碰他。",
+   "en": "The lady says nobody touches him till his daughter comes.",
+   "t0": 9.967,
+   "t1": 13.4
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "这是我们家族自己的事。你是谁？",
+   "en": "This is family business. Who are you?",
+   "t0": 13.567,
+   "t1": 16.167
+  },
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "你又是谁？",
+   "en": "Who are you?",
+   "t0": 16.367,
+   "t1": 18.0
+  },
+  {
+   "k": "line",
+   "who": "外婆",
+   "zh": "你连顶帽子都没有。",
+   "en": "You don't got no hat.",
+   "t0": 21.367,
+   "t1": 23.3
+  }
+ ]
+}

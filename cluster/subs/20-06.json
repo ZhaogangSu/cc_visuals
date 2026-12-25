@@ -1,0 +1,38 @@
+{
+ "take": "20-06",
+ "seconds": 22.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "上面写的是什么？",
+   "en": "What's it say?",
+   "t0": 0.467,
+   "t1": 2.267
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "长寿。在中国，活过90岁的老人去世，叫作喜丧，也算一件喜事，所以要用红色。",
+   "en": "Longevity. In China, when someone lives past ninety, the funeral is also a celebration. That's why it's red.",
+   "t0": 2.567,
+   "t1": 9.267
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "红色的，他肯定喜欢。",
+   "en": "Red. He's gonna love it.",
+   "t0": 9.7,
+   "t1": 11.7
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "1962年他有过一辆红色的凯迪拉克，谁都没办法把他从那辆车里弄出来。",
+   "en": "He had a red Cadillac in '62. You couldn't get him out of that car.",
+   "t0": 12.9,
+   "t1": 18.7
+  }
+ ]
+}

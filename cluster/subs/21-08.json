@@ -1,0 +1,38 @@
+{
+ "take": "21-08",
+ "seconds": 20.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "他跟我说，他只见过你一面。",
+   "en": "He told me he only met you once.",
+   "t0": 7.133,
+   "t1": 9.8
+  },
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "你们那次聊了些什么？",
+   "en": "What did you two talk about?",
+   "t0": 9.967,
+   "t1": 12.3
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "洋基队。",
+   "en": "The Yankees.",
+   "t0": 12.8,
+   "t1": 14.333
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "基本上都是他在说。",
+   "en": "He did most of the talking.",
+   "t0": 14.633,
+   "t1": 16.967
+  }
+ ]
+}

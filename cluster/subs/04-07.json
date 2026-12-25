@@ -1,0 +1,30 @@
+{
+ "take": "04-07",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "这里有电话吗？",
+   "en": "Is there a telephone here?",
+   "t0": 0.8,
+   "t1": 2.4
+  },
+  {
+   "k": "line",
+   "who": "Richie",
+   "zh": "你要打给谁？",
+   "en": "Who are you gonna call?",
+   "t0": 3.0,
+   "t1": 4.5
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "我的手机，在灵车的杯架里。",
+   "en": "My phone is in the cup holder.",
+   "t0": 5.2,
+   "t1": 8.0
+  }
+ ]
+}

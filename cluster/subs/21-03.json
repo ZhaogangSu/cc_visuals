@@ -1,0 +1,62 @@
+{
+ "take": "21-03",
+ "seconds": 18.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "甲",
+   "zh": "那到底是什么？",
+   "en": "What the hell is that?",
+   "t0": 1.967,
+   "t1": 3.7
+  },
+  {
+   "k": "line",
+   "who": "乙",
+   "zh": "是中国的。",
+   "en": "It's Chinese.",
+   "t0": 3.967,
+   "t1": 5.567
+  },
+  {
+   "k": "line",
+   "who": "甲",
+   "zh": "那是真金吗？",
+   "en": "Is that real gold?",
+   "t0": 5.967,
+   "t1": 7.767
+  },
+  {
+   "k": "line",
+   "who": "甲",
+   "zh": "Mel 改当中国人了？",
+   "en": "Mel went Chinese?",
+   "t0": 8.067,
+   "t1": 9.933
+  },
+  {
+   "k": "line",
+   "who": "墨镜",
+   "zh": "这是在表明立场。跟关税有关系。",
+   "en": "It's a statement. It's about tariffs.",
+   "t0": 9.933,
+   "t1": 12.8
+  },
+  {
+   "k": "line",
+   "who": "88岁老人",
+   "zh": "多少钱？",
+   "en": "How much?",
+   "t0": 12.8,
+   "t1": 14.333
+  },
+  {
+   "k": "line",
+   "who": "Paul",
+   "zh": "你买不到的。要排队。",
+   "en": "You can't get one. There's a waiting list.",
+   "t0": 14.633,
+   "t1": 17.233
+  }
+ ]
+}

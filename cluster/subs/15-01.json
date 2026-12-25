@@ -1,0 +1,14 @@
+{
+ "take": "15-01",
+ "seconds": 11.9,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "他们在后面！",
+   "en": "They're behind us!",
+   "t0": 9.567,
+   "t1": 11.067
+  }
+ ]
+}

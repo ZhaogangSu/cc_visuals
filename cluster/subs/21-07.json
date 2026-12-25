@@ -1,0 +1,14 @@
+{
+ "take": "21-07",
+ "seconds": 9.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "只有他们两个人了。",
+   "en": "Just the two of them.",
+   "t0": 6.467,
+   "t1": 8.667
+  }
+ ]
+}

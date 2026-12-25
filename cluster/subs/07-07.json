@@ -1,0 +1,78 @@
+{
+ "take": "07-07",
+ "seconds": 28.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Sal",
+   "zh": "那个中国老头那边怎么办？",
+   "en": "And the old Chinese guy?",
+   "t0": 0.5,
+   "t1": 2.9
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "那边我有办法。",
+   "en": "I got an idea about that.",
+   "t0": 3.1,
+   "t1": 4.8
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "翁老板吗？",
+   "en": "Mr. Weng?",
+   "t0": 5.8,
+   "t1": 7.1
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "我是 Anthony。这件事我心里特别难受。",
+   "en": "It's Anthony. Listen, I feel sick about this.",
+   "t0": 7.3,
+   "t1": 10.8
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "是谁害了您外甥，我查出来了。",
+   "en": "I found out who hurt your nephew.",
+   "t0": 11.0,
+   "t1": 13.4
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "是我们自己人，",
+   "en": "It's one of ours.",
+   "t0": 13.6,
+   "t1": 15.0
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "给老爷子开车的 Richie。",
+   "en": "Richie, the old man's driver.",
+   "t0": 15.1,
+   "t1": 17.3
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "还有一个谁都不认识的人。您的钱也是他们拿的。",
+   "en": "Him and some guy nobody knows. They took your money, too.",
+   "t0": 19.6,
+   "t1": 23.0
+  },
+  {
+   "k": "line",
+   "who": "Anthony",
+   "zh": "他们开一辆白色的林肯，从纽瓦克回来，走荷兰隧道。",
+   "en": "They're in a white Lincoln, coming back from Newark through the Holland Tunnel.",
+   "t0": 23.2,
+   "t1": 27.1
+  }
+ ]
+}

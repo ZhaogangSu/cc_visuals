@@ -1,0 +1,30 @@
+{
+ "take": "02-03",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "别，别，别。",
+   "en": "No, no, no.",
+   "t0": 1.0,
+   "t1": 2.8
+  },
+  {
+   "k": "line",
+   "who": "Haggerty",
+   "zh": "孩子，你往后面看一眼。",
+   "en": "Kid, look in the back.",
+   "t0": 4.0,
+   "t1": 7.4
+  },
+  {
+   "k": "line",
+   "who": "Priya",
+   "zh": "他往哪边拐的？",
+   "en": "Which way did he turn?",
+   "t0": 13.4,
+   "t1": 15.4
+  }
+ ]
+}

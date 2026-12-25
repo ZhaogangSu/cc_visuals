@@ -1,0 +1,22 @@
+{
+ "take": "18-05",
+ "seconds": 14.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "这件事跟孩子没有关系。",
+   "en": "The boy has nothing to do with this.",
+   "t0": 8.5,
+   "t1": 11.0
+  },
+  {
+   "k": "line",
+   "who": "他",
+   "zh": "他只是偷了一辆车。",
+   "en": "He stole a car.",
+   "t0": 11.3,
+   "t1": 13.5
+  }
+ ]
+}

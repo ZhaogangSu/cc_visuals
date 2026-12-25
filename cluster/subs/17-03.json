@@ -1,0 +1,14 @@
+{
+ "take": "17-03",
+ "seconds": 15.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Rosalie",
+   "zh": "爸爸，对不起，打扰你一下。",
+   "en": "Papa, excuse me one minute.",
+   "t0": 11.2,
+   "t1": 13.42
+  }
+ ]
+}
