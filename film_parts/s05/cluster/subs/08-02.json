@@ -1,0 +1,22 @@
+{
+ "take": "08-02",
+ "seconds": 16.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "Mel 先生，您结过婚的吧？",
+   "en": "You was married, right, Mr. Mel?",
+   "t0": 1.0,
+   "t1": 3.0
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "美甲店的 Yadira，我一直不敢开口。您第一次是怎么说的？",
+   "en": "There's Yadira, at the nail salon. I can't even say hi. How'd you talk to yours, the first time?",
+   "t0": 3.3,
+   "t1": 7.4
+  }
+ ]
+}

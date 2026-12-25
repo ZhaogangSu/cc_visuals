@@ -1,0 +1,30 @@
+{
+ "take": "09-06",
+ "seconds": 8.5,
+ "cues": [
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "你刚才是不是在76街停了红灯？",
+   "en": "Did you just stop at a red light at Seventy-sixth?",
+   "t0": 0.5,
+   "t1": 3.2
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "……你怎么知道？",
+   "en": "…How'd you know that?",
+   "t0": 4.2,
+   "t1": 5.7
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "你开车很规矩。",
+   "en": "You're a good driver.",
+   "t0": 6.3,
+   "t1": 7.9
+  }
+ ]
+}

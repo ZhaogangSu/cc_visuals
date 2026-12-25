@@ -1,0 +1,22 @@
+{
+ "take": "09-04",
+ "seconds": 18.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "什么都别打开。这部手机也不要关机。",
+   "en": "Don't open anything. Don't turn off this phone.",
+   "t0": 0.8,
+   "t1": 4.1
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "我在麦迪逊大道上，刚过72街。",
+   "en": "I'm on Madison. Seventy-second Street.",
+   "t0": 5.0,
+   "t1": 7.8
+  }
+ ]
+}

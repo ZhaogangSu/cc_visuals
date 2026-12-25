@@ -1,0 +1,30 @@
+{
+ "take": "09-03",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "死人是不会接到电话的，对吧？",
+   "en": "Dead people don't get phone calls, right?",
+   "t0": 0.8,
+   "t1": 3.8
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "棺材里有一部手机在响。",
+   "en": "There's a phone ringing. In the box.",
+   "t0": 5.2,
+   "t1": 7.7
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "老是放同一首歌，我觉得是中文歌。",
+   "en": "It keeps playing this song. I think it's Chinese.",
+   "t0": 8.4,
+   "t1": 11.5
+  }
+ ]
+}

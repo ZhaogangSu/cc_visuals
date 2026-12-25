@@ -1,0 +1,30 @@
+{
+ "take": "09-01",
+ "seconds": 12.0,
+ "cues": [
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "你叫什么名字？",
+   "en": "What's your name?",
+   "t0": 2.2,
+   "t1": 4.0
+  },
+  {
+   "k": "line",
+   "who": "Wilson",
+   "zh": "……Wilson。",
+   "en": "…Wilson.",
+   "t0": 5.2,
+   "t1": 6.6
+  },
+  {
+   "k": "line",
+   "who": "小雨",
+   "zh": "我们谁都没有生你的气。",
+   "en": "Nobody's mad at you.",
+   "t0": 8.4,
+   "t1": 10.6
+  }
+ ]
+}

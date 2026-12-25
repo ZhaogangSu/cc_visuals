@@ -1,0 +1,17 @@
+{
+ "cabin": {
+  "hero": "cabin",
+  "sha": "3d9188c60f1cae81b78914a75910043bbf625379",
+  "lod": false
+ },
+ "casket": {
+  "hero": "casket",
+  "sha": "2892b7e6bcc468ea3c48e2d1575bafc885a571cb",
+  "lod": false
+ },
+ "roses": {
+  "hero": "roses",
+  "sha": "a6f581db3bb89cff249975c0466c3efea815f801",
+  "lod": false
+ }
+}
