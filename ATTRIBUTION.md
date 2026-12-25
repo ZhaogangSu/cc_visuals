@@ -4109,3 +4109,266 @@
 - 面包车（素材库/停车.blend 里的 CAR_D）：“Old Chevy van - Low poly model”，作者 DanielZhabotinsky，https://sketchfab.com/3d-models/09d718c9cf72401b8534d265a06a803f ，CC-BY 4.0（经 Objaverse）。第二版起不再用，换成 s03 自己建的全顺（origin/claude/film-s03，脚本 exterior.py）。
 - 风夹小雪 后院窗外 | Berlin Bürknerstr., backyard window - strong wind, light snow | udo noll | CC BY 3.0 | https://archive.org/details/aporee_2104_24159 | fx_04/a2104.flac |
 - 高架 M 线列车开过 | 19-34 Madison St, Flushing, NY 11385, USA -  M Train elevated station on Forest Ave | Carlo Patrao | CC BY 3.0 | https://archive.org/details/aporee_55894_63867 | fx_04/a55894.flac |
+- # 车载对讲机（radio.blend）用的贴图，全部来自 ambientCG（https://ambientcg.com，CC0 1.0），2K，只取 Opacity 一张做蒙版
+- asphalt_01（2K）https://polyhaven.com/a/asphalt_01 CC0 → tar_n.jpg（补过的沥青）
+- asphalt_02（4K）https://polyhaven.com/a/asphalt_02 CC0 → road_tex/asph_c.jpg、asph_n.jpg（法线XY＋高度压进一张）
+- snow_02（2K）https://polyhaven.com/a/snow_02 CC0 → snow_n.jpg（干净雪和雪堆顶；和全片共用的“墓园雪”同一套扫描：snow_02＋snow_03）
+- snow_03（2K）https://polyhaven.com/a/snow_03 CC0 → slush_c.jpg、slush_n.jpg（雪泥、碎雪；去了绿）
+- snow_floor（2K）https://polyhaven.com/a/snow_floor CC0 → crust_c.jpg、crust_n.jpg（踩实的旧雪）
+- | Fingerprints002 | https://ambientcg.com/view?id=Fingerprints002 | CC0 | 手油 |
+- | Fingerprints006 | https://ambientcg.com/view?id=Fingerprints006 | CC0 | 指印 |
+- | Scratches003 | https://ambientcg.com/view?id=Scratches003 | CC0 | 乱划痕 |
+- | Scratches005 | https://ambientcg.com/view?id=Scratches005 | CC0 | 细擦痕 |
+- | SurfaceImperfections013 | https://ambientcg.com/view?id=SurfaceImperfections013 | CC0 | 毛絮、灰粒 |
+- | SurfaceImperfections015 | https://ambientcg.com/view?id=SurfaceImperfections015 | CC0 | 积灰 |
+- | trashbag、fire_hydrant、cardboard_box_01、metal_trash_can、water_manhole_cover、plastic_crate_01、plastic_crate_02、exterior_aircon_unit、wooden_crate_02 | https://polyhaven.com/models | CC0 | street.blend，street_details() |
+- |air/helicopter_police_01.flac|helicopter.L.wav|nhaudio|https://freesound.org/s/346372/|CC BY 3.0|警用直升机，远|
+- |air/jet_flyover_night_01.flac|Jet Plane_Fly Over_Night_Ext.wav|Cell31_Sound_Productions|https://freesound.org/s/275042/|CC BY 3.0|夜航飞机|
+- |cafe/cup_set_down_01.flac|Cup set Down|aldenroth2|https://freesound.org/s/272022/|CC0 1.0|杯子在台面上磕|
+- |camera/shutter_02.flac|Nikon D800 Shutter 1_125 Sec with Lens.mp3|spy15|https://freesound.org/s/270878/|CC0 1.0|车里相机快门|
+- |car_door/car_door_open_close_03.flac|Car Door Opening and Closing|agnelowayne|https://freesound.org/s/170575/|CC0 1.0|驾驶座车门开|
+- |car_door/car_door_open_heavy_01.flac|Car_Door-Open_bulky.aif|nmscher|https://freesound.org/s/86229/|CC0 1.0|林肯门锁弹开|
+- |car_door/car_door_open_shut_01.flac|Car door open shut.wav|arightwizard|https://freesound.org/s/260861/|CC0 1.0|车门慢慢拉开，铰链|
+- |car_door/pickup_door_shed_01.flac|Open & Close Car Door in Large Shed.wav|theneedle.tv|https://freesound.org/s/379916/|CC0 1.0|Richie坐上去，车厢一沉|
+- |car_door/van_side_door_close_01.flac|Shutting van sliding door.wav|cameronmusic|https://freesound.org/s/138398/|CC BY 3.0|滑门的锁舌落进去|
+- |car_door/van_side_door_close_02.flac|Van sliding door close|MrAuralization|https://freesound.org/s/269516/|CC BY 3.0|滑门轻轻合上|
+- |car_door/van_side_door_dodge_01.flac|Dodge Caravan sliding door.wav|CGEffex|https://freesound.org/s/100771/|CC BY 3.0|滑门慢慢拉上，滚轮|
+- |car_door/van_side_door_open_01.flac|sliding_door_opening.wav|bigwinky|https://freesound.org/s/398460/|CC0 1.0|菜车甲滑门开|
+- |car_door/van_side_door_open_02.flac|Van sliding door open|MrAuralization|https://freesound.org/s/269520/|CC BY 3.0|菜车乙滑门开|
+- |car_int/brake_suspension_inside_01.flac|peugot 206 car interior accelerating and breaking suddenly suspension and tire squeek bumping objects inside vehicle|jorickhoofd|https://freesound.org/s/176641/|CC BY 3.0|面包车踩死、林肯车身一轻|
+- |car_int/buckle_tighten_01.flac|000106_0194S4_airplane tighten seatbelt.wav|ddaedalus|https://freesound.org/s/418199/|CC0 1.0|身子往前一冲，安全带绷住|
+- |car_int/driving_inside_01.flac|Chevrolet_Lacetti_1.4_driving_161018_0281.wav|AlexanderChe|https://freesound.org/s/362938/|CC0 1.0|面包车里行驶的底|
+- |car_int/driving_inside_03.flac|Driving.WAV|gabirel|https://freesound.org/s/369245/|CC0 1.0|面包车胎噪|
+- |car_int/handbrake_03.flac|Handbrake.wav|ninebilly|https://freesound.org/s/173007/|CC0 1.0|雨刷落位一嗒|
+- |car_int/heater_fan_01.flac|Car Air Vent.wav|RutgerMuller|https://freesound.org/s/50901/|CC0 1.0|面包车怠速（刹住以后）|
+- |car_int/power_window_01.flac|Car Keys Electrical Window Opening Switches.wav|RutgerMuller|https://freesound.org/s/50899/|CC0 1.0|雨刷电机|
+- |car_int/squeaky_ride_01.flac|G13-38-Squeaky Car Loop|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13-38-Squeaky%20Car%20Loop.wav|CC0 1.0|车身吱呀|
+- |car_int/start_gearshift_01.flac|Car_Starting_GearShift.wav|kmyers1316|https://freesound.org/s/344574/|CC0 1.0|菜车乙换挡一顿|
+- |car_int/wiper_inside_02.flac|Car Windshield Wipers|weaveofk|https://freesound.org/s/349188/|CC0 1.0|雨刷，车里听|
+- |chain/chainlink_fence_01.flac|Fence Rattle 2 Rear.wav|Starvolt|https://freesound.org/s/189223/|CC0 1.0|天线在风里嗡|
+- |chain/necklace_chain_01.flac|Rattling_chain_necklace_01.wav|_Stregone_|https://freesound.org/s/431156/|CC0 1.0|珠链挂件乱晃|
+- |chair/chair_lean_squeak_01.flac|Squeaking Chair.wav|theshuggie|https://freesound.org/s/371023/|CC0 1.0|Haggerty座椅弹簧|
+- |city/distant_city_long_01.flac|R20-05-Distant Traffic in City|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Ambience_2/R20-05-Distant%20Traffic%20in%20City.wav|CC0 1.0|城市很远的车流|
+- |city/distant_rumble_long_01.flac|AMBTraf_Distant traffic rumble_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_AMBIENCE/TRAFFIC/AMBTraf_Distant%20traffic%20rumble_CS_USC.wav|CC0 1.0|城市低隆|
+- |city/distant_traffic_01.flac|R19-52-Distant Urban Traffic|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Ambience_2/R19-52-Distant%20Urban%20Traffic.wav|CC0 1.0|远处车流|
+- |city/highway_far_01.flac|Highway_in_the_distance.WAV|ivolipa|https://freesound.org/s/337635/|CC0 1.0|远处公路|
+- |city/manhattan_night_wide_01.flac|120307_ManhattanWide01.wav|blaukreuz|https://freesound.org/s/212146/|CC0 1.0|曼哈顿夜里远景|
+- |city/night_cars_01.flac|City_Ambience_Cars_Night.wav|kmyers1316|https://freesound.org/s/344573/|CC0 1.0|夜里零星的车，隔几条街|
+- |city/nyc_bus_idle_01.flac|NYC_bus_idle.wav|gezortenplotz|https://freesound.org/s/44791/|CC BY 3.0|菜车甲柴油怠速|
+- |city/street_far_siren_01.flac|city_street_distant_siren.wav|Tgruber|https://freesound.org/s/93110/|CC0 1.0|很远的警笛和街道|
+- |city/traffic_ambience_01.flac|traffic ambience.wav|pawsound|https://freesound.org/s/154858/|CC0 1.0|车流底（升上去以后）|
+- |cloth/coat_on_off_01.flac|R18-05-Put On and Take Off Coat|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Foley_Props_2/R18-05-Put%20On%20and%20Take%20Off%20Coat.wav|CC0 1.0|手伸过台面，袖子、手指捻着厚呢料|
+- |cloth/flap_foley_01.flac|Flapping Foley|bbrocer|https://freesound.org/s/381954/|CC0 1.0|一面旗子在风里|
+- |cloth/heavy_clothes_move_01.flac|R18-13-Heavy Clothing Movement in Room|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Foley_Props_2/R18-13-Heavy%20Clothing%20Movement%20in%20Room.wav|CC0 1.0|Haggerty的外套、几个人的衣料声、大衣跟着步子|
+- |cloth/keys_in_pocket_01.flac|keys_in_the_pocket.wav|LouMarchais|https://freesound.org/s/410862/|CC0 1.0|手机从口袋里拿出来|
+- |cloth/leather_jacket_on_off_01.flac|Putting coat on and off with zippers.wav|ryanconway|https://freesound.org/s/260743/|CC BY 3.0|Haggerty松开外套领子|
+- |cloth/leather_rub_01.flac|Leather.wav|romulofs|https://freesound.org/s/127555/|CC0 1.0|袖子擦玻璃，布|
+- |cloth/leather_squeak_01.flac|Effect-LeatherSqueak-003.wav|D W|https://freesound.org/s/145032/|CC BY 3.0|打方向，手套搓方向盘|
+- |cloth/leather_squeak_02.flac|Effect-LeatherSqueak-004.wav|D W|https://freesound.org/s/145031/|CC BY 3.0|皮手套攥紧|
+- |cloth/leather_squeak_03.flac|Effect-LeatherSqueak-001.wav|D W|https://freesound.org/s/145034/|CC BY 3.0|打回方向、车座皮子松开|
+- |cloth/pocket_rummage_01.flac|Rummaging through Pockets.wav|Fugeni|https://freesound.org/s/416286/|CC0 1.0|大衣扣子，一颗一颗|
+- |cloth/shake_heavy_cloth_02.flac|R26-10-Shaking Heavy Cloth|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Foley_Props_3/R26-10-Shaking%20Heavy%20Cloth.wav|CC0 1.0|白床单一角掀动|
+- |cloth/shake_heavy_cloth_03.flac|R26-10-Shaking Heavy Cloth|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Foley_Props_3/R26-10-Shaking%20Heavy%20Cloth.wav|CC0 1.0|另一只袖子擦玻璃、他把衣襟拽平|
+- |cloth/shake_heavy_cloth_04.flac|R26-10-Shaking Heavy Cloth|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Foley_Props_3/R26-10-Shaking%20Heavy%20Cloth.wav|CC0 1.0|大衣下摆落下来|
+- |cloth/winter_coat_zip_rustle_01.flac|jacket zipping and rustling|Ownederd|https://freesound.org/s/208689/|CC0 1.0|Priya裹紧羽绒服、Priya的羽绒服|
+- |crash/box_drop_01.flac|Dropping A Box.wav|18hiltc|https://freesound.org/s/213876/|CC BY 3.0|菜车轻轻顶了林肯一下|
+- |crash/metal_clang_01.flac|Clang metallic 2.wav|Adam_N|https://freesound.org/s/164561/|CC0 1.0|屋顶水箱铁箍受冷一响|
+- |crash/metal_clang_02.flac|Clang metallic 1.wav|Adam_N|https://freesound.org/s/164562/|CC0 1.0|跳下来，踏板一响|
+- |crash/metal_tap_01.flac|Metal Object Soft Hits.aif|RutgerMuller|https://freesound.org/s/104364/|CC0 1.0|梯子在车顶轻碰|
+- |crash/spark_buzz_01.flac|G32-08-Buzzing Sparks|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_32_Electricity/G32-08-Buzzing%20Sparks.wav|CC0 1.0|霓虹接触不良的滋|
+- |crowd/cheer_far_01.flac|Large_crowd_far_away_stereo.wav|eguobyte|https://freesound.org/s/360702/|CC0 1.0|时代广场的人声浪，很远|
+- |crowd/murmur_large_01.flac|Indoor adult murmur, large group.wav|SpliceSound|https://freesound.org/s/260123/|CC0 1.0|时代广场的嗡嗡|
+- |dock/bag_rustle_01.flac|Rustling Bag|Sethroph|https://freesound.org/s/334208/|CC0 1.0|手机放进塑料袋|
+- |dock/cardboard_box_fall_01.flac|CardboardBoxes_03.wav|JoeNovice|https://freesound.org/s/215473/|CC0 1.0|车厢里货箱挪了一下|
+- |dock/cardboard_box_handle_01.flac|Cardboard Box with Tape|Sethroph|https://freesound.org/s/334214/|CC0 1.0|价签的硬纸板刮地、纸杯滚一圈|
+- |dock/cardboard_box_toss_01.flac|CardboardBoxes_05.wav|JoeNovice|https://freesound.org/s/215476/|CC0 1.0|纸杯倒下|
+- |dock/metal_rustle_clank_01.flac|metal_rustle_clank.wav|vibe_crc|https://freesound.org/s/59318/|CC0 1.0|后厢铁架子一起哐、后厢架子跟着震|
+- |dock/plastic_bag_01.flac|Plastic bag crinkle; medium distant.wav|TylerAM|https://freesound.org/s/389667/|CC0 1.0|地上的塑料袋被风卷走|
+- |dock/tape_scotch_01.flac|Scotch Tape.wav|Mrthenoronha|https://freesound.org/s/369915/|CC0 1.0|卷线轻轻晃|
+- |dock/tape_unroll_02.flac|duct tape unroll 6|AlaskaRobotics|https://freesound.org/s/245199/|CC0 1.0|卷线拉长|
+- |door/fire_door_latch_01.flac|door_latch_open.wav|beerbelly38|https://freesound.org/s/197306/|CC BY 3.0|驾驶座车门把手|
+- |door/garage_metal_hinge_01.flac|Parking Garage - Metal Door - Hinge Squeak|HazMattt|https://freesound.org/s/187281/|CC BY 3.0|卷帘门被风吹得哐啷|
+- |door/garage_old_open_01.flac|Opening Old Garage Door|deleted_user_7146007|https://freesound.org/s/383828/|CC0 1.0|卷帘门底缝蹭地|
+- |door/metal_spring_creak_01.flac|Spring Loaded Metal Door Creak Open Close 02|leonelmail|https://freesound.org/s/429130/|CC0 1.0|车门铰链到头的吱|
+- |door/metal_stuck_squeak_01.flac|20061030.metal.door.close.ms.flac|dobroide|https://freesound.org/s/24644/|CC BY 3.0|钢板弹簧吱|
+- |engine/big_engine_idle_01.flac|G13-18-Big Engine Idle|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13-18-Big%20Engine%20Idle.wav|CC0 1.0|林肯的V8怠速|
+- |engine/diesel_inside_start_idle_01.flac|car_inside_start_idle_diesel_engine.wav|Loffy|https://freesound.org/s/89948/|CC BY 3.0|菜车甲柴油怠速（三）|
+- |engine/diesel_rev_01.flac|Volkswagen Golf II 1.6 Diesel Exterior Engine Multiple Gas Pressing Mono.wav|Soundholder|https://freesound.org/s/425860/|CC BY 3.0|菜车甲给油|
+- |engine/diesel_start_throttle_01.flac|DieselCarThrottles.wav|phenoxy|https://freesound.org/s/195455/|CC BY 3.0|菜车乙倒一点|
+- |engine/idle_01.flac|S010_Engine_Idle_Mono.wav|Pól|https://freesound.org/s/385929/|CC0 1.0|排队的车怠速|
+- |engine/idle_tick_01.flac|engine_idle_loop_1.wav|RichieMcMullen|https://freesound.org/s/386793/|CC0 1.0|面包车怠速，嗒嗒的|
+- |engine/idle_tick_02.flac|engine_idle_loop_2.wav|RichieMcMullen|https://freesound.org/s/386792/|CC0 1.0|菜车乙怠速|
+- |engine/start_idle_off_bmw_01.flac|BMW 114i E87 Engine Start Idle Off.wav|Soundholder|https://freesound.org/s/425493/|CC BY 3.0|菜车乙怠速（二）|
+- |engine/start_leave_ice_01.flac|Henkilöauto, lähtö jäällä, renkaat sutivat / A car pulling away on snowy, frosty road, studded tyres skidding, Saab 9000 turbo, a 1993 model|YleArkisto|https://freesound.org/s/254508/|CC BY 3.0|菜车甲在冰雪上起步|
+- |engine/v8_galaxie_idle_01.flac|68 Galaxie tailpipe idle.wav|acousticmirror|https://freesound.org/s/49643/|CC BY 3.0|林肯排气管|
+- |engine/v8_idle_out_01.flac|G13-15-V8 Engine Idle Out|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13-15-V8%20Engine%20Idle%20Out.wav|CC0 1.0|林肯跟着走|
+- |engine/v8_mustang_idle_off_01.flac|Ford Mustang Engine (1985).wav|lmbubec|https://freesound.org/s/119449/|CC0 1.0|菜车乙怠速（三）|
+- |fs109197.flac|Car seats - squeak.wav|Gutek|https://freesound.org/s/109197/|CC0 1.0|Priya往前倾，弹簧响、座椅旧织物|3.35–4.8；5.5–6.9|
+- |fs109826.flac|TubeSqueak04_NTG3.wav|uwesoundboiz|https://freesound.org/s/109826/|CC0 1.0|卷线一圈圈弹开|0.02–0.57|
+- |fs154757.flac|Car Seat Movement.wav|jpkweli|https://freesound.org/s/154757/|CC0 1.0|Priya在座位上挪|0.9–3.4|
+- |fs166963.flac|Small_Slap_001.wav|jamesabels|https://freesound.org/s/166963/|CC0 1.0|手拍在仪表台上（第三下，轻）|0–0.2|
+- |fs206007.flac|sw_MalibuOverheadLightSwitch.wav|jppi_Stu|https://freesound.org/s/206007/|CC BY 3.0|大灯开关咔、仪表灯旋钮、松开讲话键|0.5–0.95；5.42–6.2；2.12–2.5|
+- |fs209017.flac|Robotics|OwlStorm|https://freesound.org/s/209017/|CC BY 3.0|车里相机对焦|4.7–5.6；11.6–12.5|
+- |fs257050.flac|Door handle spring|Jagadamba|https://freesound.org/s/257050/|CC BY 3.0|挂钩弹簧回去|1.42–2.3|
+- |fs263925.flac|Ice 4  - Slow|JarredGibb|https://freesound.org/s/263925/|CC0 1.0|车轮压过冻硬的雪|0.9–5.4|
+- |fs333564.flac|inhale |Sillyslimeball|https://freesound.org/s/333564/|CC0 1.0|Priya的哈气|见 tracks.json|
+- |fs386425.flac|Water + glass bottle, sloshing 3|giddster|https://freesound.org/s/386425/|CC0 1.0|咖啡在杯里晃|0.3–2.3；4.4–6.4|
+- |fs386434.flac|Water + plastic bottle, sloshing 1|giddster|https://freesound.org/s/386434/|CC0 1.0|空杯里咖啡底子晃|2.7–4.3|
+- |fs386528.flac|breathing_shallow.wav|GlennM|https://freesound.org/s/386528/|CC BY 3.0|Priya的哈气|见 tracks.json|
+- |fs387749.flac|Slap 8|Jagadamba|https://freesound.org/s/387749/|CC BY 3.0|手掌皮肉那一声|0.6–0.95|
+- |fs388014.flac|bucket sloshing.mp3|supersplat1|https://freesound.org/s/388014/|CC0 1.0|塑料桶倒了|4.0–4.9|
+- |fs389657.flac|Crinkling styrofoam; close.wav|TylerAM|https://freesound.org/s/389657/|CC0 1.0|纸杯往前滑|0.25–1.0|
+- |fs394732.flac|inhale|inseedee|https://freesound.org/s/394732/|CC0 1.0|他呼出一口气（近听）|见 tracks.json|
+- |fs395357.flac|Hand 1|ihitokage|https://freesound.org/s/395357/|CC0 1.0|手拍在仪表台上（再一下，更重）|0.06–0.6|
+- |fs396891.flac|Inhaling something|pugaeme|https://freesound.org/s/396891/|CC BY 3.0|Priya的哈气|见 tracks.json|
+- |fs398944.flac|151920_carroll27_exhale_mono.aif|carroll27|https://freesound.org/s/398944/|CC0 1.0|Priya的哈气|见 tracks.json|
+- |fs403451.flac|Respi_calma.wav|anez|https://freesound.org/s/403451/|CC BY 3.0|Haggerty的哈气、他呼出一口气（近听）|见 tracks.json|
+- |fs405754.flac|sizzle3-water-into-hot-pan.wav|davidh4976|https://freesound.org/s/405754/|CC0 1.0|鸭油滴在热盘上|0–5.1|
+- |fs409743.flac|29. Respiración agitada.wav|las98|https://freesound.org/s/409743/|CC0 1.0|Haggerty的哈气|见 tracks.json|
+- |fs409747.flac|31. Respiración 3.wav|las98|https://freesound.org/s/409747/|CC0 1.0|Haggerty的哈气|见 tracks.json|
+- |fs411663.flac|Breathing in through nose|eyenorth|https://freesound.org/s/411663/|CC BY 3.0|Priya的哈气|见 tracks.json|
+- |fs425520.flac|camera canon 5d mk2 shutter 1 to 1000s mono.wav|Soundholder|https://freesound.org/s/425520/|CC BY 3.0|车里相机快门|见 tracks.json|
+- |fs430675.flac|46. Exhalaciones.wav|juanj105|https://freesound.org/s/430675/|CC0 1.0|Priya的哈气|见 tracks.json|
+- |fs431840.flac|Car navigation button #2|Audy_Leonard|https://freesound.org/s/431840/|CC0 1.0|价签翻过来拍一下、纸杯磕在风挡根上、圆珠笔滚了半圈、按下讲话键|0.3–0.75；1.74–2.2；3.05–3.7；4.32–4.75|
+- |fs434333.flac|Rattling drawer box|draftcraft|https://freesound.org/s/434333/|CC0 1.0|出租车小石子打底盘、杂物架上的小零件叮当|1.0–3.2；12.2–21.4|
+- |fs50697.flac|Car Door Handle.wav|RutgerMuller|https://freesound.org/s/50697/|CC0 1.0|车门把手|0–0.42|
+- |fs50903.flac|car windshield wipers seamless loop 2 slow squeaky.wav|RutgerMuller|https://freesound.org/s/50903/|CC0 1.0|雨刷刮过去，结了冰碴、雨刷刮回来|1.25–1.75；2.9–3.45|
+- |fs50904.flac|car windshield wipers seamless loop 3 slowest squeakier.wav|RutgerMuller|https://freesound.org/s/50904/|CC0 1.0|雨刷干刮的一声|0.45–1.05；3.55–4.35|
+- |fs68941.flac|bagsqueakL2.wav|aboe|https://freesound.org/s/68941/|CC BY 3.0|玻璃被擦得吱|0.05–1.05|
+- |horn/car_horn_annoyed_01.flac|auto horn honk annoyed echo Gaza 2016.wav|kyles|https://freesound.org/s/406165/|CC0 1.0|更远一声喇叭|
+- |horn/car_horn_far_01.flac|car horn 20.3.11.wav|toiletrolltube|https://freesound.org/s/179858/|CC0 1.0|远处一声喇叭|
+- |hum/aircon_hum_01.flac|a:c.wav|adeluc4|https://freesound.org/s/125344/|CC0 1.0|后厢录音设备（三）|
+- |hum/aircon_idle_01.flac|Air conditioner; idling_1-2.aif|domrodrig|https://freesound.org/s/119067/|CC0 1.0|后厢设备的小风扇|
+- |hum/aircon_low_01.flac|Ambience, air conditioning unit.aif|carroll27|https://freesound.org/s/151845/|CC0 1.0|后厢录音设备|
+- |hum/alley_aircon_night_01.flac|alley way at night.aif|Walter_Odington|https://freesound.org/s/18619/|CC0 1.0|后巷空调外机|
+- |hum/bathroom_fan_01.flac|Humming of a fan|edhutschek|https://freesound.org/s/219247/|CC0 1.0|屏幕的细嗡|
+- |hum/bathroom_vent_01.flac|bathroom vent at work 8|ChrisReierson|https://freesound.org/s/384025/|CC BY 3.0|面包车里的静（三）|
+- |hum/boiler_electric_01.flac|ElectricBoiler.wav|Evil-Dog|https://freesound.org/s/265335/|CC BY 3.0|屋顶烟囱冒汽|
+- |hum/electric_buzz_01.flac|G32-17-Electrical Buzz|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_32_Electricity/G32-17-Electrical%20Buzz.wav|CC0 1.0|厢灯的嗡|
+- |hum/electric_buzz_long_01.flac|G32-02-Electrical Buzzing|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_32_Electricity/G32-02-Electrical%20Buzzing.wav|CC0 1.0|霓虹灯管的嗡|
+- |hum/fan_corridor_01.flac|AMBPrisn_Interior prison background; mostly fan noise_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_AMBIENCE/PRISON/AMBPrisn_Interior%20prison%20background%3B%20mostly%20fan%20noise_CS_USC.wav|CC0 1.0|面包车里的静（二）|
+- |hum/freezer_hum_01.flac|Freezer hum.wav|NHumphrey|https://freesound.org/s/200978/|CC0 1.0|烧腊店里的冰柜|
+- |hum/fridge_hum_inside_01.flac|Refridgerator hum.wav|NHumphrey|https://freesound.org/s/200979/|CC0 1.0|后厢录音设备（二）|
+- |hum/furnace_ignite_01.flac|Gas furnace - Relaxed ignition |ldezem|https://freesound.org/s/386162/|CC0 1.0|那栋楼里的锅炉|
+- |hum/microwave_far_01.flac|Microwave; medium distant.wav|TylerAM|https://freesound.org/s/389664/|CC0 1.0|烤鸭转架的小马达|
+- |hum/radiator_tap_01.flac|Metal Radiator Tapped.aif|RutgerMuller|https://freesound.org/s/104370/|CC0 1.0|那扇窗里的暖气片叮一声|
+- |hum/radiator_ting_01.flac|Knife Hitting Radiator 4.wav|riddzy|https://freesound.org/s/234609/|CC BY 3.0|静下来，发动机散热的一嗒|
+- |hum/radiator_ting_02.flac|Knife Hitting Radiator 3.wav|riddzy|https://freesound.org/s/234606/|CC BY 3.0|大灯灯丝冷下来，叮|
+- |hum/room_tone_01.flac|R10-03-Noisy Room Tone|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Ambience_2/R10-03-Noisy%20Room%20Tone.wav|CC0 1.0|面包车里的静|
+- |hum/steam_hiss_01.flac|WATRStm_Steam or air hissing_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_WATER/STEAM/WATRStm_Steam%20or%20air%20hissing_CS_USC.wav|CC0 1.0|静噪打开，嘶一声、对讲机的底噪、对讲机的底噪（二）、静噪尾巴、对讲机的底噪（三）|
+- |hum/transformer_sizzle_01.flac|electrified crickets|aerror|https://freesound.org/s/362443/|CC0 1.0|变压器滋滋|
+- |hum/vent_fan_noisy_01.flac|noisy ventilation fan.WAV|thedapperdan|https://freesound.org/s/118767/|CC0 1.0|烧腊店抽油烟机|
+- |hum/vent_shutdown_01.flac|Ventilation shut down.wav|jokallset|https://freesound.org/s/395881/|CC0 1.0|门开后车里漏出来的暖风|
+- |human/blow_candle_01.flac|Blowing Out Candle_softer.wav|tlcolbe|https://freesound.org/s/406646/|CC0 1.0|Priya屏住以后呼出来|
+- |human/breathing_after_run_01.flac|breathing|dragdark|https://freesound.org/s/202271/|CC0 1.0|Haggerty的哈气|
+- |human/breathing_heavy_01.flac|heavy_breathing_1.wav|ShaneF91|https://freesound.org/s/386573/|CC0 1.0|Priya的哈气|
+- |human/gulps_01.flac|clean wet gulps.wav|Wizage|https://freesound.org/s/418853/|CC0 1.0|Haggerty咽了一下|
+- |human/sigh_02.flac|Sigh #2.MP3|SoundsForHim|https://freesound.org/s/399641/|CC0 1.0|Haggerty的哈气|
+- |human/sigh_04.flac|Sighing.wav|1475061|https://freesound.org/s/411068/|CC0 1.0|Haggerty的哈气|
+- |keys/keys_handle_01.flac|found keys 2.wav|apinasaundi|https://freesound.org/s/405698/|CC0 1.0|香片在风挡上磕两下|
+- |kitchen/cutlery_01.flac|Cutlery-003.wav|kretopi|https://freesound.org/s/406428/|CC0 1.0|铁架上钩子轻碰|
+- |kitchen/cutlery_02.flac|Cutlery-004.wav|kretopi|https://freesound.org/s/406427/|CC0 1.0|铁架上钩子轻碰|
+- |kitchen/cutlery_03.flac|Cutlery-002.wav|kretopi|https://freesound.org/s/406429/|CC0 1.0|挂件碰风挡|
+- |kitchen/fork_down_01.flac|put_down_a_fork.wav|14FPanskaKremenakova_Marie|https://freesound.org/s/418520/|CC0 1.0|挂件碰风挡|
+- |lock/key_pull_out_01.flac|Key gets pulled out of a metal lock|crazymonke9|https://freesound.org/s/423823/|CC BY 3.0|林肯踩下刹车，轻轻一声|
+- |lock/metal_locker_01.flac|metal_locker.wav|Peacewaves|https://freesound.org/s/317334/|CC BY 3.0|挂锁碰铁皮|
+- |low/muffled_rumble_long_01.flac|G43-09-Low Muffled Rumble|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_43_Seismic_Effects/G43-09-Low%20Muffled%20Rumble.wav|CC0 1.0|闷低的城市隆隆|
+- |low/thud_big_01.flac|big thud.wav|Reitanna|https://freesound.org/s/332661/|CC0 1.0|手拍在仪表台上|
+- |low/thud_big_02.flac|big thud2.wav|Reitanna|https://freesound.org/s/332668/|CC0 1.0|保险杠轻轻一顶|
+- |low/thump_01.flac|Thump_003.wav|Brokenphono|https://freesound.org/s/344152/|CC0 1.0|面包车减震往下一坐|
+- |low/thump_02.flac|Thump_001.wav|Brokenphono|https://freesound.org/s/344149/|CC0 1.0|车停住弹回来|
+- |low/thump_03.flac|Thump_005.wav|Brokenphono|https://freesound.org/s/344150/|CC0 1.0|林肯车身晃一下|
+- |low/thunder_rumble_01.flac|Low Rumble.wav|CGEffex|https://freesound.org/s/127976/|CC BY 3.0|Richie撑着车门|
+- |low/thunder_tail_01.flac|thunder rumble 1.wav|FenrirFangs|https://freesound.org/s/234736/|CC0 1.0|林肯减震松开、他坐上去，车身再一沉|
+- |office/laptop_close_01.flac|Notebook close|Kukensius|https://freesound.org/s/320456/|CC0 1.0|塑料仪表台吱|
+- |paper/crumple_01.flac|Crumpling Paper|Maxyspb|https://freesound.org/s/424606/|CC0 1.0|三明治油纸|
+- |paper/pen_line_01.flac|Underlining Stroke on Paper|zembacraftworks|https://freesound.org/s/428338/|CC0 1.0|圆珠笔跳起来|
+- |paper/scissors_01.flac|Cutting paper with scissors.MP3|SoundsForHim|https://freesound.org/s/412862/|CC0 1.0|线卡在A柱上轻弹|
+- |phone/dial_tone_01.flac|Dial tone 2|chrillz3r|https://freesound.org/s/360473/|CC0 1.0|一声嘟，等着回话|
+- |phone/handset_down_01.flac|replacing_phone_handset.wav|joedeshon|https://freesound.org/s/118229/|CC BY 3.0|手指碰到话筒|
+- |phone/handset_lift_01.flac|old_bakelite_telephone_lift_handset.wav|magedu|https://freesound.org/s/352230/|CC BY 3.0|话筒离钩|
+- |phone/hang_up_near_01.flac|telephone_hang up_near.wav|_stubb|https://freesound.org/s/406240/|CC0 1.0|翻盖手机合上|
+- |rain/drainpipe_inside_01.flac|Drainpipe contact mic rain Venice|Vortichez|https://freesound.org/s/432468/|CC0 1.0|落水管里化雪|
+- |rain/garage_concrete_01.flac|rain - garage - left door.wav|Anthousai|https://freesound.org/s/398738/|CC0 1.0|雪粒打在街上的铁皮|
+- |rain/hail_roof_01.flac|Hail on roof|zaem|https://freesound.org/s/232288/|CC0 1.0|雪落在布棚上|
+- |rain/hail_window_01.flac|Hail_Storm_Window_Int_UK_Cambridge_Short.wav|alex@vsi.tv|https://freesound.org/s/316891/|CC BY 3.0|雪粒打在风挡上|
+- |rain/window_open_01.flac|rain on window.wav|Northern Rebel|https://freesound.org/s/54964/|CC0 1.0|雪粒打风挡（三）|
+- |rain/window_pane_01.flac|INT_RainAgainstWindowPane.wav|jongrubbs|https://freesound.org/s/202636/|CC0 1.0|雪粒打风挡（二）|
+- |road/brake_tires_01.flac|Volkswagen Golf II 1.6 Diesel Exterior Brake Tyres Friction Medium Mono.wav|Soundholder|https://freesound.org/s/425861/|CC BY 3.0|菜车甲刹停|
+- |road/car_passby_01.flac|CAR PASSAGE - 1|SamuelGremaud|https://freesound.org/s/411841/|CC0 1.0|第二辆：出租车|
+- |road/car_passby_grit_01.flac|CAR PASS, Volkswagen Golf,  Medium speed, left to right, on gritty country road.wav|Uganda|https://freesound.org/s/39120/|CC0 1.0|第三辆|
+- |road/car_passby_slow_01.flac|Car by slow Acura DonFX.wav|Donmann|https://freesound.org/s/237339/|CC0 1.0|白色林肯开过去|
+- |road/car_squeaky_passby_01.flac|car squeaky.wav|metamorphmuses|https://freesound.org/s/90651/|CC BY 3.0|旧轿车避震吱嘎|
+- |road/diesel_passby_01.flac|PassingDieselCar.wav|Pingel|https://freesound.org/s/3184/|CC0 1.0|第五辆：柴油货车|
+- |road/diesel_passby_fast_01.flac|Volkswagen Golf II 1.6 Diesel Exterior Passby Fast Mono.wav|Soundholder|https://freesound.org/s/425865/|CC BY 3.0|菜车从左边横插过来|
+- |road/manhole_nyc_01.flac|NYC Manhole Cover.wav|sjpicket2|https://freesound.org/s/360843/|CC BY 3.0|井盖被车压过，隔一条街|
+- |road/semi_passby_01.flac|Semi Pass.wav|ecfike|https://freesound.org/s/183488/|CC0 1.0|菜车乙贴上来|
+- |road/skid_classic_03.flac|VEHSkid_Classic car skid_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_VEHICLES/SKID/VEHSkid_Classic%20car%20skid_CS_USC.wav|CC0 1.0|菜车刹住，胎在雪泥里滑|
+- |road/skid_garage_02.flac|VEHSkid_Car skids in underground parking garage_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_VEHICLES/SKID/VEHSkid_Car%20skids%20in%20underground%20parking%20garage_CS_USC.wav|CC0 1.0|面包车轮胎拖住|
+- |road/skid_garage_03.flac|VEHSkid_Car skids in underground parking garage_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_VEHICLES/SKID/VEHSkid_Car%20skids%20in%20underground%20parking%20garage_CS_USC.wav|CC0 1.0|林肯刹住|
+- |road/skid_garage_04.flac|VEHSkid_Car skids in underground parking garage_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_VEHICLES/SKID/VEHSkid_Car%20skids%20in%20underground%20parking%20garage_CS_USC.wav|CC0 1.0|前面林肯急刹|
+- |road/steel_plate_01.flac|Raod Noise Over Steel Plates Bangkok.WAV|freesoundjon01|https://freesound.org/s/321077/|CC0 1.0|钢板路面，远|
+- |road/tires_squeal_02.flac|Chrysler LHS tire squeal 02 (04-25-2009).wav|audible-edge|https://freesound.org/s/71737/|CC BY 3.0|第二辆从后面贴上来|
+- |road/tires_squeal_03.flac|Chrysler LHS tire squeal 01 (04-25-2009).wav|audible-edge|https://freesound.org/s/71736/|CC BY 3.0|前面一串刹车，轻轻一声尖|
+- |road/van_by_01.flac|VEHTruck_Van by_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_VEHICLES/TRUCK%20VAN%20%26%20SUV/VEHTruck_Van%20by_CS_USC.wav|CC0 1.0|面包车慢慢靠上来|
+- |road/van_passby_01.flac|Drive by Van|Mochni|https://freesound.org/s/365219/|CC0 1.0|第四辆：旧轿车|
+- |road/wet_road_car_01.flac|G13.1-30-Car on Wet Road|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13.1-30-Car%20on%20Wet%20Road.wav|CC0 1.0|对面车道来车|
+- |road/wet_road_passby_02.flac|Cars driving on a wet road (2).MP3|macdaddyno1|https://freesound.org/s/396489/|CC0 1.0|林肯的胎压着湿雪|
+- |rope/wood_pulley_01.flac|G27-04-Wood Pulley Creak|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_27_Creaks/G27-04-Wood%20Pulley%20Creak.wav|CC0 1.0|烤鸭转架吱呀|
+- |siren/rain_faint_siren_01.flac|Rain with faint Sirens|Mexhe|https://freesound.org/s/401013/|CC0 1.0|很远的救护车|
+- |snow_ice/body_fall_snow_03.flac|SNOWImpt_Body falls in hard snow_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_SNOW/IMPACT/SNOWImpt_Body%20falls%20in%20hard%20snow_CS_USC.wav|CC0 1.0|车顶积雪滑一块|
+- |snow_ice/ice_crack_01.flac|Ice Crack 1|j_p_higgins|https://freesound.org/s/262635/|CC0 1.0|保险杠的塑料咔一声|
+- |snow_ice/ice_crack_03.flac|Ice cracking|timbreknight|https://freesound.org/s/342546/|CC0 1.0|雪从门边掉下来|
+- |snow_ice/ice_melt_crack_01.flac|Ice Crack 4|j_p_higgins|https://freesound.org/s/262632/|CC0 1.0|大灯灯丝冷下来，叮|
+- |snow_ice/push_car_snow_01.flac|Henkilöauto työnnetään käyntiin / A car, push-start in the winter, footsteps on the snow, car rolling, motor starts, steps, motor stops, Saab 900|YleArkisto|https://freesound.org/s/262680/|CC BY 3.0|Richie拖着的瘸腿，鞋帮刮雪|
+- |steps/drag_foot_indoor_01.flac|Footstep Drag Indoors .wav|abbahoot|https://freesound.org/s/221650/|CC0 1.0|瘸腿拖一下（鞋底）|
+- |steps/ice_boots_01.flac|footsteps - ice 02.wav|Anthousai|https://freesound.org/s/405633/|CC0 1.0|守门的二的脚步（雪）|
+- |steps/ice_boots_02.flac|footsteps - ice 03.wav|Anthousai|https://freesound.org/s/405632/|CC0 1.0|守门的二的脚步（雪）|
+- |steps/snow_deep_long_01.flac|R10-35-Footsteps in Deep Snow|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Footsteps_2/R10-35-Footsteps%20in%20Deep%20Snow.wav|CC0 1.0|第二个人的脚步（雪）|
+- |steps/snow_deep_run_01.flac|småspring i djupsnö 1.wav|Ryding|https://freesound.org/s/94345/|CC0 1.0|第三个人的脚步（雪）|
+- |steps/snow_few_steps_01.flac|A few footsteps in snow|Cigaro30|https://freesound.org/s/420931/|CC BY 3.0|有人站着换脚|
+- |steps/snow_foley_01.flac|Snow Footsteps Foley 1222014.flac|THEWULFMAN|https://freesound.org/s/215137/|CC BY 3.0|第四个人的脚步（雪）|
+- |steps/snow_forest_walk_01.flac|Walking in the snow|13F_Panska_Petruzelova_Anna|https://freesound.org/s/379207/|CC0 1.0|他走过那条路（从容）|
+- |steps/snow_icy_step_01.flac|snow_5.wav|iujhu|https://freesound.org/s/269847/|CC BY 3.0|守门的的脚步（雪）|
+- |steps/snow_icy_step_02.flac|snow_9.wav|iujhu|https://freesound.org/s/269856/|CC BY 3.0|守门的的脚步（雪）|
+- |steps/snow_outdoor_long_01.flac|R10-45-Footsteps in Snow or Outdoor Terrain|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Footsteps_2/R10-45-Footsteps%20in%20Snow%20or%20Outdoor%20Terrain.wav|CC0 1.0|Richie的好脚|
+- |steps/snow_run_01.flac|Running in the snow|mallement|https://freesound.org/s/160605/|CC BY 3.0|第一个人的脚步（雪）|
+- |steps/snow_soft_trousers_01.flac|gå i mjuk snö + byxprassel.wav|Ryding|https://freesound.org/s/94367/|CC0 1.0|第三个人的脚步（雪）|
+- |steps/snow_soft_wind_01.flac|springer mjuk snö + vindbrus 1.wav|Ryding|https://freesound.org/s/94347/|CC0 1.0|他往滑门走|
+- |steps/snow_step_01.flac|Snow step 3|Mativve|https://freesound.org/s/419447/|CC BY 3.0|守门的的脚步（雪）|
+- |steps/snow_step_02.flac|snow1.wav|Snoman|https://freesound.org/s/9913/|CC BY 3.0|守门的的脚步（雪）|
+- |steps/snow_walk_04.flac|footsteps in snow 2|lukas_p|https://freesound.org/s/268884/|CC BY 3.0|他：踩下来，站住（皮鞋，雪）|
+- |steps/snow_walk_medium_01.flac|Footsteps in snow.wav|XiiiSamples|https://freesound.org/s/382275/|CC0 1.0|第一个人的脚步（雪）|
+- |steps/snow_walk_medium_02.flac|Walk Snow|alegemaate|https://freesound.org/s/231852/|CC0 1.0|第五个人的脚步（雪）|
+- |steps/snow_walk_medium_03.flac|Snow Footsteps|Cigaro30|https://freesound.org/s/420937/|CC BY 3.0|等他的人换脚（二）|
+- |steps/snow_walk_slow_01.flac|Walking on Snow |mamos2|https://freesound.org/s/262699/|CC0 1.0|站着的人在雪里挪脚、等他的人换脚（一）|
+- |steps/wood_patio_01.flac|Footsteps On Wood|JordanWoodland|https://freesound.org/s/407450/|CC0 1.0|车厢里木地板响|
+- |switch/flashlight_click_01.flac|Flashlight clicking.wav|Marissrar|https://freesound.org/s/366897/|CC0 1.0|厢灯关了，咔、又按下讲话键|
+- |switch/toggle_01.flac|pressing a light toggle switch|hintringer|https://freesound.org/s/249931/|CC0 1.0|大灯继电器嗒|
+- |train/subway_by_01.flac|G48-15-Subway By|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_47_48_49_Trains/G48-15-Subway%20By.wav|CC0 1.0|地铁在桥上，很远|
+- |train/train_over_bridge_below_01.flac|0310 Train_over_bridge_from_below_4.wav|bmoreno|https://freesound.org/s/158609/|CC BY 3.0|桥下听列车过，很远|
+- |truck/airbrake_train_01.flac|Train Air Brake 01.wav|totalcult|https://freesound.org/s/388568/|CC0 1.0|气刹放气|
+- |truck/dump_truck_away_02.flac|Truck Driving|jberkuta14|https://freesound.org/s/134898/|CC0 1.0|菜车乙开走|
+- |truck/dump_truck_idle_01.flac|Dump Truck|jberkuta14|https://freesound.org/s/134897/|CC0 1.0|菜车甲柴油怠速（二）|
+- |truck/pickup_idle_rev_01.flac|Cars - truck idling and revving.wav|jodybruchon|https://freesound.org/s/433866/|CC0 1.0|菜车甲横过来|
+- |water/drip_ceiling_01.flac|I7_dripping ceiling.mp3|Iamgiorgio|https://freesound.org/s/371830/|CC0 1.0|屋檐化雪滴水|
+- |water/drip_metal_01.flac|Metal_sink_drip_1.wav|J0hnLang|https://freesound.org/s/389541/|CC0 1.0|雪水滴进铁槽|
+- |water/drip_pool_01.flac|Water Dripping on Water.aif|ftpalad|https://freesound.org/s/119938/|CC0 1.0|雪水滴进积水|
+- |water/drip_shower_01.flac|Shower dripping.mp3|Caitlin_100|https://freesound.org/s/365655/|CC0 1.0|地上留下的车辙里化水|
+- |water/drops_01.flac|37 - 10 Water drops.WAV|14FPanska_Nemec_Petr|https://freesound.org/s/420221/|CC0 1.0|水珠从风挡滑下来|
+- |wind/arctic_01.flac|WIND_Cold Arctic wind_CS_USC|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/SSE_Library_WIND/GENERAL/WIND_Cold%20Arctic%20wind_CS_USC.wav|CC0 1.0|河上的风|
+- |wind/big_cold_winter_01.flac|R27-28-Big Cold Winter Wind|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Nature_Wind/R27-28-Big%20Cold%20Winter%20Wind.wav|CC0 1.0|高处的冷风|
+- |wind/branches_scrape_01.flac|branch and wind in wood 2.wav|uair01|https://freesound.org/s/91444/|CC BY 3.0|枯枝互相刮|
+- |wind/chill_01.flac|G55-02-Chill Wind|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_55_56_Weather-Wind/G55-02-Chill%20Wind.wav|CC0 1.0|寒风|
+- |wind/cloth_line_01.flac|F4_clothes in the wind.mp3|Iamgiorgio|https://freesound.org/s/371717/|CC0 1.0|塑料棚布鼓动|
+- |wind/desolate_01.flac|G55-06-Desolate Wind|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_55_56_Weather-Wind/G55-06-Desolate%20Wind.wav|CC0 1.0|镜头前的热气和风|
+- |wind/light_01.flac|G56-29-Light Wind|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_55_56_Weather-Wind/G56-29-Light%20Wind.wav|CC0 1.0|轻风|
+- |wind/low_01.flac|G56-25-Low Wind|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/GOLD_TAPE_55_56_Weather-Wind/G56-25-Low%20Wind.wav|CC0 1.0|低沉的风|
+- |wind/whistle_indoor_01.flac|WindWhistle1.wav|ciaranm758|https://freesound.org/s/422866/|CC0 1.0|风从车门缝钻进来|
+- |wind/whistling_01.flac|R22-14-Classic Whistling Wind|USC Cinema / Sunset Editorial Collection（archive.org 的 USC Sound Effect Archive）|https://archive.org/download/Red_Library_Nature_Wind/R22-14-Classic%20Whistling%20Wind.wav|CC0 1.0|楼顶上风从缝里啸|
+- |wind/window_gusts_01.flac|kitchen window 10 - 3.2.11.wav|toiletrolltube|https://freesound.org/s/182899/|CC0 1.0|林肯带过的一阵风|
+- |wind/window_gusts_02.flac|kitchen window 6 - 3.2.11.wav|toiletrolltube|https://freesound.org/s/182915/|CC0 1.0|风碰着车身|
+- |wind/window_gusts_03.flac|kitchen window 15 - 3.2.11.wav|toiletrolltube|https://freesound.org/s/182904/|CC0 1.0|镜头出车顶，风灌进来|
+- |wood/hinge_squeak_01.flac|Wooden Door Squeaking Short 2.aif|RutgerMuller|https://freesound.org/s/104098/|CC0 1.0|第二声刹车尖|
+- |wood/hinge_squeak_02.flac|Door Opening and Squeaking|phatcorns|https://freesound.org/s/250103/|CC0 1.0|面包车刹车片磨一声|
+- |wood/step_creak_01.flac|FootstepWoodCreak01.wav|kingof_thelab|https://freesound.org/s/340212/|CC BY 3.0|塑料仪表台吱|
